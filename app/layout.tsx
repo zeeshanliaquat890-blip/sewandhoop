@@ -18,6 +18,8 @@ export const metadata: Metadata = {
   openGraph: { siteName: siteConfig.name, locale: siteConfig.locale, type: "website" },
   twitter: { card: "summary_large_image" },
   formatDetection: { telephone: false },
+  // Google Search Console ownership verification
+  verification: { google: "VZZsU_uWCgPPoyP-SeMsYepiZkg97hjVQGDoiV9Wz2w" },
   // Site-wide noindex while siteConfig.allowIndexing is false
   robots: siteConfig.allowIndexing ? undefined : { index: false, follow: false, googleBot: { index: false, follow: false } },
 };

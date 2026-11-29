@@ -169,6 +169,15 @@ jobs:
           python scripts/fetch_brand_images.py || true
           python scripts/build_data.py
           python scripts/stamp_publish_date.py --since origin/main
+          # Safety net: the site must still build. If it doesn't, the new article goes back to draft (so the live
+          # site keeps deploying) and the run says so.
+          if ! npm run build > /tmp/build.log 2>&1; then
+            echo "::error::Build failed with the new article - setting it back to draft"; tail -40 /tmp/build.log
+            for f in $(git diff --name-only origin/main -- content/articles/ ; git ls-files --others --exclude-standard content/articles/); do
+              [ -f "$f" ] && sed -i 's/^status: *"\?ready"\?/status: draft/' "$f"
+            done
+            npm run build > /tmp/build2.log 2>&1 || { echo "::error::build still failing"; tail -40 /tmp/build2.log; }
+          fi
           python scripts/maybe_enable_indexing.py
           git add -A
           if ! git diff --cached --quiet; then

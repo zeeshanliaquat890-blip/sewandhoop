@@ -230,6 +230,9 @@ def run_checks(path):
 
     # structure
     extras = []
+    unclosed = re.findall(r'<Cite\b[^>]*?(?<!/)>', body_nc)
+    if unclosed:
+        extras.append(f"<Cite> must be self-closing (<Cite id=\"…\" />): {unclosed[:3]}")
     status = fm_scalar(fm, "status")
     if status not in ("draft", "ready", "hold"):
         extras.append(f"status is {status!r}")
