@@ -1996,5 +1996,113 @@
   "claim": "Pants among blind hem foot uses (dealer)",
   "status": "Verified -- primary source",
   "sourceUrl": "https://sewingmachinesplus.com/pages/blind-hemming"
+ },
+ "C0334": {
+  "product": "general",
+  "claim": "Upper threading: raise the presser foot and needle first",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0335": {
+  "product": "general",
+  "claim": "Thread take-up lever direction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0336": {
+  "product": "general",
+  "claim": "Upper thread path and spool pin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0337": {
+  "product": "general",
+  "claim": "Thread weight not to use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0338": {
+  "product": "general",
+  "claim": "Needle threader limits (basic machine)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0339": {
+  "product": "general",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0340": {
+  "product": "general",
+  "claim": "Winding the bobbin: thread tail and cutting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0341": {
+  "product": "general",
+  "claim": "Winding the bobbin: when to stop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0342": {
+  "product": "general",
+  "claim": "Lower threading: preparation (drop-in bobbin)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0343": {
+  "product": "general",
+  "claim": "Lower threading: bobbin direction and tension spring",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0344": {
+  "product": "general",
+  "claim": "Quick-set bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C0345": {
+  "product": "general",
+  "claim": "Drawing up the bobbin thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_04.html"
+ },
+ "C0346": {
+  "product": "general",
+  "claim": "Computerized machines: lock keys before threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0347": {
+  "product": "general",
+  "claim": "Needle threader limits (computerized model)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0348": {
+  "product": "general",
+  "claim": "Spool direction and spool cap (computerized model)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0349": {
+  "product": "general",
+  "claim": "Presser foot raised opens thread tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0350": {
+  "product": "general",
+  "claim": "Winding slippery or stretchy thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_01.html"
+ },
+ "C0351": {
+  "product": "general",
+  "claim": "Bobbin direction (computerized, drop-in)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_03.html"
  }
 }

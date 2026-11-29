@@ -1,0 +1,3 @@
+To thread a Brother sewing machine, raise the needle and the presser foot, wind a bobbin and drop it in, then follow the numbered thread path from the spool to the needle, finishing with the thread under the presser foot. The details differ between models, so use this guide for the order of the steps and your own manual for the exact path.
+
+Brother makes simple mechanical machines and computerized ones, so the steps shift slightly. We have built this guide from two of Brother's own manuals: one for a basic handwheel machine <Cite id="C0334" /> and one for a computerized model <Cite id="C0346" />. It is research-based, not from our own sewing. If you also need to know how to thread a Brother bobbin, that is covered below, in the order you do it.

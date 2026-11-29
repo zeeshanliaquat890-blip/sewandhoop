@@ -1,0 +1,1 @@
+Pack C informational. Order: answer, what you need, bobbin winding, bobbin install (incl. quick-set), upper threading + needle threader, draw up bobbin thread, mistakes, choosing, FAQs, research. Claims C0334-C0351. Pending links: none.
