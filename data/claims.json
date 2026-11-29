@@ -1942,5 +1942,59 @@
   "claim": "Bulky seam jumper thicknesses",
   "status": "Verified -- primary source",
   "sourceUrl": "https://madamsew.com/pages/bulky-seam-jumper-manual-2"
+ },
+ "C0325": {
+  "product": "general",
+  "claim": "Marking dress pants length and allowance",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://nikki-schreiner.squarespace.com/blog/2020/12/15/how-to-hem-dress-pants-invisible-hem-stitch-tutorial"
+ },
+ "C0326": {
+  "product": "general",
+  "claim": "Pressing creases for a dress-pants blind hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://nikki-schreiner.squarespace.com/blog/2020/12/15/how-to-hem-dress-pants-invisible-hem-stitch-tutorial"
+ },
+ "C0327": {
+  "product": "general",
+  "claim": "Manual blind hem stitch settings, trousers tutorial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://nikki-schreiner.squarespace.com/blog/2020/12/15/how-to-hem-dress-pants-invisible-hem-stitch-tutorial"
+ },
+ "C0328": {
+  "product": "general",
+  "claim": "Hand blind stitch for hems",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://nikki-schreiner.squarespace.com/blog/2020/12/15/how-to-hem-dress-pants-invisible-hem-stitch-tutorial"
+ },
+ "C0329": {
+  "product": "general",
+  "claim": "Blind hem suits trousers (Singer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-to-blind-hem-410010"
+ },
+ "C0330": {
+  "product": "general",
+  "claim": "Blind hem foot guide and needle position (Singer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-to-blind-hem-410010"
+ },
+ "C0331": {
+  "product": "general",
+  "claim": "Brother blind hem set-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_05.html"
+ },
+ "C0332": {
+  "product": "general",
+  "claim": "Free arm and small cylindrical pieces (Brother)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_05.html"
+ },
+ "C0333": {
+  "product": "general",
+  "claim": "Pants among blind hem foot uses (dealer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/blind-hemming"
  }
 }
