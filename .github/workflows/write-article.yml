@@ -6,16 +6,16 @@ name: Write the next article
 # article. The push makes Vercel rebuild, and the article goes live the same day (publishAt is stamped with
 # today's US Eastern date just before the push).
 #
-# ONE article per day. Authentication uses CLAUDE_CODE_OAUTH_TOKEN (repository secret), so runs bill against
+# ONE article per run; up to MAX_PER_DAY runs a day (1 in week 1, 2 in week 2, 3 from week 3). Authentication uses CLAUDE_CODE_OAUTH_TOKEN (repository secret), so runs bill against
 # the owner's Claude subscription — the same one the 3D Print Picks writer uses. To avoid both sites running at
 # once or exhausting the usage window, this one only STARTS between 04:00 and 08:59 Pakistan time:
 #
 #   3D Print Picks writes at ~01:30 and ~09:00 PKT, and the owner uses Claude from ~14:00 PKT.
-#   Sew & Hoop writes at 05:30 PKT (00:30 UTC).
+#   Sew & Hoop writes at 03:00 (from Dec 6), 05:30 and 07:00 PKT (22:00, 00:30, 02:00 UTC) via cron-job.org.
 #
 # Primary trigger: an external cron (cron-job.org) calling workflow_dispatch at 00:30 UTC every day — GitHub's
 # own scheduler can fire hours late. The schedule entries below are a fallback only: a late fallback that lands
-# outside the window does nothing, and the daily cap stops a second article.
+# outside the 03:00-08:59 PKT window does nothing, and the daily cap stops extra articles.
 #
 # A manual "Run workflow" from the Actions tab ignores the time window (it is the owner's own choice) but still
 # writes only one article.
@@ -66,8 +66,8 @@ jobs:
       - name: Pick the page
         id: pick
         env:
-          MAX_PER_DAY: "1"
-          WINDOW_FIRST_HOUR_PKT: "4"
+          # Owner's ramp-up: week 1 = 1/day, week 2 (from 2026-11-29) = 2/day, week 3 on (from 2026-12-06) = 3/day.
+          WINDOW_FIRST_HOUR_PKT: "3"
           WINDOW_LAST_HOUR_PKT: "8"
         run: |
           if [ -n "${{ inputs.page_id }}" ]; then
@@ -79,6 +79,7 @@ jobs:
             echo "page=" >> "$GITHUB_OUTPUT"; exit 0
           fi
           today="$(TZ=Asia/Karachi date +%F)"
+          if [[ "$today" < "2026-11-29" ]]; then MAX_PER_DAY=1; elif [[ "$today" < "2026-12-06" ]]; then MAX_PER_DAY=2; else MAX_PER_DAY=3; fi
           done_today="$(TZ=Asia/Karachi git log --since="$today 00:00" --format=%s origin/main | grep -c '^Article: S[0-9]* .*(ready)' || true)"
           echo "articles published today (PKT): $done_today (cap $MAX_PER_DAY)"
           if [ "$done_today" -ge "$MAX_PER_DAY" ]; then
