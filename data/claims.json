@@ -1906,5 +1906,41 @@
   "claim": "Discontinued Brother entry machines",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/se600"
+ },
+ "C0319": {
+  "product": "general",
+  "claim": "Needle for hemming jeans",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-hem-jeans-410051"
+ },
+ "C0320": {
+  "product": "general",
+  "claim": "Machine set-up for hemming jeans",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-hem-jeans-410051"
+ },
+ "C0321": {
+  "product": "general",
+  "claim": "Keeping the original jeans hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-hem-jeans-410051"
+ },
+ "C0322": {
+  "product": "general",
+  "claim": "Removing the original jeans hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-hem-jeans-410051"
+ },
+ "C0323": {
+  "product": "general",
+  "claim": "Bulky seam jumper (hump jumper) use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/pages/bulky-seam-jumper-manual-2"
+ },
+ "C0324": {
+  "product": "general",
+  "claim": "Bulky seam jumper thicknesses",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/pages/bulky-seam-jumper-manual-2"
  }
 }
