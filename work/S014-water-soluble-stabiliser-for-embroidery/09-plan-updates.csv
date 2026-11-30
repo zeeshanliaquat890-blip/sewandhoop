@@ -1,0 +1,3 @@
+Page ID,Field,Current Value,Suggested Value,Reason
+S014,Spec labels,Machine-oriented spec labels (Type/Weight only usable),Add stabilizer spec labels (Form; Sizes; Removal) to build_data SPECS,Comparison table can only show Type and Weight for non-machine products
+S014,Brand URL,Floriani empty,Add floriani.com product URL when reachable,floriani.com did not load

@@ -2104,5 +2104,209 @@
   "claim": "Bobbin direction (computerized, drop-in)",
   "status": "Verified -- primary source",
   "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_03.html"
+ },
+ "C0352": {
+  "product": "sulky-solvy",
+  "claim": "Form",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-solvy-stabilizer-clear-19-34-x-1-yd-pkg"
+ },
+ "C0353": {
+  "product": "sulky-solvy",
+  "claim": "Use as topper",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-solvy-stabilizer-clear-19-34-x-1-yd-pkg"
+ },
+ "C0354": {
+  "product": "sulky-solvy",
+  "claim": "Size of the 1 yd package",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-solvy-stabilizer-clear-19-34-x-1-yd-pkg"
+ },
+ "C0355": {
+  "product": "sulky-ultra-solvy",
+  "claim": "Form and weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-ultra-solvy-stabilizer-translucent-1975-x-1-yd-pkg"
+ },
+ "C0356": {
+  "product": "sulky-ultra-solvy",
+  "claim": "Use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-ultra-solvy-stabilizer-translucent-1975-x-1-yd-pkg"
+ },
+ "C0357": {
+  "product": "sulky-ultra-solvy",
+  "claim": "Film type, one layer for lace",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://answers.sulky.com/3715947/Which-Solvy-is-best-for-stitching-free-standing-lace"
+ },
+ "C0358": {
+  "product": "sulky-fabri-solvy",
+  "claim": "Form and handling",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-fabrisolvy-stabilizer-white-195-x-5-yd-roll"
+ },
+ "C0359": {
+  "product": "sulky-fabri-solvy",
+  "claim": "Roll size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-fabrisolvy-stabilizer-white-195-x-5-yd-roll"
+ },
+ "C0360": {
+  "product": "sulky-fabri-solvy",
+  "claim": "Layers and in-the-hoop use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0361": {
+  "product": "sulky-sticky-fabri-solvy",
+  "claim": "Form",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-sticky-fabrisolvy-stabilizer-white-20-x-1-yd-pkg"
+ },
+ "C0362": {
+  "product": "sulky-sticky-fabri-solvy",
+  "claim": "Printable sheets and release sheet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0363": {
+  "product": "sulky-paper-solvy",
+  "claim": "Form and printing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-paper-solvy-stabilizer-white-85-x-11-pkg-12-sheets"
+ },
+ "C0364": {
+  "product": "sulky-paper-solvy",
+  "claim": "Rinse thoroughly",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0365": {
+  "product": "general",
+  "claim": "What water-soluble stabilizer is for",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0366": {
+  "product": "general",
+  "claim": "Light weights as toppers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0367": {
+  "product": "general",
+  "claim": "Freestanding lace",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0368": {
+  "product": "general",
+  "claim": "When not to use water-soluble stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0369": {
+  "product": "general",
+  "claim": "Spray adhesive and sticky residue",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0370": {
+  "product": "general",
+  "claim": "Removing small excess",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0371": {
+  "product": "general",
+  "claim": "Liquid version from scraps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/water-soluble-stabilizer/"
+ },
+ "C0372": {
+  "product": "oesd-aquamesh",
+  "claim": "Form and use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-washaway-10x10yd/"
+ },
+ "C0373": {
+  "product": "oesd-aquamesh",
+  "claim": "Two layers for lace",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-washaway-10x10yd/"
+ },
+ "C0374": {
+  "product": "oesd-aquamesh",
+  "claim": "Humidity and sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-washaway-10x10yd/"
+ },
+ "C0375": {
+  "product": "oesd-aquamesh",
+  "claim": "Bobbin tip",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-washaway-10x10yd/"
+ },
+ "C0376": {
+  "product": "oesd-aquamesh-plus",
+  "claim": "Form and adhesive",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-plus-washaway/"
+ },
+ "C0377": {
+  "product": "oesd-aquamesh-plus",
+  "claim": "Best uses and sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/aquamesh-plus-washaway/"
+ },
+ "C0378": {
+  "product": "oesd-stitch2o",
+  "claim": "Topper role",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/stitch2o-washaway-12x10yd/"
+ },
+ "C0379": {
+  "product": "oesd-stitch2o",
+  "claim": "Handling and sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/stitch2o-washaway-12x10yd/"
+ },
+ "C0380": {
+  "product": "oesd-badgemaster",
+  "claim": "Form and uses",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/badgemaster-aquafilm/"
+ },
+ "C0381": {
+  "product": "oesd-badgemaster",
+  "claim": "Starch and stiffness",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/badgemaster-aquafilm/"
+ },
+ "C0382": {
+  "product": "oesd-badgemaster",
+  "claim": "Perforation and humidity",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://oesd.com/badgemaster-aquafilm/"
+ },
+ "C0383": {
+  "product": "floriani-wet-n-gone",
+  "claim": "Form",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/floriani-stabilizer-wet-n-gone"
+ },
+ "C0384": {
+  "product": "floriani-wet-n-gone",
+  "claim": "Lace and delicate fibers",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/floriani-stabilizer-wet-n-gone"
+ },
+ "C0385": {
+  "product": "floriani-wet-n-gone",
+  "claim": "Fusible version",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/floriani-stabilizer-wet-n-gone"
  }
 }

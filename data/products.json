@@ -769,5 +769,198 @@
   "supersededBy": null,
   "status": "Verified -- two secondary sources",
   "lastVerified": "2026-11-27"
+ },
+ "sulky-fabri-solvy": {
+  "id": "sulky-fabri-solvy",
+  "name": "Sulky Fabri-Solvy",
+  "brand": "Sulky",
+  "variant": "19.5 in x 5 yd roll, white",
+  "type": "Fabric-like non-woven water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "sulky fabri-solvy stabilizer",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Fabric-like non-woven water-soluble stabilizer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "sulky-solvy": {
+  "id": "sulky-solvy",
+  "name": "Sulky Solvy",
+  "brand": "Sulky",
+  "variant": "Clear, 19.75 in x 1 yd",
+  "type": "Clear water-soluble film topper",
+  "asin": null,
+  "amazonQuery": "sulky solvy water soluble stabilizer",
+  "image": null,
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Clear water-soluble film topper",
+   "Weight": "Light"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "sulky-ultra-solvy": {
+  "id": "sulky-ultra-solvy",
+  "name": "Sulky Ultra Solvy",
+  "brand": "Sulky",
+  "variant": "Translucent, 19.75 in x 1 yd",
+  "type": "Heavy water-soluble film",
+  "asin": null,
+  "amazonQuery": "sulky ultra solvy stabilizer",
+  "image": null,
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Heavy water-soluble film",
+   "Weight": "Heavy"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "oesd-aquamesh": {
+  "id": "oesd-aquamesh",
+  "name": "OESD AquaMesh WashAway",
+  "brand": "OESD",
+  "variant": "10 in x 10 yd roll",
+  "type": "Opaque mesh water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "oesd aquamesh washaway stabilizer",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Opaque mesh water-soluble stabilizer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "oesd-aquamesh-plus": {
+  "id": "oesd-aquamesh-plus",
+  "name": "OESD AquaMesh Plus WashAway",
+  "brand": "OESD",
+  "variant": "10 in x 5 yd roll",
+  "type": "Adhesive-coated mesh water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "oesd aquamesh plus washaway",
+  "image": null,
+  "priceRange": "$35–$45",
+  "specs": {
+   "Type": "Adhesive-coated mesh water-soluble stabilizer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "oesd-stitch2o": {
+  "id": "oesd-stitch2o",
+  "name": "OESD StitcH2O WashAway",
+  "brand": "OESD",
+  "variant": "12 in x 10 yd roll",
+  "type": "Water-soluble topper",
+  "asin": null,
+  "amazonQuery": "oesd stitch2o washaway topper",
+  "image": null,
+  "priceRange": "$15–$25",
+  "specs": {
+   "Type": "Water-soluble topper"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "oesd-badgemaster": {
+  "id": "oesd-badgemaster",
+  "name": "OESD BadgeMaster WashAway",
+  "brand": "OESD",
+  "variant": "12 in x 8 yd roll",
+  "type": "Thick water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "oesd badgemaster washaway stabilizer",
+  "image": null,
+  "priceRange": "$35–$45",
+  "specs": {
+   "Type": "Thick water-soluble stabilizer",
+   "Weight": "Thick"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "floriani-wet-n-gone": {
+  "id": "floriani-wet-n-gone",
+  "name": "Floriani Wet N Gone",
+  "brand": "Floriani",
+  "variant": "Regular (not fusible or tacky)",
+  "type": "Fibrous water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "floriani wet n gone water soluble stabilizer",
+  "image": null,
+  "priceRange": "$40–$50",
+  "specs": {
+   "Type": "Fibrous water-soluble stabilizer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-11-29"
+ },
+ "sulky-sticky-fabri-solvy": {
+  "id": "sulky-sticky-fabri-solvy",
+  "name": "Sulky Sticky Fabri-Solvy",
+  "brand": "Sulky",
+  "variant": "White, 20 in x 1 yd",
+  "type": "Self-adhesive water-soluble stabilizer",
+  "asin": null,
+  "amazonQuery": "sulky sticky fabri-solvy stabilizer",
+  "image": null,
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Self-adhesive water-soluble stabilizer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
+ },
+ "sulky-paper-solvy": {
+  "id": "sulky-paper-solvy",
+  "name": "Sulky Paper Solvy",
+  "brand": "Sulky",
+  "variant": "White, 8.5 x 11 in, 12 sheets",
+  "type": "Printable paper-like water-soluble sheets",
+  "asin": null,
+  "amazonQuery": "sulky paper solvy stabilizer",
+  "image": null,
+  "priceRange": "Under $15",
+  "specs": {
+   "Type": "Printable paper-like water-soluble sheets"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-11-29"
  }
 }
