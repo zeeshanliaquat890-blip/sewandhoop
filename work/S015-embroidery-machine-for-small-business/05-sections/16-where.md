@@ -1,0 +1,3 @@
+## Where to buy and availability
+
+Home machines such as the PE545, SE700 and SE2000 are widely sold at US retailers, including Amazon.com. The Brother PR680W and XE1 have no published price, so a quote from an authorized dealer is the realistic route, and a dealer can usually set it up and teach you. The Janome 400E is sold through Janome dealers. Stock and bundles change, so check the exact model name: a bundle with a different accessory kit is not the same offer. Brother's own US pages are the place to confirm that a model has not been discontinued, as happened with the PR1055X <Cite id="C0400" />.

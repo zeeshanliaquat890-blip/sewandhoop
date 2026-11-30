@@ -1,0 +1,5 @@
+## Warranty, service and support in the US
+
+Brother lists a 1/2/25-year limited warranty on its home combo and PE-series machines such as the SE700 <Cite id="C0038" />, and a 2/6/25-year premium limited warranty on the PR680W <Cite id="C0069" />, PRS100 <Cite id="C0077" />, NQ1700E <Cite id="C0084" /> and XE1 <Cite id="C0091" />. Singer lists up to 25 years limited with some restrictions for the SE300 <Cite id="C0113" />. Janome's 25-year figure for the 400E comes from one retailer, not the manufacturer <Cite id="C0316" />.
+
+The question a business must ask is whether those terms apply when you use the machine to earn money. We could not verify how any maker's warranty treats commercial use, so ask the dealer in writing before you buy. Service matters more for a machine that earns income: a local authorized dealer can service it without shipping a heavy machine, while an online-only purchase may leave you with a carton and a phone call. For the premium multi-needles, that dealer relationship is worth as much as the spec sheet.

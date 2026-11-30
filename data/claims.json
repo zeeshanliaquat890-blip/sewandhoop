@@ -2308,5 +2308,95 @@
   "claim": "Fusible version",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://meissnersewing.com/products/floriani-stabilizer-wet-n-gone"
+ },
+ "C0386": {
+  "product": "brother-pr680w",
+  "claim": "Cap frame capability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr680w"
+ },
+ "C0387": {
+  "product": "brother-pr680w",
+  "claim": "Security Lock Modes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr680w"
+ },
+ "C0388": {
+  "product": "brother-pr680w",
+  "claim": "Included hoops",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr680w"
+ },
+ "C0389": {
+  "product": "brother-pr680w",
+  "claim": "Display",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr680w"
+ },
+ "C0390": {
+  "product": "brother-pr680w",
+  "claim": "Design transfer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr680w"
+ },
+ "C0391": {
+  "product": "brother-xe1",
+  "claim": "Cap frame capability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xe1"
+ },
+ "C0392": {
+  "product": "brother-xe1",
+  "claim": "Included hoops",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xe1"
+ },
+ "C0393": {
+  "product": "brother-xe1",
+  "claim": "Wireless",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xe1"
+ },
+ "C0394": {
+  "product": "brother-prs100",
+  "claim": "Cap frame capability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prs100"
+ },
+ "C0395": {
+  "product": "brother-prs100",
+  "claim": "Design transfer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prs100"
+ },
+ "C0396": {
+  "product": "brother-prs100",
+  "claim": "Included frames",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prs100"
+ },
+ "C0397": {
+  "product": "brother-pe900",
+  "claim": "Included hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pe900"
+ },
+ "C0398": {
+  "product": "brother-se2000",
+  "claim": "Included hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se2000"
+ },
+ "C0399": {
+  "product": "brother-nq1700e",
+  "claim": "Embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/nq1700e"
+ },
+ "C0400": {
+  "product": "general",
+  "claim": "Brother PR1055X 10-needle machine",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pr1055x"
  }
 }

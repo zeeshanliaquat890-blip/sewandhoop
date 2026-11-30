@@ -1,0 +1,3 @@
+## How this article was researched
+
+This guide is research-based. We checked each machine's specifications against the maker's US product page, using the Brother and Singer sites and, for the Janome 400E, two authorized US retailer listings that agree. Every figure above carries a citation to our claim ledger. We did not find enough consistent owner reports to describe long-term reliability, and we have not tested any machine ourselves. Prices are bands, not quotes. This site earns a commission on Amazon.com purchases made through links here; it does not change the order or the verdicts. Read more on [how we review](/how-we-review/).
