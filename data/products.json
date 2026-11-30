@@ -683,7 +683,7 @@
   "type": "Mechanical heavy-duty sewing machine",
   "asin": null,
   "amazonQuery": "janome hd1000 black edition sewing machine",
-  "image": null,
+  "image": "/images/products/janome-hd1000be.webp",
   "priceRange": "$400–$600",
   "specs": {
    "Type": "Mechanical heavy-duty sewing machine",
@@ -757,7 +757,7 @@
   "type": "Embroidery-only machine",
   "asin": null,
   "amazonQuery": "janome memory craft 400e embroidery machine",
-  "image": null,
+  "image": "/images/products/janome-mc400e.webp",
   "priceRange": "$1,400–$1,500",
   "specs": {
    "Type": "Embroidery-only machine",
@@ -778,7 +778,7 @@
   "type": "Fabric-like non-woven water-soluble stabilizer",
   "asin": null,
   "amazonQuery": "sulky fabri-solvy stabilizer",
-  "image": null,
+  "image": "/images/products/sulky-fabri-solvy.webp",
   "priceRange": "$20–$30",
   "specs": {
    "Type": "Fabric-like non-woven water-soluble stabilizer"
@@ -797,7 +797,7 @@
   "type": "Clear water-soluble film topper",
   "asin": null,
   "amazonQuery": "sulky solvy water soluble stabilizer",
-  "image": null,
+  "image": "/images/products/sulky-solvy.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Clear water-soluble film topper",
@@ -817,7 +817,7 @@
   "type": "Heavy water-soluble film",
   "asin": null,
   "amazonQuery": "sulky ultra solvy stabilizer",
-  "image": null,
+  "image": "/images/products/sulky-ultra-solvy.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Heavy water-soluble film",
@@ -837,7 +837,7 @@
   "type": "Opaque mesh water-soluble stabilizer",
   "asin": null,
   "amazonQuery": "oesd aquamesh washaway stabilizer",
-  "image": null,
+  "image": "/images/products/oesd-aquamesh.webp",
   "priceRange": "$20–$30",
   "specs": {
    "Type": "Opaque mesh water-soluble stabilizer"
@@ -856,7 +856,7 @@
   "type": "Adhesive-coated mesh water-soluble stabilizer",
   "asin": null,
   "amazonQuery": "oesd aquamesh plus washaway",
-  "image": null,
+  "image": "/images/products/oesd-aquamesh-plus.webp",
   "priceRange": "$35–$45",
   "specs": {
    "Type": "Adhesive-coated mesh water-soluble stabilizer"
@@ -875,7 +875,7 @@
   "type": "Water-soluble topper",
   "asin": null,
   "amazonQuery": "oesd stitch2o washaway topper",
-  "image": null,
+  "image": "/images/products/oesd-stitch2o.webp",
   "priceRange": "$15–$25",
   "specs": {
    "Type": "Water-soluble topper"
@@ -894,7 +894,7 @@
   "type": "Thick water-soluble stabilizer",
   "asin": null,
   "amazonQuery": "oesd badgemaster washaway stabilizer",
-  "image": null,
+  "image": "/images/products/oesd-badgemaster.webp",
   "priceRange": "$35–$45",
   "specs": {
    "Type": "Thick water-soluble stabilizer",
@@ -933,7 +933,7 @@
   "type": "Self-adhesive water-soluble stabilizer",
   "asin": null,
   "amazonQuery": "sulky sticky fabri-solvy stabilizer",
-  "image": null,
+  "image": "/images/products/sulky-sticky-fabri-solvy.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Self-adhesive water-soluble stabilizer"
@@ -952,7 +952,7 @@
   "type": "Printable paper-like water-soluble sheets",
   "asin": null,
   "amazonQuery": "sulky paper solvy stabilizer",
-  "image": null,
+  "image": "/images/products/sulky-paper-solvy.webp",
   "priceRange": "Under $15",
   "specs": {
    "Type": "Printable paper-like water-soluble sheets"
