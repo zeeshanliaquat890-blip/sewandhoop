@@ -971,7 +971,7 @@
   "type": "130-piece hand-sewing starter kit with fabric scissors",
   "asin": null,
   "amazonQuery": "singer beginners sewing kit 130 piece",
-  "image": null,
+  "image": "/images/products/singer-beginners-sewing-kit.webp",
   "priceRange": "$10–$20",
   "specs": {
    "Type": "130-piece hand-sewing starter kit with fabric scissors"
@@ -990,7 +990,7 @@
   "type": "Small hand-sewing kit in a zippered cosmetic-style bag",
   "asin": null,
   "amazonQuery": "singer beginners sew kit zipper pouch",
-  "image": null,
+  "image": "/images/products/singer-beginners-sew-kit-zipper-pouch.webp",
   "priceRange": "$10–$20",
   "specs": {
    "Type": "Small hand-sewing kit in a zippered cosmetic-style bag"
@@ -1009,7 +1009,7 @@
   "type": "Hand-sewing starter kit with storage case and pattern-marking tools",
   "asin": null,
   "amazonQuery": "dritz start to sew kit 27081",
-  "image": null,
+  "image": "/images/products/dritz-start-to-sew-kit.webp",
   "priceRange": "$15–$30",
   "specs": {
    "Type": "Hand-sewing starter kit with storage case and pattern-marking tools"
@@ -1028,7 +1028,7 @@
   "type": "Full-size-tool sewing kit in a plastic box with removable tray",
   "asin": null,
   "amazonQuery": "dritz essential sewing box kit 27084",
-  "image": null,
+  "image": "/images/products/dritz-essential-sewing-box-kit.webp",
   "priceRange": "$30–$50",
   "specs": {
    "Type": "Full-size-tool sewing kit in a plastic box with removable tray"
@@ -1066,7 +1066,7 @@
   "type": "Beginner quilting tool set with project book",
   "asin": null,
   "amazonQuery": "dritz essential quilt kit for beginners 3358",
-  "image": null,
+  "image": "/images/products/dritz-essential-quilt-kit.webp",
   "priceRange": "$40–$60",
   "specs": {
    "Type": "Beginner quilting tool set with project book"
@@ -1085,7 +1085,7 @@
   "type": "Mending kit in a zippered denim case with 8 thread colors",
   "asin": null,
   "amazonQuery": "dritz sewing kit navy denim case 653651",
-  "image": null,
+  "image": "/images/products/dritz-denim-case-sewing-kit.webp",
   "priceRange": "$20–$30",
   "specs": {
    "Type": "Mending kit in a zippered denim case with 8 thread colors"
@@ -1104,7 +1104,7 @@
   "type": "46-piece compact sewing kit in a latching hard case",
   "asin": null,
   "amazonQuery": "singer mini sew-it-goes",
-  "image": null,
+  "image": "/images/products/singer-mini-sew-it-goes.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "46-piece compact sewing kit in a latching hard case"
@@ -1123,7 +1123,7 @@
   "type": "13-piece mini sewing kit in a reusable plastic case",
   "asin": null,
   "amazonQuery": "singer sewing kit in storage box",
-  "image": null,
+  "image": "/images/products/singer-sewing-kit-storage-box.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "13-piece mini sewing kit in a reusable plastic case"
@@ -1142,7 +1142,7 @@
   "type": "24-piece mini kit in a clear pouch",
   "asin": null,
   "amazonQuery": "singer travel sewing kit",
-  "image": null,
+  "image": "/images/products/singer-travel-sewing-kit.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "24-piece mini kit in a clear pouch"
