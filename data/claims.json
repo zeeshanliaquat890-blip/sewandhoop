@@ -2398,5 +2398,239 @@
   "claim": "Brother PR1055X 10-needle machine",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/pr1055x"
+ },
+ "C0401": {
+  "product": "singer-beginners-sewing-kit",
+  "claim": "Piece count and purpose",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sewing-kit"
+ },
+ "C0402": {
+  "product": "singer-beginners-sewing-kit",
+  "claim": "Thread in the kit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sewing-kit"
+ },
+ "C0403": {
+  "product": "singer-beginners-sewing-kit",
+  "claim": "Tools in the kit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sewing-kit"
+ },
+ "C0404": {
+  "product": "singer-beginners-sewing-kit",
+  "claim": "Scissors and markers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sewing-kit"
+ },
+ "C0405": {
+  "product": "singer-beginners-sew-kit-zipper-pouch",
+  "claim": "Case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sew-kit-with-zipper-pouch"
+ },
+ "C0406": {
+  "product": "singer-beginners-sew-kit-zipper-pouch",
+  "claim": "Scissors",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sew-kit-with-zipper-pouch"
+ },
+ "C0407": {
+  "product": "singer-beginners-sew-kit-zipper-pouch",
+  "claim": "Pins and thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sew-kit-with-zipper-pouch"
+ },
+ "C0408": {
+  "product": "singer-beginners-sew-kit-zipper-pouch",
+  "claim": "Other tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-beginners-sew-kit-with-zipper-pouch"
+ },
+ "C0409": {
+  "product": "dritz-start-to-sew-kit",
+  "claim": "Scissors",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27081-6"
+ },
+ "C0410": {
+  "product": "dritz-start-to-sew-kit",
+  "claim": "Pattern-marking tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27081-6"
+ },
+ "C0411": {
+  "product": "dritz-start-to-sew-kit",
+  "claim": "Measuring tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27081-6"
+ },
+ "C0412": {
+  "product": "dritz-start-to-sew-kit",
+  "claim": "Needles, pins and case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27081-6"
+ },
+ "C0413": {
+  "product": "dritz-start-to-sew-kit",
+  "claim": "Thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27081-6"
+ },
+ "C0414": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Shears",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0415": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Pins",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0416": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Needles and storage",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0417": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Measuring tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0418": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Box",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0419": {
+  "product": "dritz-essential-sewing-box-kit",
+  "claim": "Thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/27084"
+ },
+ "C0420": {
+  "product": "singer-sew-it-goes-kit",
+  "claim": "Piece count",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sew-it-goes-kit-piece-sewing-craft-storage-kit-with-classic-colors"
+ },
+ "C0421": {
+  "product": "singer-sew-it-goes-kit",
+  "claim": "Thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sew-it-goes-kit-piece-sewing-craft-storage-kit-with-classic-colors"
+ },
+ "C0422": {
+  "product": "singer-sew-it-goes-kit",
+  "claim": "Scissors and tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sew-it-goes-kit-piece-sewing-craft-storage-kit-with-classic-colors"
+ },
+ "C0423": {
+  "product": "singer-sew-it-goes-kit",
+  "claim": "Case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sew-it-goes-kit-piece-sewing-craft-storage-kit-with-classic-colors"
+ },
+ "C0424": {
+  "product": "dritz-essential-quilt-kit",
+  "claim": "Book",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/3358"
+ },
+ "C0425": {
+  "product": "dritz-essential-quilt-kit",
+  "claim": "Cutting tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/3358"
+ },
+ "C0426": {
+  "product": "dritz-essential-quilt-kit",
+  "claim": "Ruler",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/3358"
+ },
+ "C0427": {
+  "product": "dritz-essential-quilt-kit",
+  "claim": "Other contents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/3358"
+ },
+ "C0428": {
+  "product": "dritz-denim-case-sewing-kit",
+  "claim": "Case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/653651"
+ },
+ "C0429": {
+  "product": "dritz-denim-case-sewing-kit",
+  "claim": "Thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/653651"
+ },
+ "C0430": {
+  "product": "dritz-denim-case-sewing-kit",
+  "claim": "Needles and fasteners",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/653651"
+ },
+ "C0431": {
+  "product": "dritz-denim-case-sewing-kit",
+  "claim": "Tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/653651"
+ },
+ "C0432": {
+  "product": "dritz-denim-case-sewing-kit",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://prymamericas.com/products/653651"
+ },
+ "C0433": {
+  "product": "singer-mini-sew-it-goes",
+  "claim": "Size and piece count",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-mini-sew-it-goes"
+ },
+ "C0434": {
+  "product": "singer-mini-sew-it-goes",
+  "claim": "Contents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-mini-sew-it-goes"
+ },
+ "C0435": {
+  "product": "singer-mini-sew-it-goes",
+  "claim": "Case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-mini-sew-it-goes"
+ },
+ "C0436": {
+  "product": "singer-sewing-kit-storage-box",
+  "claim": "Contents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-kit-storage-box"
+ },
+ "C0437": {
+  "product": "singer-sewing-kit-storage-box",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-kit-storage-box"
+ },
+ "C0438": {
+  "product": "singer-travel-sewing-kit",
+  "claim": "Contents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-travel-sewing-kit"
+ },
+ "C0439": {
+  "product": "singer-travel-sewing-kit",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-travel-sewing-kit"
  }
 }

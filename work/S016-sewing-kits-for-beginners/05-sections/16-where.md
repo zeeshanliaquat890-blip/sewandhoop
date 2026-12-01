@@ -1,0 +1,3 @@
+## Warranty, service and where to buy
+
+Neither Singer nor Dritz states a warranty on the kit product pages we read, so we cite none. Kits have no moving parts to service, so the practical protection is the seller's return policy. Singer and Dritz kits are sold on their makers' US sites, at craft and big-box stores, and on Amazon.com. Contents can differ between sellers for the same kit name, so match the item number we give for each pick. If a listing does not show a contents list, choose another. Prices vary by seller, so compare a few. For help with an item that arrives damaged or incomplete, contact the seller first, then the maker through its US site.
