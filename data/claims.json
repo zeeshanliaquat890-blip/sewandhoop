@@ -2740,5 +2740,197 @@
   "claim": "Most overlock machines have a knife that trims the edge as f",
   "status": "Verified -- primary source",
   "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0458": {
+  "product": "general",
+  "claim": "Overlock machines are called sergers in North America",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0459": {
+  "product": "general",
+  "claim": "Overlock machines use loopers fed from several thread cones ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0460": {
+  "product": "general",
+  "claim": "Stitch forms as needle makes a loop, lower looper passes thr",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0461": {
+  "product": "general",
+  "claim": "Thread counts: 2-thread most common (edging, seaming, flatlo",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0462": {
+  "product": "general",
+  "claim": "Stitch density and width are adjustable; differential feed c",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0463": {
+  "product": "general",
+  "claim": "Merrow Machine Company is credited with inventing overlock s",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
+ },
+ "C0464": {
+  "product": "general",
+  "claim": "Loopers replace the bobbin, interlock the threads and are th",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0465": {
+  "product": "general",
+  "claim": "Knives sit just in front of the needles and trim the seam ed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0466": {
+  "product": "general",
+  "claim": "Presser foot is much larger than a conventional foot and its",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0467": {
+  "product": "general",
+  "claim": "Two-thread stitch makes flatlock seams for fleece and velour",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0468": {
+  "product": "general",
+  "claim": "Three-thread stitch works best on knits and also suits pintu",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0469": {
+  "product": "general",
+  "claim": "Four-thread safety stitch (two needles, two loopers) suits p",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0470": {
+  "product": "general",
+  "claim": "Test with single and multiple layers and several fabric weig",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0471": {
+  "product": "general",
+  "claim": "Cone thread (over 1,000 yards per cone) costs less per yard ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0472": {
+  "product": "general",
+  "claim": "Keep lint out with a brush, canned air or a vacuum; oil only",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0473": {
+  "product": "general",
+  "claim": "A serger is a companion to a regular sewing machine; it does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/singer-overlock-serger-machines"
+ },
+ "C0474": {
+  "product": "general",
+  "claim": "2-thread models do simple edging; 4-thread is the most versa",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/singer-overlock-serger-machines"
+ },
+ "C0475": {
+  "product": "general",
+  "claim": "Sergers can make rolled hems on lightweight fabrics; color-c",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/singer-overlock-serger-machines"
+ },
+ "C0476": {
+  "product": "general",
+  "claim": "Brother 1034D: 3/4-thread serger with two needles, up to 130",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C0477": {
+  "product": "general",
+  "claim": "Brother 1034D stitch types: 4-thread overlock, 3-thread over",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C0478": {
+  "product": "general",
+  "claim": "Brother 1034D has color-coded upper thread guides and a lowe",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C0479": {
+  "product": "general",
+  "claim": "Many new sergers use the home-sewing 130/705 H needle; older",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://schmetzneedles.com/blogs/blog/schmetz-serger-needles"
+ },
+ "C0480": {
+  "product": "general",
+  "claim": "Serger needles have grooves on both sides of the blade to re",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://schmetzneedles.com/blogs/blog/schmetz-serger-needles"
+ },
+ "C0481": {
+  "product": "general",
+  "claim": "A serger trims the seam allowance, encloses the raw edge and",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0482": {
+  "product": "general",
+  "claim": "Sergers matter most for knits, activewear, swimwear and chil",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0483": {
+  "product": "general",
+  "claim": "Differential feed is the most important feature; color-coded",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0484": {
+  "product": "general",
+  "claim": "Serger thread comes on large cones; regular thread may cause",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0485": {
+  "product": "general",
+  "claim": "Threading is more complex than on a regular machine, easier ",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0486": {
+  "product": "general",
+  "claim": "Dull needles are the top cause of skipped stitches and threa",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0487": {
+  "product": "general",
+  "claim": "Entry-level sergers listed at about $300 to $500; mid-range ",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/what-is-a-serger-and-do-you-need-one-your-complete-guide"
+ },
+ "C0488": {
+  "product": "general",
+  "claim": "Flat (narrow) edge for fabrics too heavy for a rolled edge: ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://fcs.mgcafe.uky.edu/sites/fcs.mgcafe.uky.edu/files/ct-mmb-197.pdf"
+ },
+ "C0489": {
+  "product": "general",
+  "claim": "Brother 1034D warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
  }
 }

@@ -1,0 +1,7 @@
+A serger is a sewing machine that sews a seam, trims the raw edge and wraps thread around that edge in one pass. Singer describes it the same way: a serger sews, trims and finishes a seam in one pass <Cite id="C0449" />. In North America the machine is called a serger, and everywhere else it is usually called an overlock machine or an overlocker <Cite id="C0458" />.
+
+That is the short answer to what is a serger, and it is the part most people need first. The rest of this guide explains how the machine does it, what the different stitches are for, what a serger cannot do, how a first session goes, and how to decide whether you need one at all. Nothing here assumes you have ever seen one threaded.
+
+A quick note on where the information comes from. This guide is research-based. We have not used or tested any serger ourselves. The facts come from manufacturer pages, a university extension guide from New Mexico State University, a second extension guide from Kentucky, a needle maker, a US sewing dealer and a reference work, and each figure carries a link to its source in the citations. The section at the end lists them. If you want to know how we work in general, read [how we review](/how-we-review/).
+
+If you are comparing a serger with the machine you already own, this page gives you the background and our articles on that comparison cover the side-by-side details when they are ready. If you are further along and want to see machines, the [sergers hub](/sergers/) lists every guide in this part of the site.
