@@ -2632,5 +2632,113 @@
   "claim": "Intended use",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/singer-travel-sewing-kit"
+ },
+ "C0440": {
+  "product": "general",
+  "claim": "Mechanical machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0441": {
+  "product": "general",
+  "claim": "Computerized machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0442": {
+  "product": "general",
+  "claim": "Overlockers trim raw edges and leave neat, stretchy seams th",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0443": {
+  "product": "general",
+  "claim": "Coverstitch machines do more than hemming",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0444": {
+  "product": "general",
+  "claim": "Brother embroidery machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0445": {
+  "product": "general",
+  "claim": "For quilting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C0446": {
+  "product": "general",
+  "claim": "An overlock (serger) trims, stitches and overcasts seams as ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0447": {
+  "product": "general",
+  "claim": "Overlocks sew up to 1,700 stitches per minute",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0448": {
+  "product": "general",
+  "claim": "Two-thread overlock",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C218/index.html"
+ },
+ "C0449": {
+  "product": "general",
+  "claim": "A serger sews, trims and finishes a seam in one pass; typica",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/singer-overlock-serger-machines"
+ },
+ "C0450": {
+  "product": "general",
+  "claim": "Differential feed controls the feed dogs to prevent puckerin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/singer-overlock-serger-machines"
+ },
+ "C0451": {
+  "product": "general",
+  "claim": "Mechanical machines were built from gears, shafts and levers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0452": {
+  "product": "general",
+  "claim": "Industrial machines are larger and faster, built for heavy-d",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0453": {
+  "product": "general",
+  "claim": "Lockstitch uses two threads, one from the needle and one fro",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0454": {
+  "product": "general",
+  "claim": "Longarm quilting machine",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Quilting"
+ },
+ "C0455": {
+  "product": "general",
+  "claim": "Brother US lists embroidery-only machines (e.g. PE545, 4 x 4",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/home/sewing-embroidery/embroidery-machines"
+ },
+ "C0456": {
+  "product": "general",
+  "claim": "Brother US sells 3- or 4-thread sergers with differential fe",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/home/sewing-embroidery/sergers"
+ },
+ "C0457": {
+  "product": "general",
+  "claim": "Most overlock machines have a knife that trims the edge as f",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overlock"
  }
 }
