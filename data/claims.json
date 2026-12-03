@@ -2932,5 +2932,77 @@
   "claim": "Brother 1034D warranty",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C0490": {
+  "product": "general",
+  "claim": "A conventional sewing machine sews about 600 stitches per mi",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0491": {
+  "product": "general",
+  "claim": "A serger does not replace a sewing machine: you still need o",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0492": {
+  "product": "general",
+  "claim": "Overlock stitches are interlocking loops made with one or tw",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0493": {
+  "product": "general",
+  "claim": "The 2-thread overlock finishes seam allowances and edges but",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0494": {
+  "product": "general",
+  "claim": "A serger is indispensable for stretchy aerobic wear, swimwea",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0495": {
+  "product": "general",
+  "claim": "Buy a serger locally if possible; ask about dealer servicing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://publications.mgcafe.uky.edu/files/fcs2802.pdf"
+ },
+ "C0496": {
+  "product": "general",
+  "claim": "A sewing machine forms a lockstitch from one top thread and ",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0497": {
+  "product": "general",
+  "claim": "On a regular machine a narrow zigzag or mock safety stitch a",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0498": {
+  "product": "general",
+  "claim": "A sewing machine does not trim while it sews; press seams op",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0499": {
+  "product": "general",
+  "claim": "For most hobbyists a sewing machine comes first; add a serge",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0500": {
+  "product": "general",
+  "claim": "Sergers need several thread cones, replacement knife blades,",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0501": {
+  "product": "general",
+  "claim": "A serger handles heavy, multi-layer quilting poorly because ",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
  }
 }

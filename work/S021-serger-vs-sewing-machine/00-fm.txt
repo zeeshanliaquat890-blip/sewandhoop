@@ -1,0 +1,32 @@
+---
+pageId: "S021"
+title: "Serger vs Sewing Machine"
+seoTitle: "Serger vs Sewing Machine: Which Do You Need First?"
+description: "Serger vs sewing machine, explained plainly: what each does, where each falls short, running costs, and which to buy first for knits, quilting and clothes."
+template: review
+contentType: "Comparison"
+primaryKeyword: "serger vs sewing machine"
+dek: "A plain comparison of the two machines: what each one does, what it cannot do, and which to buy first."
+status: draft
+publishAt: "2026-12-03"
+updatedAt: "2026-12-03"
+verdict:
+  headline: "Buy the sewing machine first; add a serger when knits or edge finishing slow you down."
+  summary: "A sewing machine makes buttonholes, zippers, topstitching and standard seams, which extension guides say a serger does not replace. A serger sews, trims and finishes a seam in one pass and suits stretch fabrics."
+  bestFor: "Sewing machine: anyone starting out, quilting, mending or making clothes. Serger: sewists with a machine who sew knits or lots of clothing."
+  skipIf: "Skip the serger for now if you mostly quilt, sew woven cotton, are learning the basics, or have little space."
+faq:
+  - q: "Is a serger better than a sewing machine?"
+    a: "Neither is better overall. A serger is better at trimming and finishing seams fast and at sewing stretch fabrics. A sewing machine is better at everything else, including buttonholes, zippers and topstitching. Extension guides say a serger does not replace a sewing machine."
+  - q: "Can I use a serger instead of a sewing machine?"
+    a: "Not for most projects. A serger does not make buttonholes, install zippers or topstitch, and its 2-thread stitch cannot sew regular seams. You could make simple knit items with a serger alone, but most sewists keep both machines."
+  - q: "Should a beginner buy a serger or a sewing machine?"
+    a: "Most beginners should buy a sewing machine first. It handles construction, buttonholes and zippers, and it can finish edges with a zigzag. Add a serger later, once knits or repetitive seam finishing become the part of sewing that slows you down."
+  - q: "Is a serger the same as an overlock machine?"
+    a: "Yes. Serger is the North American name and overlock machine, or overlocker, is used in many shops and manuals. They describe the same type of machine, which uses loopers and a trimming knife instead of a bobbin."
+  - q: "Can a regular sewing machine finish edges like a serger?"
+    a: "Partly. A narrow zigzag or mock overlock stitch can approximate an overlock on lighter knits, and an overcasting foot helps. It does not trim the edge as it sews, so you trim first and the result is bulkier."
+  - q: "Do quilters need a serger?"
+    a: "Usually not. Quilt piecing relies on exact seam allowances, and a serger's knife trims the edge you measure from. A dealer calls a serger less urgent for quilters. A better sewing machine will do more for a quilter."
+---
+
