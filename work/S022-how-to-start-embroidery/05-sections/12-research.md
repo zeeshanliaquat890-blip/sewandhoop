@@ -1,0 +1,3 @@
+## How this article was researched
+
+This guide is research-based. We have not used, owned or tested any embroidery machine, and nothing here comes from our own stitching. Facts came from manufacturer support pages (Brother, Singer, Baby Lock, OESD), a university extension guide (NMSU), a US sewing dealer, an embroidery designer's blog (Kimberbell), a university wiki (EduTechWiki) and Wikipedia. Each specification carries a claim ID that links to its source in the citations. Where a source was blocked or could not be confirmed, such as detailed thread-nest fixes, we left the detail out instead of guessing. Prices are US-dollar bands from US retailers, not live prices. See [how we review](/how-we-review/) for our method.

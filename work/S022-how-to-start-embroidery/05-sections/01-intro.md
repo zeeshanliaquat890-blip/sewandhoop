@@ -1,0 +1,7 @@
+To start embroidery, choose how you want to stitch, gather a small set of supplies, and learn three habits that matter more than any machine feature: hoop the fabric firmly, match the stabilizer to the fabric, and stitch a test before the real piece. That is the whole method. Everything below explains each step in plain words.
+
+Most beginners spend their first week worrying about the wrong thing, usually which machine to buy. The machine matters, but the quality of your first designs depends mostly on small choices: the stabilizer under the fabric, a fresh needle, and how tight the fabric sits in the hoop. This guide is organized around the order you will meet those choices, from the first decision to your first finished design.
+
+A note on where this comes from. This guide is research-based. We have not used or tested any embroidery machine ourselves. The facts come from machine makers' support pages, a stabilizer maker, a university extension guide, a US dealer, an embroidery designer's blog and a reference work, and each specification carries a link to its entry in the citations. If you want to know how we work in general, read [how we review](/how-we-review/).
+
+If you already know you want a machine and need a shortlist, go to our [embroidery machines for beginners](/embroidery-machine-for-beginners/) guide, or the [embroidery machines hub](/embroidery-machines/) for every guide in this part of the site. If you are not sure yet, read on. Understanding the process first makes a buying decision much easier.

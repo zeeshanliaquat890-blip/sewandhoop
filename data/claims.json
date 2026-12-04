@@ -3004,5 +3004,191 @@
   "claim": "A serger handles heavy, multi-layer quilting poorly because ",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://sewingmachinesplus.com/blogs/news/serger-vs-sewing-machine"
+ },
+ "C0502": {
+  "product": "general",
+  "claim": "File extensions by brand",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0503": {
+  "product": "general",
+  "claim": "Design file contents and setup",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0504": {
+  "product": "general",
+  "claim": "Supplies to keep",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0505": {
+  "product": "general",
+  "claim": "Standard single-head machine features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0506": {
+  "product": "general",
+  "claim": "NMSU needle advice",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C213/"
+ },
+ "C0507": {
+  "product": "general",
+  "claim": "NMSU drum test",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C213/"
+ },
+ "C0508": {
+  "product": "general",
+  "claim": "NMSU tension check",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C213/"
+ },
+ "C0509": {
+  "product": "general",
+  "claim": "Purpose of stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0510": {
+  "product": "general",
+  "claim": "How to choose a stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0511": {
+  "product": "general",
+  "claim": "Cut-away stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0512": {
+  "product": "general",
+  "claim": "Tear-away stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0513": {
+  "product": "general",
+  "claim": "Wash-away stabilizer and toppers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0514": {
+  "product": "general",
+  "claim": "Hooping stabilizer with fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/30-machine-embroidery-stabilizer-basics"
+ },
+ "C0515": {
+  "product": "general",
+  "claim": "Stabilizer starter set",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/embroidery-stabilizer-types"
+ },
+ "C0516": {
+  "product": "general",
+  "claim": "Puckering order of checks",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/embroidery-stabilizer-types"
+ },
+ "C0517": {
+  "product": "general",
+  "claim": "Dull or gummed needles",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/embroidery-stabilizer-types"
+ },
+ "C0518": {
+  "product": "general",
+  "claim": "Stabilizer for small or awkward pieces",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/embroidery-stabilizer-types"
+ },
+ "C0519": {
+  "product": "general",
+  "claim": "Towels and fleece",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-quick-reference-guide"
+ },
+ "C0520": {
+  "product": "general",
+  "claim": "Needle size by fabric (Singer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-quick-reference-guide"
+ },
+ "C0521": {
+  "product": "general",
+  "claim": "Brother embroidery needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_04_03.html"
+ },
+ "C0522": {
+  "product": "general",
+  "claim": "Brother embroidery thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/06_09_01.html"
+ },
+ "C0523": {
+  "product": "general",
+  "claim": "Fabric hanging off the table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/06_09_01.html"
+ },
+ "C0524": {
+  "product": "general",
+  "claim": "Hooping checks",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Hooping_and_stabilizing_in_computerized_embroidery"
+ },
+ "C0525": {
+  "product": "general",
+  "claim": "Every fabric needs stabilizer",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Hooping_and_stabilizing_in_computerized_embroidery"
+ },
+ "C0526": {
+  "product": "general",
+  "claim": "Terry cloth and T-shirt pairings",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Hooping_and_stabilizing_in_computerized_embroidery"
+ },
+ "C0527": {
+  "product": "general",
+  "claim": "Needle sizing explained",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://kimberbell.com/thekimberbellablog/the-finer-points-of-machine-embroidery-needles"
+ },
+ "C0528": {
+  "product": "general",
+  "claim": "Changing needles",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://kimberbell.com/thekimberbellablog/the-finer-points-of-machine-embroidery-needles"
+ },
+ "C0529": {
+  "product": "general",
+  "claim": "Sharp versus ballpoint",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://kimberbell.com/thekimberbellablog/the-finer-points-of-machine-embroidery-needles"
+ },
+ "C0530": {
+  "product": "general",
+  "claim": "Stabilizer families (Baby Lock)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/learn-and-create/inspiration/bevs-beginners-guide-to-embroidery-stabilizers"
+ },
+ "C0531": {
+  "product": "brother-se700",
+  "claim": "Embroidery area and built-in designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C0532": {
+  "product": "brother-se700",
+  "claim": "Design transfer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
  }
 }
