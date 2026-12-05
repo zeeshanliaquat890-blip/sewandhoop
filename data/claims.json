@@ -3190,5 +3190,53 @@
   "claim": "Design transfer",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C0533": {
+  "product": "general",
+  "claim": "Wire diamond threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Needle_threader"
+ },
+ "C0534": {
+  "product": "general",
+  "claim": "Wire threader method",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Needle_threader"
+ },
+ "C0535": {
+  "product": "general",
+  "claim": "Built-in threader preparation (Brother computerized model)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0536": {
+  "product": "general",
+  "claim": "Built-in threader steps (Brother computerized model)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0537": {
+  "product": "general",
+  "claim": "Threader and metallic thread (Brother)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0538": {
+  "product": "general",
+  "claim": "Threader cautions (Brother computerized model)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_02.html"
+ },
+ "C0539": {
+  "product": "general",
+  "claim": "Cannot thread the needle: causes (Brother)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/09_05_07.html"
+ },
+ "C0540": {
+  "product": "general",
+  "claim": "Needle insertion and size (iFixit, Brother CS6000i)",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.ifixit.com/Wiki/Brother_CS6000i_Needle_Threader_not_Working"
  }
 }
