@@ -3238,5 +3238,461 @@
   "claim": "Needle insertion and size (iFixit, Brother CS6000i)",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://www.ifixit.com/Wiki/Brother_CS6000i_Needle_Threader_not_Working"
+ },
+ "C0541": {
+  "product": "ricoma-em-1010",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0542": {
+  "product": "ricoma-em-1010",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0543": {
+  "product": "ricoma-em-1010",
+  "claim": "Maximum embroidery area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0544": {
+  "product": "ricoma-em-1010",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0545": {
+  "product": "ricoma-em-1010",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0546": {
+  "product": "ricoma-em-1010",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0547": {
+  "product": "ricoma-em-1010",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0548": {
+  "product": "ricoma-em-1010",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0549": {
+  "product": "ricoma-em-1010",
+  "claim": "Support",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0550": {
+  "product": "ricoma-em-1010",
+  "claim": "Hoop sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/10-needle-easy-to-use-embroidery-machine-for-beginners-with-10-1-touchscreen-panel"
+ },
+ "C0551": {
+  "product": "ricoma-creator",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0552": {
+  "product": "ricoma-creator",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0553": {
+  "product": "ricoma-creator",
+  "claim": "Maximum embroidery area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0554": {
+  "product": "ricoma-creator",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0555": {
+  "product": "ricoma-creator",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0556": {
+  "product": "ricoma-creator",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0557": {
+  "product": "ricoma-creator",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0558": {
+  "product": "ricoma-creator",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/creator-multi-needle-embroidery-machine-for-home-crafting"
+ },
+ "C0559": {
+  "product": "ricoma-swift-15",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0560": {
+  "product": "ricoma-swift-15",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0561": {
+  "product": "ricoma-swift-15",
+  "claim": "Maximum embroidery area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0562": {
+  "product": "ricoma-swift-15",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0563": {
+  "product": "ricoma-swift-15",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0564": {
+  "product": "ricoma-swift-15",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0565": {
+  "product": "ricoma-swift-15",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0566": {
+  "product": "ricoma-swift-15",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-15-needle-commercial-embroidery-machine-with-hd-touchscreen"
+ },
+ "C0567": {
+  "product": "ricoma-marquee-15",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0568": {
+  "product": "ricoma-marquee-15",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0569": {
+  "product": "ricoma-marquee-15",
+  "claim": "Maximum embroidery area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0570": {
+  "product": "ricoma-marquee-15",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0571": {
+  "product": "ricoma-marquee-15",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0572": {
+  "product": "ricoma-marquee-15",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0573": {
+  "product": "ricoma-marquee-15",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0574": {
+  "product": "ricoma-marquee-15",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0575": {
+  "product": "ricoma-marquee-15",
+  "claim": "Multi-head models in the Marquee line",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-15-needle-commercial-embroidery-machine-with-10-1-touchscreen-panel"
+ },
+ "C0576": {
+  "product": "ricoma-marquee-2",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0577": {
+  "product": "ricoma-marquee-2",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0578": {
+  "product": "ricoma-marquee-2",
+  "claim": "Maximum embroidery area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0579": {
+  "product": "ricoma-marquee-2",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0580": {
+  "product": "ricoma-marquee-2",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0581": {
+  "product": "ricoma-marquee-2",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0582": {
+  "product": "ricoma-marquee-2",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0583": {
+  "product": "ricoma-marquee-2",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0584": {
+  "product": "ricoma-marquee-2",
+  "claim": "Availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0585": {
+  "product": "ricoma-marquee-2",
+  "claim": "Independent presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0586": {
+  "product": "ricoma-marquee-2",
+  "claim": "Customer support",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/marquee-2-advanced-independent-presser-foot-15-needle-embroidery-machine"
+ },
+ "C0587": {
+  "product": "babylock-venture-2",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/venture-2"
+ },
+ "C0588": {
+  "product": "babylock-venture-2",
+  "claim": "Maximum embroidery field",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/venture-2"
+ },
+ "C0589": {
+  "product": "babylock-venture-2",
+  "claim": "Embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/venture-2"
+ },
+ "C0590": {
+  "product": "babylock-venture-2",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/venture-2"
+ },
+ "C0591": {
+  "product": "babylock-venture-2",
+  "claim": "Cap frames",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://media.rainpos.com/2069/_l_b_lbsp_bmvt10_2_venture2_web.pdf"
+ },
+ "C0592": {
+  "product": "babylock-venture-2",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://media.rainpos.com/2069/_l_b_lbsp_bmvt10_2_venture2_web.pdf"
+ },
+ "C0593": {
+  "product": "babylock-venture-2",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bmvt10-2; https://www.qualitysewing.com/products/baby-lock-venture-2-10-needle-embroidery-machine"
+ },
+ "C0594": {
+  "product": "babylock-venture-2",
+  "claim": "Built-in designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/venture-2"
+ },
+ "C0595": {
+  "product": "babylock-valiant",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/valiant"
+ },
+ "C0596": {
+  "product": "babylock-valiant",
+  "claim": "Maximum embroidery field",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/valiant"
+ },
+ "C0597": {
+  "product": "babylock-valiant",
+  "claim": "Embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/valiant"
+ },
+ "C0598": {
+  "product": "babylock-valiant",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/valiant"
+ },
+ "C0599": {
+  "product": "babylock-valiant",
+  "claim": "Cap frames",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://stonybrooksewandvac.com/wp-content/uploads/2019/05/valiant_spec_web.pdf"
+ },
+ "C0600": {
+  "product": "babylock-valiant",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://stonybrooksewandvac.com/wp-content/uploads/2019/05/valiant_spec_web.pdf; https://sewingmachinesplus.com/products/babylock-valiant-10-needle"
+ },
+ "C0601": {
+  "product": "babylock-valiant",
+  "claim": "Price band",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/babylock-valiant-10-needle"
+ },
+ "C0602": {
+  "product": "babylock-valiant",
+  "claim": "Built-in designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/valiant"
+ },
+ "C0603": {
+  "product": "barudan-xl2",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.barudanamerica.com/single-head-machines/"
+ },
+ "C0604": {
+  "product": "barudan-xl2",
+  "claim": "Maximum speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.barudanamerica.com/single-head-machines/"
+ },
+ "C0605": {
+  "product": "barudan-xl2",
+  "claim": "Cap arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.barudanamerica.com/single-head-machines/"
+ },
+ "C0606": {
+  "product": "barudan-xl2",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.barudanamerica.com/single-head-machines/"
+ },
+ "C0607": {
+  "product": "barudan-xl2",
+  "claim": "Price",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.barudanamerica.com/single-head-machines/"
+ },
+ "C0608": {
+  "product": "brother-prs100",
+  "claim": "Flat-brim cap frame compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prcf5"
+ },
+ "C0609": {
+  "product": "brother-pr680w",
+  "claim": "Dealer price",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/brother-pr680w"
+ },
+ "C0610": {
+  "product": "general",
+  "claim": "Cap frame embroidery area (Brother wide cap frame)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0611": {
+  "product": "general",
+  "claim": "Cap frame needs a driver and mounting jig",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0612": {
+  "product": "general",
+  "claim": "Ease of hooping by cap type (Brother)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0613": {
+  "product": "general",
+  "claim": "Caps Brother does not recommend",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0614": {
+  "product": "general",
+  "claim": "Cap fabrics Brother recommends",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0615": {
+  "product": "general",
+  "claim": "Mark the centerline before framing a low-profile cap",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0616": {
+  "product": "general",
+  "claim": "Cap frame driver setup (Brother)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
  }
 }
