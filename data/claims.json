@@ -3862,5 +3862,53 @@
   "claim": "Hatch free trial platform",
   "status": "Verified -- primary source",
   "sourceUrl": "https://hatchembroidery.com/features/auto-digitizing"
+ },
+ "C0645": {
+  "product": "general",
+  "claim": "Sewing with the presser foot up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C0646": {
+  "product": "general",
+  "claim": "Handwheel direction and timing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C0647": {
+  "product": "general",
+  "claim": "Thread type for household machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C0648": {
+  "product": "general",
+  "claim": "Where thread loops show the problem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C0649": {
+  "product": "general",
+  "claim": "Needle care and pulling fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/troubleshooting-tips-389058"
+ },
+ "C0650": {
+  "product": "general",
+  "claim": "Thread bunching underneath: three causes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.brother-usa.com/app/answers/detail/a_id/79692/~/thread-bunching-on-the-under-side-of-the-material"
+ },
+ "C0651": {
+  "product": "general",
+  "claim": "Tangled thread, rattling noise, clearing the bobbin area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=us&lang=en&prod=hf_xm2701eus&faqid=faqh00100036_030"
+ },
+ "C0652": {
+  "product": "general",
+  "claim": "Feed dogs, foot, lint and needle size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.brother-usa.com/app/answers/detail/a_id/186779/~/fabric-is-not-feeding-properly-(bunching,-gathering,-or-puckering)"
  }
 }
