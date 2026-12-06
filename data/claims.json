@@ -3694,5 +3694,173 @@
   "claim": "Cap frame driver setup (Brother)",
   "status": "Verified -- primary source",
   "sourceUrl": "https://support.brother.com/g/s/hf/pdf_pub/accessories/manual/prpcfh_om_ap.pdf"
+ },
+ "C0617": {
+  "product": "general",
+  "claim": "Stitch types in a design",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0618": {
+  "product": "general",
+  "claim": "Creating a stitchable file takes time and software",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0619": {
+  "product": "general",
+  "claim": "Hatch Embroidery release",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0620": {
+  "product": "general",
+  "claim": "Pull compensation defined",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0621": {
+  "product": "general",
+  "claim": "Push effect",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0622": {
+  "product": "general",
+  "claim": "Without compensation; what affects the amount",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0623": {
+  "product": "general",
+  "claim": "Pull compensation default in one program",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/tutorial-editing-a-digitized-embroidery-file/"
+ },
+ "C0624": {
+  "product": "general",
+  "claim": "Satin column and underlay options",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/stitches/satin-column/"
+ },
+ "C0625": {
+  "product": "general",
+  "claim": "Compensation settings in Ink/Stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/stitches/satin-column/"
+ },
+ "C0626": {
+  "product": "general",
+  "claim": "Fill stitch parameters and underlay",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/stitches/fill-stitch/"
+ },
+ "C0627": {
+  "product": "general",
+  "claim": "Narrow satin and small lettering",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/fonts/"
+ },
+ "C0628": {
+  "product": "general",
+  "claim": "How fonts are digitized",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/fonts/"
+ },
+ "C0629": {
+  "product": "general",
+  "claim": "Digitizing workflow",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C0630": {
+  "product": "general",
+  "claim": "Preparing a bitmap",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C0631": {
+  "product": "general",
+  "claim": "Choosing the file format",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C0632": {
+  "product": "general",
+  "claim": "Test fabric and what to look for",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C0633": {
+  "product": "general",
+  "claim": "What Ink/Stitch is",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/"
+ },
+ "C0634": {
+  "product": "general",
+  "claim": "Ink/Stitch can write these formats",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/file-formats/"
+ },
+ "C0635": {
+  "product": "general",
+  "claim": "Trims and jump stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/commands/"
+ },
+ "C0636": {
+  "product": "general",
+  "claim": "Auto-digitizing suits clean artwork",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/features/auto-digitizing"
+ },
+ "C0637": {
+  "product": "general",
+  "claim": "Edit after auto-digitizing; fewer colors",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/features/auto-digitizing"
+ },
+ "C0638": {
+  "product": "general",
+  "claim": "Photo stitching tools exist",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/features/auto-digitizing"
+ },
+ "C0639": {
+  "product": "general",
+  "claim": "Complex raster art causes problems",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/tutorial-digitizing-an-image-for-embroidery/"
+ },
+ "C0640": {
+  "product": "general",
+  "claim": "Assign each color a role",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/tutorial-digitizing-an-image-for-embroidery/"
+ },
+ "C0641": {
+  "product": "general",
+  "claim": "Vector vs bitmap input; auto results",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Stitch_Era_-_simple_digitizing"
+ },
+ "C0642": {
+  "product": "general",
+  "claim": "Stacked layers and stitch order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Stitch_Era_-_simple_digitizing"
+ },
+ "C0643": {
+  "product": "general",
+  "claim": "PE-DESIGN 11 digitizing tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/PEDESIGN11"
+ },
+ "C0644": {
+  "product": "general",
+  "claim": "Hatch free trial platform",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/features/auto-digitizing"
  }
 }
