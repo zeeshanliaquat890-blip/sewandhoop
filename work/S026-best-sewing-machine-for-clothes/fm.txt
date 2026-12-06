@@ -1,0 +1,98 @@
+---
+pageId: "S026"
+title: "Best Sewing Machine for Clothes"
+seoTitle: "Best Sewing Machines for Making Clothes: 10 Top Picks"
+description: "Ten of the best sewing machines for making clothes, ranked by buttonholes, fabric feeding, workspace, US warranty and price band, from a research review."
+template: roundup
+contentType: "Buying Guide"
+primaryKeyword: "best sewing machine for clothes"
+dek: "Ten machines ranked for garment sewing, checked against the makers' US pages."
+status: ready
+publishAt: "2026-12-06"
+updatedAt: "2026-12-06"
+products:
+  - id: "brother-cs7000x"
+    rank: 1
+    role: "Best overall"
+    bestFor: "Sewists who want one machine for garments, hems and easy buttonholes"
+    verdict: "Seven one-step buttonhole styles, 70 stitches, a free arm and a walking foot in the $200–$300 band."
+    pros: ["Seven one-step buttonhole styles", "Free arm", "Walking foot included"]
+    cons: ["Not marketed as heavy duty", "Top speed is modest"]
+  - id: "brother-gx37"
+    rank: 2
+    role: "Best under $200"
+    bestFor: "First-time garment sewists on a tight budget"
+    verdict: "A one-step buttonhole, free arm and needle threader for under $200."
+    pros: ["Lowest price band here", "One-step buttonhole", "Free arm"]
+    cons: ["One buttonhole style", "No speed or build figures verified"]
+  - id: "brother-se725"
+    rank: 3
+    role: "Best for personalizing clothes"
+    bestFor: "Sewists who also want small embroidered designs on garments"
+    verdict: "Sews with 103 stitches and embroiders in a 4 by 4 inch field."
+    pros: ["Sews and embroiders", "Ten one-step buttonholes", "Thread cutter"]
+    cons: ["Small embroidery field", "Embroidery supplies add cost"]
+  - id: "juki-hzl-nx7"
+    rank: 4
+    role: "Best for slippery and stretchy fabric"
+    bestFor: "Sewists of silky, jersey or shifting fabric who buy from a dealer"
+    verdict: "A dual feed, 20 buttonholes and 12 inches of throat space."
+    pros: ["Dual feed", "Automatic thread trimming", "12 inch throat space"]
+    cons: ["Dealer purchase", "Price band not verified"]
+  - id: "brother-bq2500"
+    rank: 5
+    role: "Best for large, bulky garments"
+    bestFor: "Sewists of full skirts, coats and big sleeves"
+    verdict: "11.25 inches of workspace, 14 one-step buttonholes and a dual feed foot."
+    pros: ["11.25 inch workspace", "Automatic height adjuster", "Thread cutter"]
+    cons: ["Heavy at about 34 lb", "Price band not verified"]
+  - id: "brother-bq950"
+    rank: 6
+    role: "Best for sewing every week"
+    bestFor: "Frequent sewists who want fewer steps per seam"
+    verdict: "Ten one-step buttonholes, needle up/down and an automatic thread cutter."
+    pros: ["Needle up/down", "Thread cutter", "Ten buttonhole styles"]
+    cons: ["Price band not verified", "More machine than a casual sewist needs"]
+  - id: "juki-hzl-f600"
+    rank: 7
+    role: "Best lightweight dealer-backed machine"
+    bestFor: "Sewists who want many buttonhole styles and local service"
+    verdict: "Sixteen automatic buttonholes, a walking foot and thread trimming at 21.6 lb."
+    pros: ["16 buttonhole styles", "Thread trimming", "Dealer support"]
+    cons: ["Dealer purchase", "Price band not verified"]
+  - id: "singer-m3500"
+    rank: 8
+    role: "Best simple dial machine"
+    bestFor: "Sewists who prefer dials for simple garments and alterations"
+    verdict: "A dial machine with a free arm, one-step buttonhole and metal interior frame."
+    pros: ["Free arm", "One-step buttonhole", "Metal interior frame"]
+    cons: ["Small sewing space", "Short stitch list"]
+  - id: "babylock-jazz-ii"
+    rank: 9
+    role: "Best roomy machine with dealer service"
+    bestFor: "Sewists of bulky garments who want a local dealer"
+    verdict: "Twelve inches of space right of the needle and a knee lift."
+    pros: ["12 inch workspace", "Knee lift", "Dealer service"]
+    cons: ["High price band", "Heavier to move"]
+  - id: "brother-pq1500sl"
+    rank: 10
+    role: "Best second machine for tailoring"
+    bestFor: "Sewists who make tailored garments and own another machine"
+    verdict: "A fast straight-stitch machine with a walking foot, thread cutter and knee lifter."
+    pros: ["1,500 stitches per minute maximum", "Walking foot", "Thread cutter"]
+    cons: ["Straight stitch only", "No buttonholes"]
+faq:
+  - q: "What is the best sewing machine for clothes?"
+    a: "For most home sewists the Brother CS7000X is the best all-round pick here, because Brother lists seven one-step buttonhole styles, 70 stitches and a free arm. The Brother GX37 is the budget pick. Either handles shirts, skirts and hems."
+  - q: "What is the best sewing machine for making clothes from patterns?"
+    a: "Pick for the fabric you sew most. The CS7000X suits mixed projects, the Juki HZL-NX7 lists a dual feed for slippery or stretchy fabric, and the Brother BQ2500 gives the most room for big garments."
+  - q: "Do I need a serger to make clothes?"
+    a: "No. A zigzag on a regular machine can finish seams, though sergers matter most for knits. A serger does not make buttonholes or sew zippers, so you still need a regular machine."
+  - q: "What stitch should I use for stretchy knit fabric?"
+    a: "NMSU Extension suggests a narrow, close zigzag about 1/8 inch wide for stretchable knits. Pair it with a jersey or stretch needle and test on a scrap first."
+  - q: "Is a computerized machine better for clothes?"
+    a: "Not always. Computerized machines add one-step buttonholes, needle up/down and thread cutters, which help with garments. A mechanical machine can sew excellent seams too, with a simpler dial and fewer features."
+  - q: "Can an embroidery machine sew clothes?"
+    a: "Combination machines like the Brother SE725 sew and embroider. Embroidery-only machines cannot sew seams, so check that the model lists built-in sewing stitches."
+---
+

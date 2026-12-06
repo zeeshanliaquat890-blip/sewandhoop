@@ -1,0 +1,2 @@
+# S026 brief
+Pack A. H1 "Best Sewing Machine for Clothes". seoTitle "Best Sewing Machines for Making Clothes: 10 Top Picks". Primary keyword in first sentence; secondary keywords in seoTitle/headings. Links: /sewing-machine-for-clothes/, /best-sewing-machine-for-beginners/, /what-is-a-serger/, /serger-vs-sewing-machine/, /best-embroidery-machine/, /how-to-sew-a-hem/, /best-heavy-duty-sewing-machine/, /how-we-review/. Tools: machine-finder, machine-comparison.
