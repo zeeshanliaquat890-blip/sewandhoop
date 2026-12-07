@@ -16,5 +16,17 @@
   "theme": "build",
   "frequency": "recurring",
   "direction": "recurring praise"
+ },
+ "R0004": {
+  "product": "janome-hd9v3",
+  "theme": "build",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0005": {
+  "product": "janome-brand",
+  "theme": "service and warranty",
+  "frequency": "recurring",
+  "direction": "mixed"
  }
 }

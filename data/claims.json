@@ -4396,5 +4396,521 @@
   "claim": "US warranty",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://www.qvc.com/p/janome-mod-19-sewing-machine/F249450"
+ },
+ "C0734": {
+  "product": "janome-780dc",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0735": {
+  "product": "janome-780dc",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0736": {
+  "product": "janome-780dc",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0737": {
+  "product": "janome-780dc",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0738": {
+  "product": "janome-780dc",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0739": {
+  "product": "janome-780dc",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0740": {
+  "product": "janome-780dc",
+  "claim": "Needle up/down and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0741": {
+  "product": "janome-780dc",
+  "claim": "Frame and feed system",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0742": {
+  "product": "janome-780dc",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0743": {
+  "product": "janome-780dc",
+  "claim": "Included feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewingmachinesplus.com/media/products/Janome/janome-780dc/brochure.pdf"
+ },
+ "C0744": {
+  "product": "janome-780dc",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-780dc"
+ },
+ "C0745": {
+  "product": "janome-780dc",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0746": {
+  "product": "janome-780dc",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0747": {
+  "product": "janome-725s",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0748": {
+  "product": "janome-725s",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0749": {
+  "product": "janome-725s",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0750": {
+  "product": "janome-725s",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0751": {
+  "product": "janome-725s",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0752": {
+  "product": "janome-725s",
+  "claim": "Frame",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0753": {
+  "product": "janome-725s",
+  "claim": "Included feet",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0754": {
+  "product": "janome-725s",
+  "claim": "Foot pressure and lift",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0755": {
+  "product": "janome-725s",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-001sewist725s"
+ },
+ "C0756": {
+  "product": "janome-725s",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0757": {
+  "product": "janome-725s",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0758": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0759": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0760": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0761": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Quilting extras included",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0762": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0763": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Feed system and bobbin",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0764": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Maximum stitch width and length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0765": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Features",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0766": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-5300qdc-lbq-laundry-basket-quilt-edition-sewing-and-quilting-machine"
+ },
+ "C0767": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0768": {
+  "product": "janome-5300qdc-lbq",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0769": {
+  "product": "janome-mc6650",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0770": {
+  "product": "janome-mc6650",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0771": {
+  "product": "janome-mc6650",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0772": {
+  "product": "janome-mc6650",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0773": {
+  "product": "janome-mc6650",
+  "claim": "Workspace",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0774": {
+  "product": "janome-mc6650",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0775": {
+  "product": "janome-mc6650",
+  "claim": "Included feet",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0776": {
+  "product": "janome-mc6650",
+  "claim": "Features",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0777": {
+  "product": "janome-mc6650",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-mc6650-sewing-quilting-machine"
+ },
+ "C0778": {
+  "product": "janome-mc6650",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0779": {
+  "product": "janome-mc6650",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0780": {
+  "product": "janome-skyline-s8",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0781": {
+  "product": "janome-skyline-s8",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0782": {
+  "product": "janome-skyline-s8",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0783": {
+  "product": "janome-skyline-s8",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0784": {
+  "product": "janome-skyline-s8",
+  "claim": "Workspace right of the needle",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0785": {
+  "product": "janome-skyline-s8",
+  "claim": "Needle threader and thread cutter",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0786": {
+  "product": "janome-skyline-s8",
+  "claim": "Fabric feeding",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0787": {
+  "product": "janome-skyline-s8",
+  "claim": "Included quilting extras",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0788": {
+  "product": "janome-skyline-s8",
+  "claim": "Display and tension",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0789": {
+  "product": "janome-skyline-s8",
+  "claim": "Bobbin type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/13632/Skyline8_Sell_Sheet.pdf"
+ },
+ "C0790": {
+  "product": "janome-skyline-s8",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-skyline-8-sewing-quilting-machine"
+ },
+ "C0791": {
+  "product": "janome-skyline-s8",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0792": {
+  "product": "janome-skyline-s8",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0793": {
+  "product": "janome-skyline-s9",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0794": {
+  "product": "janome-skyline-s9",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0795": {
+  "product": "janome-skyline-s9",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0796": {
+  "product": "janome-skyline-s9",
+  "claim": "Embroidery area, maximum",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0797": {
+  "product": "janome-skyline-s9",
+  "claim": "Built-in embroidery designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0798": {
+  "product": "janome-skyline-s9",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0799": {
+  "product": "janome-skyline-s9",
+  "claim": "Wi-Fi",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0800": {
+  "product": "janome-skyline-s9",
+  "claim": "Needle threader and thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0801": {
+  "product": "janome-skyline-s9",
+  "claim": "Fabric feeding",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0802": {
+  "product": "janome-skyline-s9",
+  "claim": "Display",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0314/5708/3530/files/skyline-s9-fb.pdf"
+ },
+ "C0803": {
+  "product": "janome-skyline-s9",
+  "claim": "Price band",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-skyline-s9-sewing-and-embroidery"
+ },
+ "C0804": {
+  "product": "janome-skyline-s9",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0805": {
+  "product": "janome-skyline-s9",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0806": {
+  "product": "janome-hd9v3",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0807": {
+  "product": "janome-hd9v3",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0808": {
+  "product": "janome-hd9v3",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0809": {
+  "product": "janome-hd9v3",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0810": {
+  "product": "janome-hd9v3",
+  "claim": "Maximum stitch length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0811": {
+  "product": "janome-hd9v3",
+  "claim": "Presser foot pressure",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0812": {
+  "product": "janome-hd9v3",
+  "claim": "Needle threader and thread cutter",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0813": {
+  "product": "janome-hd9v3",
+  "claim": "Knee lift",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0814": {
+  "product": "janome-hd9v3",
+  "claim": "Bobbin and tension",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0815": {
+  "product": "janome-hd9v3",
+  "claim": "Build",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0816": {
+  "product": "janome-hd9v3",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd9v3-professional-heavy-duty-sewing-quilting-machine"
+ },
+ "C0817": {
+  "product": "janome-hd9v3",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0818": {
+  "product": "janome-hd9v3",
+  "claim": "Sold through",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0819": {
+  "product": "general",
+  "claim": "Janome warranty terms",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
  }
 }
