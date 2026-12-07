@@ -3958,5 +3958,443 @@
   "claim": "Singer says Class 66, Class 15 and Class 15J bobbins are ver",
   "status": "Verified -- primary source",
   "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C0661": {
+  "product": "brother-xm2701",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0662": {
+  "product": "brother-xm2701",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0663": {
+  "product": "brother-xm2701",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0664": {
+  "product": "brother-xm2701",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0665": {
+  "product": "brother-xm2701",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0666": {
+  "product": "brother-xm2701",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0667": {
+  "product": "brother-xm2701",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0668": {
+  "product": "brother-xm2701",
+  "claim": "Top drop-in bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0669": {
+  "product": "brother-xm2701",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0670": {
+  "product": "brother-xm2701",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C0671": {
+  "product": "brother-lx3817",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0672": {
+  "product": "brother-lx3817",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0673": {
+  "product": "brother-lx3817",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0674": {
+  "product": "brother-lx3817",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0675": {
+  "product": "brother-lx3817",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0676": {
+  "product": "brother-lx3817",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0677": {
+  "product": "brother-lx3817",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0678": {
+  "product": "brother-lx3817",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0679": {
+  "product": "brother-lx3817",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0680": {
+  "product": "brother-lx3817",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/lx3817"
+ },
+ "C0681": {
+  "product": "brother-cs6000i",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0682": {
+  "product": "brother-cs6000i",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0683": {
+  "product": "brother-cs6000i",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0684": {
+  "product": "brother-cs6000i",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0685": {
+  "product": "brother-cs6000i",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0686": {
+  "product": "brother-cs6000i",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0687": {
+  "product": "brother-cs6000i",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0688": {
+  "product": "brother-cs6000i",
+  "claim": "Included extras",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0689": {
+  "product": "brother-cs6000i",
+  "claim": "Speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0690": {
+  "product": "brother-cs6000i",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0691": {
+  "product": "brother-cs6000i",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs6000i"
+ },
+ "C0692": {
+  "product": "brother-xr9550",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0693": {
+  "product": "brother-xr9550",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0694": {
+  "product": "brother-xr9550",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0695": {
+  "product": "brother-xr9550",
+  "claim": "Needle threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0696": {
+  "product": "brother-xr9550",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0697": {
+  "product": "brother-xr9550",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0698": {
+  "product": "brother-xr9550",
+  "claim": "Included extras",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0699": {
+  "product": "brother-xr9550",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0700": {
+  "product": "brother-xr9550",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0701": {
+  "product": "brother-xr9550",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr9550"
+ },
+ "C0702": {
+  "product": "singer-m1500",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0703": {
+  "product": "singer-m1500",
+  "claim": "Stitch applications",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0704": {
+  "product": "singer-m1500",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0705": {
+  "product": "singer-m1500",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0706": {
+  "product": "singer-m1500",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0707": {
+  "product": "singer-m1500",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0708": {
+  "product": "singer-m1500",
+  "claim": "Sewing space, needle to tower",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0709": {
+  "product": "singer-m1500",
+  "claim": "Front-loading bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0710": {
+  "product": "singer-m1500",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0711": {
+  "product": "singer-m1500",
+  "claim": "Availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0712": {
+  "product": "singer-m1500",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m1500-sewing-machine"
+ },
+ "C0713": {
+  "product": "janome-2212",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0714": {
+  "product": "janome-2212",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0715": {
+  "product": "janome-2212",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0716": {
+  "product": "janome-2212",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0717": {
+  "product": "janome-2212",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0718": {
+  "product": "janome-2212",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0719": {
+  "product": "janome-2212",
+  "claim": "Drop feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0720": {
+  "product": "janome-2212",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0721": {
+  "product": "janome-2212",
+  "claim": "Maximum stitch width and length",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0722": {
+  "product": "janome-2212",
+  "claim": "Sold through",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/2212/"
+ },
+ "C0723": {
+  "product": "janome-2212",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C0724": {
+  "product": "janome-mod-19",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0725": {
+  "product": "janome-mod-19",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0726": {
+  "product": "janome-mod-19",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0727": {
+  "product": "janome-mod-19",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0728": {
+  "product": "janome-mod-19",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0729": {
+  "product": "janome-mod-19",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0730": {
+  "product": "janome-mod-19",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0731": {
+  "product": "janome-mod-19",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0732": {
+  "product": "janome-mod-19",
+  "claim": "Sold through",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/mod-19/"
+ },
+ "C0733": {
+  "product": "janome-mod-19",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.qvc.com/p/janome-mod-19-sewing-machine/F249450"
  }
 }
