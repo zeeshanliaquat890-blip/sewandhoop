@@ -3910,5 +3910,53 @@
   "claim": "Feed dogs, foot, lint and needle size",
   "status": "Verified -- primary source",
   "sourceUrl": "https://help.brother-usa.com/app/answers/detail/a_id/186779/~/fabric-is-not-feeding-properly-(bunching,-gathering,-or-puckering)"
+ },
+ "C0653": {
+  "product": "general",
+  "claim": "A bobbin is a spindle or cylinder, with or without flanges, ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Bobbin"
+ },
+ "C0654": {
+  "product": "general",
+  "claim": "Class 15 transparent bobbin: 7/16 in (12 mm) high, 13/16 in ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-choose-the-right-singer-bobbin-389067"
+ },
+ "C0655": {
+  "product": "general",
+  "claim": "Class 66 transparent bobbin: 5/16 in (10 mm) high, 13/16 in ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-choose-the-right-singer-bobbin-389067"
+ },
+ "C0656": {
+  "product": "general",
+  "claim": "Use only bobbins of the same class/style as those that come ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-choose-the-right-singer-bobbin-389067"
+ },
+ "C0657": {
+  "product": "general",
+  "claim": "Winding: wind only empty bobbins; do not overfill, the bobbi",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-choose-the-right-singer-bobbin-389067"
+ },
+ "C0658": {
+  "product": "general",
+  "claim": "A mismatched bobbin can cause tension inconsistencies, skipp",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/bobbin-types-for-sewing-machines"
+ },
+ "C0659": {
+  "product": "general",
+  "claim": "Prewound bobbins come in standard styles such as Class 15, L",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/bobbin-types-for-sewing-machines"
+ },
+ "C0660": {
+  "product": "general",
+  "claim": "Singer says Class 66, Class 15 and Class 15J bobbins are ver",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
  }
 }
