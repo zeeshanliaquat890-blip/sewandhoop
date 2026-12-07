@@ -1343,7 +1343,7 @@
   "type": "Sewing and quilting machine",
   "asin": null,
   "amazonQuery": "brother xm2701 sewing machine",
-  "image": null,
+  "image": "/images/products/brother-xm2701.webp",
   "priceRange": "$100–$200",
   "specs": {
    "Type": "Sewing and quilting machine",
@@ -1368,7 +1368,7 @@
   "type": "Sewing machine",
   "asin": null,
   "amazonQuery": "brother lx3817 sewing machine",
-  "image": null,
+  "image": "/images/products/brother-lx3817.webp",
   "priceRange": "Under $150",
   "specs": {
    "Type": "Sewing machine",
@@ -1394,7 +1394,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "brother cs6000i sewing machine",
-  "image": null,
+  "image": "/images/products/brother-cs6000i.webp",
   "priceRange": "$200–$300",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -1420,7 +1420,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "brother xr9550 sewing machine",
-  "image": null,
+  "image": "/images/products/brother-xr9550.webp",
   "priceRange": "$200–$300",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -1445,7 +1445,7 @@
   "type": "Portable dial-select sewing machine",
   "asin": null,
   "amazonQuery": "singer m1500 sewing machine",
-  "image": null,
+  "image": "/images/products/singer-m1500.webp",
   "priceRange": "$100–$200",
   "specs": {
    "Type": "Portable dial-select sewing machine",
@@ -1470,7 +1470,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "janome 2212 sewing machine",
-  "image": null,
+  "image": "/images/products/janome-2212.webp",
   "priceRange": null,
   "specs": {
    "Type": "Mechanical sewing machine",
@@ -1495,7 +1495,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "janome mod-19 sewing machine",
-  "image": null,
+  "image": "/images/products/janome-mod-19.webp",
   "priceRange": null,
   "specs": {
    "Type": "Mechanical sewing machine",
