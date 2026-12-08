@@ -1,0 +1,5 @@
+## What this means for choosing an embroidery machine
+
+You do not buy a machine for its stitches. Every embroidery machine stitches running, satin and fill from the design file. What differs is how well it holds the fabric, how it trims and changes colors <Cite id="C0905" />, and how easy the software makes it to adjust a design. If you plan to edit designs, read [how to digitize for embroidery](/how-to-digitize-for-embroidery/) first, because the settings above are where you will spend your time.
+
+When you are ready to compare machines, [embroidery machines for beginners](/embroidery-machine-for-beginners/) and [best embroidery machines for home use](/best-embroidery-machine/) are the places to start, and [how to start embroidery](/how-to-start-embroidery/) explains the first project. For thread, see [best embroidery thread](/best-embroidery-thread/). The [embroidery machines hub](/embroidery-machines/) gathers everything in one place. This embroidery guide stays here whenever you need a refresher.

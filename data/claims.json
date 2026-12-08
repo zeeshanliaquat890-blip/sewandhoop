@@ -5404,5 +5404,77 @@
   "claim": "Binding the hoop",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.needlenthread.com/2015/06/hand-embroidery-tips-for-beginners-and-beyond.html"
+ },
+ "C0902": {
+  "product": "general",
+  "claim": "Machine stitch types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0903": {
+  "product": "general",
+  "claim": "Connector and jump stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0904": {
+  "product": "general",
+  "claim": "Lock stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0905": {
+  "product": "general",
+  "claim": "Automatic trim and color change",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Machine_embroidery"
+ },
+ "C0906": {
+  "product": "general",
+  "claim": "Machine satin stitch use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Satin_stitch"
+ },
+ "C0907": {
+  "product": "general",
+  "claim": "Push and pull defined",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0908": {
+  "product": "general",
+  "claim": "Where uncorrected pull shows",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0909": {
+  "product": "general",
+  "claim": "What changes the amount of pull",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0910": {
+  "product": "general",
+  "claim": "Underlay types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0911": {
+  "product": "general",
+  "claim": "No universal formula",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://wilcom.com/resources/blog/push-and-pull-compensation"
+ },
+ "C0912": {
+  "product": "general",
+  "claim": "Underlay defined",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Embroidery_concepts"
+ },
+ "C0913": {
+  "product": "general",
+  "claim": "Density example",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://edutechwiki.unige.ch/en/Embroidery_concepts"
  }
 }

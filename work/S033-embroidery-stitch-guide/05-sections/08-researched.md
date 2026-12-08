@@ -1,0 +1,3 @@
+## How this article was researched
+
+This guide is research-based. We have not stitched these designs ourselves. The general stitch descriptions come from Wikipedia's articles on machine embroidery and satin stitch. The explanations of pull, push and underlay come from a digitizing software maker's published notes and a university course wiki, and we name them as such. Each figure links to its entry in the citations. We could not verify maximum satin widths, stitch length limits or standard density ranges from a primary source, so we left them out. Read more about our approach on the [how we review](/how-we-review/) page.
