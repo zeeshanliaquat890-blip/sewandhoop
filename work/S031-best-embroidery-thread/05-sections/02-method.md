@@ -1,0 +1,7 @@
+## How these ten threads were chosen
+
+Most thread lists mix machine thread with hand-stitching floss or quilting cotton. This one is only about thread you load on a machine embroidery needle, and every pick has a job no other pick holds.
+
+Each thread needed a maker page or manufacturer brochure that states the fiber, the weight and the spool size. Madeira USA, Amann USA and Sulky publish those pages, and A&E publishes a brochure for Robison-Anton. Where a maker states a figure, the claim is tied to a source you can check through the small citation numbers. Prices come from authorized US dealer listings and are shown as bands only, since Madeira shows prices to logged-in accounts. We left out Floriani, because its own site would not load and the dealer pages we reached did not give enough agreed detail, and we left out Brother's own thread sets because the page we read did not state the fiber.
+
+This is a research-based guide. We have not stitched with any of these threads or measured them. The owner patterns that appear come from forum discussions and are labeled as such, and several threads have no usable owner reports at all, so we say nothing about owner experience for them. The full approach is on [how we review](/how-we-review/). Order follows fit for the job, not what pays us; the site earns a commission on Amazon.com purchases made through its links, and no commercial tiebreak was used.

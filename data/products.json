@@ -1696,5 +1696,205 @@
   "supersededBy": null,
   "status": "Verified -- two secondary sources",
   "lastVerified": "2026-12-07"
+ },
+ "madeira-polyneon-40": {
+  "id": "madeira-polyneon-40",
+  "name": "Madeira Polyneon 40",
+  "brand": "Madeira",
+  "variant": "#40, 1,100 yd spool (Super White 919-1801)",
+  "type": "100% polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "madeira polyneon 40 embroidery thread 1100 yd",
+  "image": "/images/products/madeira-polyneon-40.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "100% polyester embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "isacord-recycled": {
+  "id": "isacord-recycled",
+  "name": "Isacord Recycled 40",
+  "brand": "Amann",
+  "variant": "Ticket 40, 1000 m spool",
+  "type": "100% recycled polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "isacord recycled embroidery thread 1000m",
+  "image": "/images/products/isacord-recycled.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "100% recycled polyester embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "isacord-multicolour": {
+  "id": "isacord-multicolour",
+  "name": "Isacord Multicolour 40",
+  "brand": "Amann",
+  "variant": "Ticket 40, 1000 m spool",
+  "type": "Variegated polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "isacord multicolour variegated embroidery thread 1000m",
+  "image": "/images/products/isacord-multicolour.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Variegated polyester embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "madeira-classic-rayon-40": {
+  "id": "madeira-classic-rayon-40",
+  "name": "Madeira Classic Rayon 40",
+  "brand": "Madeira",
+  "variant": "#40, 1,100 yd spool (Chokecherry Purple 911-1188)",
+  "type": "100% viscose rayon embroidery thread",
+  "asin": null,
+  "amazonQuery": "madeira classic rayon 40 embroidery thread 1100 yd",
+  "image": "/images/products/madeira-classic-rayon-40.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "100% viscose rayon embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "robison-anton-super-brite": {
+  "id": "robison-anton-super-brite",
+  "name": "Robison-Anton Super Brite Polyester",
+  "brand": "Robison-Anton (A&E)",
+  "variant": "40 weight (120/2), 1000 m (1,100 yd) Mini-King",
+  "type": "Trilobal polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "robison anton super brite polyester embroidery thread 1100 yd",
+  "image": "/images/products/robison-anton-super-brite.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Trilobal polyester embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "sulky-rayon-40": {
+  "id": "sulky-rayon-40",
+  "name": "Sulky 40 wt. Rayon",
+  "brand": "Sulky",
+  "variant": "250 yd spool (Purple 942-1122)",
+  "type": "Rayon embroidery thread",
+  "asin": null,
+  "amazonQuery": "sulky 40 wt rayon thread 250 yd",
+  "image": "/images/products/sulky-rayon-40.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Rayon embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "isamet": {
+  "id": "isamet",
+  "name": "Isamet Metallic 40",
+  "brand": "Amann",
+  "variant": "Ticket 40, 1000 m spool",
+  "type": "Metallic embroidery thread (polyester/polyamide)",
+  "asin": null,
+  "amazonQuery": "isamet metallic embroidery thread 1000m",
+  "image": "/images/products/isamet.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Metallic embroidery thread (polyester/polyamide)",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "madeira-polyneon-60": {
+  "id": "madeira-polyneon-60",
+  "name": "Madeira Polyneon 60",
+  "brand": "Madeira",
+  "variant": "#60, 1,640 yd spool (Super White 924-1801)",
+  "type": "100% polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "madeira polyneon 60 embroidery thread 1640 yd",
+  "image": "/images/products/madeira-polyneon-60.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "100% polyester embroidery thread",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "madeira-frosted-matt": {
+  "id": "madeira-frosted-matt",
+  "name": "Madeira Frosted Matt 40",
+  "brand": "Madeira",
+  "variant": "#40, 2,700 yd cone (Black 940-7800)",
+  "type": "Matte polyester embroidery thread",
+  "asin": null,
+  "amazonQuery": "madeira frosted matt 40 embroidery thread",
+  "image": "/images/products/madeira-frosted-matt.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Matte polyester embroidery thread",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
+ },
+ "isa-texlight": {
+  "id": "isa-texlight",
+  "name": "Isa Texlight Glow-in-the-Dark",
+  "brand": "Amann",
+  "variant": "Ticket 40, 10 x 800 m (1260 champagne)",
+  "type": "Glow-in-the-dark embroidery thread (PBT/PP)",
+  "asin": null,
+  "amazonQuery": "isa texlight glow in the dark embroidery thread",
+  "image": "/images/products/isa-texlight.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Glow-in-the-dark embroidery thread (PBT/PP)",
+   "Weight": "40 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-07"
  }
 }

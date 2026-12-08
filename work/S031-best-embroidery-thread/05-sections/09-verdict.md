@@ -1,0 +1,3 @@
+<Verdict buyIf="You want one reliable thread for most projects: choose Madeira Polyneon 40, and add Classic Rayon, Polyneon 60 or a metallic only for the job they suit." skipIf="You need a bobbin thread, hand-embroidery floss or quilting cotton; this guide covers top thread for machine embroidery only.">
+The best embroidery thread for most people is a 40-weight polyester, and Madeira Polyneon 40 is the safest first spool. Add a rayon for soft finishes, a 60-weight for tiny lettering, and a metallic only once you are comfortable slowing the machine. Whatever you pick, change the needle often and test a small spool before buying a cone.
+</Verdict>

@@ -1,0 +1,5 @@
+## Support, returns and where to get help
+
+Thread does not usually come with a warranty. None of the maker pages we read list warranty terms for these threads, so your practical protection is the retailer's return policy. Sulky, for example, advertises a 365-day return window on purchases from its own store <Cite id="C0858" />, which is a store policy and does not apply elsewhere.
+
+For help with a problem, the makers publish troubleshooting guides. Madeira says breaks usually trace to tension, the thread path, old thread or poor digitizing, advises replacing the needle and slowing the machine, and says to store thread cool, dry and away from light <Cite id="C0876" />. That is worth reading before you blame the brand. If your machine is under warranty and the thread keeps breaking even with a new needle, the machine's dealer is the right person to check the tension and timing, and that is one reason to buy a machine from a dealer. Our guide to [embroidery machines for beginners](/embroidery-machine-for-beginners/) covers dealer support.

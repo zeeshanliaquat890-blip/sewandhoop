@@ -28,5 +28,23 @@
   "theme": "service and warranty",
   "frequency": "recurring",
   "direction": "mixed"
+ },
+ "R0006": {
+  "product": "metallic-thread-general",
+  "theme": "metallic thread breakage",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0007": {
+  "product": "embroidery-thread-general",
+  "theme": "machine and thread match",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0008": {
+  "product": "embroidery-thread-general",
+  "theme": "needle and shredding",
+  "frequency": "recurring",
+  "direction": "recurring praise"
  }
 }
