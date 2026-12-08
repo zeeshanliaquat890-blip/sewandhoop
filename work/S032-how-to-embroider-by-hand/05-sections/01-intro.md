@@ -1,0 +1,5 @@
+To learn how to embroider by hand, you need a needle, a few strands of floss, a piece of plain fabric and a hoop to hold it flat. Pull the thread up from the back, push it down a short distance away, and repeat in a line. That is all a stitch is. Everything else on this page is about making those stitches neat, and choosing the right ones for what you want to draw.
+
+Wikipedia defines embroidery as decorating fabric or other materials by stitching thread or yarn with a needle <Cite id="C0880" />. Nothing in that definition needs a machine, a plug or a large budget, which is why hand work is the easiest way to find out whether you enjoy decorative stitching at all.
+
+This is a research-based guide. We have not stitched the projects ourselves, and the facts come from reference works and an experienced embroidery designer's published advice, each linked in the citations. Where a tip is one writer's preference rather than a rule, we say so. You can read how we work on the [how we review](/how-we-review/) page.

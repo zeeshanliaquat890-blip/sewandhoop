@@ -5272,5 +5272,137 @@
   "claim": "Bobbin thread range",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.amannusa.com/products/product/isa-isabob/"
+ },
+ "C0880": {
+  "product": "general",
+  "claim": "Embroidery defined",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0881": {
+  "product": "general",
+  "claim": "Hoop or frame purpose",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0882": {
+  "product": "general",
+  "claim": "Needle types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0883": {
+  "product": "general",
+  "claim": "Thread materials",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0884": {
+  "product": "general",
+  "claim": "Free versus counted embroidery",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0885": {
+  "product": "general",
+  "claim": "Beeswax on thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery"
+ },
+ "C0886": {
+  "product": "general",
+  "claim": "Hand hoop construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery_hoop"
+ },
+ "C0887": {
+  "product": "general",
+  "claim": "Hoop materials and frames",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery_hoop"
+ },
+ "C0888": {
+  "product": "general",
+  "claim": "Floss structure",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery_floss"
+ },
+ "C0889": {
+  "product": "general",
+  "claim": "Perle cotton weights",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Embroidery_floss"
+ },
+ "C0890": {
+  "product": "general",
+  "claim": "Backstitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Backstitch"
+ },
+ "C0891": {
+  "product": "general",
+  "claim": "Satin stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Satin_stitch"
+ },
+ "C0892": {
+  "product": "general",
+  "claim": "Running stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Running_stitch"
+ },
+ "C0893": {
+  "product": "general",
+  "claim": "Chain stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Chain_stitch"
+ },
+ "C0894": {
+  "product": "general",
+  "claim": "Stem, outline and split stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Stem_stitch"
+ },
+ "C0895": {
+  "product": "general",
+  "claim": "French knot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/French_knot"
+ },
+ "C0896": {
+  "product": "general",
+  "claim": "Number of strands to start with",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2016/09/8-embroidery-tips-for-beginners.html"
+ },
+ "C0897": {
+  "product": "general",
+  "claim": "Fabric choice",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2016/09/8-embroidery-tips-for-beginners.html"
+ },
+ "C0898": {
+  "product": "general",
+  "claim": "Hoop quality",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2016/09/8-embroidery-tips-for-beginners.html"
+ },
+ "C0899": {
+  "product": "general",
+  "claim": "Ending a thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2016/09/8-embroidery-tips-for-beginners.html"
+ },
+ "C0900": {
+  "product": "general",
+  "claim": "Separating floss",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2015/06/hand-embroidery-tips-for-beginners-and-beyond.html"
+ },
+ "C0901": {
+  "product": "general",
+  "claim": "Binding the hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2015/06/hand-embroidery-tips-for-beginners-and-beyond.html"
  }
 }
