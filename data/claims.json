@@ -5476,5 +5476,89 @@
   "claim": "Density example",
   "status": "Verified -- primary source",
   "sourceUrl": "https://edutechwiki.unige.ch/en/Embroidery_concepts"
+ },
+ "C0914": {
+  "product": "singer-4423",
+  "claim": "Standard accessories in the box",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0915": {
+  "product": "singer-4423",
+  "claim": "Standard presser feet count",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0916": {
+  "product": "singer-4423",
+  "claim": "Optional accessories not supplied",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0917": {
+  "product": "singer-4423",
+  "claim": "Sound pressure level in normal operation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0918": {
+  "product": "singer-4423",
+  "claim": "Needle position dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0919": {
+  "product": "singer-4423",
+  "claim": "Needle size for heavy fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0920": {
+  "product": "singer-4423",
+  "claim": "Two-step presser foot lifter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0921": {
+  "product": "singer-4423",
+  "claim": "Removable extension table with accessory storage",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0922": {
+  "product": "singer-4423",
+  "claim": "Drop feed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0923": {
+  "product": "singer-4423",
+  "claim": "Presser foot pressure",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0924": {
+  "product": "singer-4423",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0925": {
+  "product": "singer-4423",
+  "claim": "Manual troubleshooting for skipped stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0926": {
+  "product": "singer-4423",
+  "claim": "Speed regulation",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C0927": {
+  "product": "singer-4423",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4423-sewing-machine"
  }
 }

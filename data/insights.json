@@ -46,5 +46,41 @@
   "theme": "needle and shredding",
   "frequency": "recurring",
   "direction": "recurring praise"
+ },
+ "R0009": {
+  "product": "singer-4423",
+  "theme": "foot pedal and speed control",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0010": {
+  "product": "singer-4423",
+  "theme": "noise",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0011": {
+  "product": "singer-4423",
+  "theme": "bobbin area jams and thread nesting",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0012": {
+  "product": "singer-4423",
+  "theme": "needle threader and drop-in bobbin",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0013": {
+  "product": "singer-4423",
+  "theme": "learning curve and manual",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0014": {
+  "product": "singer-4423",
+  "theme": "frame and stability",
+  "frequency": "recurring",
+  "direction": "recurring praise"
  }
 }
