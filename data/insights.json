@@ -82,5 +82,35 @@
   "theme": "frame and stability",
   "frequency": "recurring",
   "direction": "recurring praise"
+ },
+ "R0015": {
+  "product": "singer-quantum-stylist-9960",
+  "theme": "learning curve and manual",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0016": {
+  "product": "singer-quantum-stylist-9960",
+  "theme": "bobbin and thread jamming",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0017": {
+  "product": "singer-quantum-stylist-9960",
+  "theme": "feeding thick fabric",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0018": {
+  "product": "singer-quantum-stylist-9960",
+  "theme": "throat space for quilts",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0019": {
+  "product": "singer-quantum-stylist-9960",
+  "theme": "buttonholes",
+  "frequency": "isolated",
+  "direction": "mixed"
  }
 }

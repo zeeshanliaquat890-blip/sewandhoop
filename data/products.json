@@ -1896,5 +1896,34 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-07"
+ },
+ "singer-quantum-stylist-9960": {
+  "id": "singer-quantum-stylist-9960",
+  "name": "Singer Quantum Stylist 9960",
+  "brand": "Singer",
+  "variant": "Quantum Stylist 9960 with Extension Table (SKU 9960.BR)",
+  "type": "Computerized sewing machine",
+  "asin": null,
+  "amazonQuery": "singer quantum stylist 9960 sewing machine",
+  "image": null,
+  "priceRange": "$500–$700",
+  "specs": {
+   "Type": "Computerized sewing machine",
+   "Built-in stitches": "600 (5 alphabets)",
+   "Buttonholes": "13 one-step styles",
+   "Max speed": "850 spm",
+   "Throat space": "6.4 in",
+   "Needle threader": "Yes",
+   "Needle up/down": "Yes",
+   "Speed control": "Yes",
+   "Free arm": "Yes",
+   "Metal frame": "Yes",
+   "Warranty (US)": "Limited 25-year frame / 5-year electronic / 1-year mechanical"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-10"
  }
 }
