@@ -5704,5 +5704,83 @@
   "claim": "Extra-high presser foot lift",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/singer-quantum-stylist-9960-sewing-machine"
+ },
+ "C0952": {
+  "product": "general",
+  "claim": "Lockstitch uses two threads that interlock at each needle hole",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0953": {
+  "product": "general",
+  "claim": "Upper thread path",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lockstitch"
+ },
+ "C0954": {
+  "product": "general",
+  "claim": "Hook catches the upper thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lockstitch"
+ },
+ "C0955": {
+  "product": "general",
+  "claim": "Interlock position and balanced tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lockstitch"
+ },
+ "C0956": {
+  "product": "general",
+  "claim": "Take-up arm and feed complete the cycle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Lockstitch"
+ },
+ "C0957": {
+  "product": "general",
+  "claim": "Drop feed: how feed dogs move fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0958": {
+  "product": "general",
+  "claim": "Presser foot holds fabric against the feed dogs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0959": {
+  "product": "general",
+  "claim": "Thread tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0960": {
+  "product": "general",
+  "claim": "Power: handwheel, treadle and electric motor",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0961": {
+  "product": "general",
+  "claim": "Lockstitch history: Hunt, Howe, Singer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0962": {
+  "product": "general",
+  "claim": "Needle eye near the point",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0963": {
+  "product": "general",
+  "claim": "Rotary hook",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Sewing_machine"
+ },
+ "C0964": {
+  "product": "general",
+  "claim": "Typical US price bands by machine type",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "product-master/product-master.csv"
  }
 }
