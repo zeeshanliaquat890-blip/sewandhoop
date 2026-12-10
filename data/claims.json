@@ -5782,5 +5782,71 @@
   "claim": "Typical US price bands by machine type",
   "status": "Inference -- label carefully",
   "sourceUrl": "product-master/product-master.csv"
+ },
+ "C0965": {
+  "product": "proemb-brand",
+  "claim": "PROEMB maker and range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.iproemb.com/products"
+ },
+ "C0966": {
+  "product": "proemb-brand",
+  "claim": "PROEMB US service and support",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.iproemb.com/faq"
+ },
+ "C0967": {
+  "product": "proemb-brand",
+  "claim": "PROEMB site silent on magnetic hoops",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.iproemb.com/products"
+ },
+ "C0968": {
+  "product": "proemb-brand",
+  "claim": "PROEMB models named by hoop seller",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.maggieframes.com/products/maggieframe-magnetic-hoop-9-5-240x240mm-for-proemb"
+ },
+ "C0969": {
+  "product": "proemb-brand",
+  "claim": "Hoop and brackets matched to model",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.maggieframes.com/products/maggieframe-magnetic-hoop-9-5-240x240mm-for-proemb"
+ },
+ "C0970": {
+  "product": "proemb-brand",
+  "claim": "Magnetic hoop sizes for PROEMB",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.maggieframes.com/products/maggieframe-magnetic-hoop-9-5-240x240mm-for-proemb"
+ },
+ "C0971": {
+  "product": "proemb-brand",
+  "claim": "Seller warranty, returns and fit guarantee",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.maggieframes.com/products/maggieframe-magnetic-hoop-9-5-240x240mm-for-proemb"
+ },
+ "C0972": {
+  "product": "general",
+  "claim": "Brother magnetic frame is model-specific",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prvmfm"
+ },
+ "C0973": {
+  "product": "general",
+  "claim": "Magnets and hoop burn",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/prvmfm"
+ },
+ "C0974": {
+  "product": "general",
+  "claim": "Meaning of 'magic hoop'",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.maggieframes.com/products/maggieframe-magnetic-hoop-9-5-240x240mm-for-proemb"
+ },
+ "C0975": {
+  "product": "proemb-fw-1501r",
+  "claim": "PROEMB FW-1501R Amazon listing",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.amazon.com/PROEMB-FW-1501R-Commercial-Embroidery-business/dp/B0GCY6RF2B"
  }
 }
