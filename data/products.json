@@ -1934,7 +1934,7 @@
   "type": "Frame-mounted longarm quilting machine (15 in throat)",
   "asin": null,
   "amazonQuery": "handi quilter moxie longarm quilting machine",
-  "image": null,
+  "image": "/images/products/hq-moxie.webp",
   "priceRange": "$5,000–$13,000 (varies with frame and sale)",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (15 in throat)",
@@ -1958,7 +1958,7 @@
   "type": "Frame-mounted longarm quilting machine (18 in throat)",
   "asin": null,
   "amazonQuery": "handi quilter moxie xl longarm",
-  "image": null,
+  "image": "/images/products/hq-moxie-xl.webp",
   "priceRange": "$8,000–$16,000",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (18 in throat)",
@@ -1982,7 +1982,7 @@
   "type": "Sit-down longarm quilting machine (18 in throat)",
   "asin": null,
   "amazonQuery": "handi quilter moxie st sit-down longarm",
-  "image": null,
+  "image": "/images/products/hq-moxie-st.webp",
   "priceRange": "$6,000–$7,000",
   "specs": {
    "Type": "Sit-down longarm quilting machine (18 in throat)",
@@ -2006,7 +2006,7 @@
   "type": "Frame-mounted longarm quilting machine (20 in throat)",
   "asin": null,
   "amazonQuery": "handi quilter amara 20 longarm",
-  "image": null,
+  "image": "/images/products/hq-amara-20.webp",
   "priceRange": "$13,000–$29,000 (varies with frame and add-ons)",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (20 in throat)",
@@ -2030,7 +2030,7 @@
   "type": "Frame-mounted longarm quilting machine (24 in throat)",
   "asin": null,
   "amazonQuery": "handi quilter amara 24 longarm",
-  "image": null,
+  "image": "/images/products/hq-amara-24.webp",
   "priceRange": "$20,000–$36,000 (varies with frame and add-ons)",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (24 in throat)",
@@ -2054,7 +2054,7 @@
   "type": "Frame-mounted longarm quilting machine (22 in throat)",
   "asin": null,
   "amazonQuery": "apqs lenni longarm quilting machine",
-  "image": null,
+  "image": "/images/products/apqs-lenni.webp",
   "priceRange": "$15,000–$20,000",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (22 in throat)",
@@ -2079,7 +2079,7 @@
   "type": "Frame-mounted longarm quilting machine (26 in throat)",
   "asin": null,
   "amazonQuery": "apqs lucey longarm quilting machine",
-  "image": null,
+  "image": "/images/products/apqs-lucey.webp",
   "priceRange": "$19,000–$24,000",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (26 in throat)",
@@ -2104,7 +2104,7 @@
   "type": "Frame-mounted longarm quilting machine (26 in throat)",
   "asin": null,
   "amazonQuery": "apqs millie longarm quilting machine",
-  "image": null,
+  "image": "/images/products/apqs-millie.webp",
   "priceRange": "$27,000–$32,000",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (26 in throat)",
@@ -2129,7 +2129,7 @@
   "type": "Frame-mounted longarm quilting machine (30 in throat)",
   "asin": null,
   "amazonQuery": "apqs millie30 longarm quilting machine",
-  "image": null,
+  "image": "/images/products/apqs-millie30.webp",
   "priceRange": "$32,000–$37,000",
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (30 in throat)",
@@ -2154,7 +2154,7 @@
   "type": "Frame-mounted longarm quilting machine (20 in throat)",
   "asin": null,
   "amazonQuery": "innova m20 longarm quilting machine",
-  "image": null,
+  "image": "/images/products/innova-m20.webp",
   "priceRange": null,
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (20 in throat)",
@@ -2177,7 +2177,7 @@
   "type": "Frame-mounted longarm quilting machine (24 in throat)",
   "asin": null,
   "amazonQuery": "innova m24 longarm quilting machine",
-  "image": null,
+  "image": "/images/products/innova-m24.webp",
   "priceRange": null,
   "specs": {
    "Type": "Frame-mounted longarm quilting machine (24 in throat)",
