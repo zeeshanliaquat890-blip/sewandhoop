@@ -5848,5 +5848,431 @@
   "claim": "PROEMB FW-1501R Amazon listing",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://www.amazon.com/PROEMB-FW-1501R-Commercial-Embroidery-business/dp/B0GCY6RF2B"
+ },
+ "C0976": {
+  "product": "hq-moxie",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0977": {
+  "product": "hq-moxie",
+  "claim": "Maximum stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0978": {
+  "product": "hq-moxie",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/pages/warranty"
+ },
+ "C0979": {
+  "product": "hq-moxie",
+  "claim": "Included frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0980": {
+  "product": "hq-moxie",
+  "claim": "Stitch regulation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0981": {
+  "product": "hq-moxie",
+  "claim": "Stitch length range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0982": {
+  "product": "hq-moxie",
+  "claim": "Display and lighting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0983": {
+  "product": "hq-moxie",
+  "claim": "Pro-Stitcher compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C0984": {
+  "product": "hq-moxie-xl",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-xl"
+ },
+ "C0985": {
+  "product": "hq-moxie-xl",
+  "claim": "Maximum stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-xl"
+ },
+ "C0986": {
+  "product": "hq-moxie-xl",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/pages/warranty"
+ },
+ "C0987": {
+  "product": "hq-moxie-xl",
+  "claim": "Frame options",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-xl"
+ },
+ "C0988": {
+  "product": "hq-moxie-xl",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-xl"
+ },
+ "C0989": {
+  "product": "hq-moxie-xl",
+  "claim": "Pro-Stitcher compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-xl"
+ },
+ "C0990": {
+  "product": "hq-moxie-st",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-st"
+ },
+ "C0991": {
+  "product": "hq-moxie-st",
+  "claim": "Maximum stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-st"
+ },
+ "C0992": {
+  "product": "hq-moxie-st",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/pages/warranty"
+ },
+ "C0993": {
+  "product": "hq-moxie-st",
+  "claim": "Machine style",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-st"
+ },
+ "C0994": {
+  "product": "hq-moxie-st",
+  "claim": "Included feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie-st"
+ },
+ "C0995": {
+  "product": "hq-amara-20",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-20"
+ },
+ "C0996": {
+  "product": "hq-amara-20",
+  "claim": "Maximum stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-20"
+ },
+ "C0997": {
+  "product": "hq-amara-20",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/pages/warranty"
+ },
+ "C0998": {
+  "product": "hq-amara-20",
+  "claim": "Frame options",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-20"
+ },
+ "C0999": {
+  "product": "hq-amara-20",
+  "claim": "Positioning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-20"
+ },
+ "C1000": {
+  "product": "hq-amara-20",
+  "claim": "Pro-Stitcher compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-20"
+ },
+ "C1001": {
+  "product": "hq-amara-24",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-24"
+ },
+ "C1002": {
+  "product": "hq-amara-24",
+  "claim": "Maximum stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-24"
+ },
+ "C1003": {
+  "product": "hq-amara-24",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/pages/warranty"
+ },
+ "C1004": {
+  "product": "hq-amara-24",
+  "claim": "Frame options",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-24"
+ },
+ "C1005": {
+  "product": "hq-amara-24",
+  "claim": "Display, lighting and regulation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-24"
+ },
+ "C1006": {
+  "product": "hq-amara-24",
+  "claim": "Stitch length range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/amara-24"
+ },
+ "C1007": {
+  "product": "apqs-lenni",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1008": {
+  "product": "apqs-lenni",
+  "claim": "Machine head weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1009": {
+  "product": "apqs-lenni",
+  "claim": "Needle speed range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1010": {
+  "product": "apqs-lenni",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/support/apqs-limited-lifetime-warranty-preowned-10-year-warranty/"
+ },
+ "C1011": {
+  "product": "apqs-lenni",
+  "claim": "Starting price (maker, USD)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1012": {
+  "product": "apqs-lenni",
+  "claim": "Stitch regulator",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1013": {
+  "product": "apqs-lenni",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1014": {
+  "product": "apqs-lucey",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lucey/"
+ },
+ "C1015": {
+  "product": "apqs-lucey",
+  "claim": "Machine head weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lucey/"
+ },
+ "C1016": {
+  "product": "apqs-lucey",
+  "claim": "Needle speed range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lucey/"
+ },
+ "C1017": {
+  "product": "apqs-lucey",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/support/apqs-limited-lifetime-warranty-preowned-10-year-warranty/"
+ },
+ "C1018": {
+  "product": "apqs-lucey",
+  "claim": "Starting price (maker, USD)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lucey/"
+ },
+ "C1019": {
+  "product": "apqs-lucey",
+  "claim": "Positioning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lucey/"
+ },
+ "C1020": {
+  "product": "apqs-millie",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1021": {
+  "product": "apqs-millie",
+  "claim": "Machine head weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1022": {
+  "product": "apqs-millie",
+  "claim": "Needle speed range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1023": {
+  "product": "apqs-millie",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/support/apqs-limited-lifetime-warranty-preowned-10-year-warranty/"
+ },
+ "C1024": {
+  "product": "apqs-millie",
+  "claim": "Starting price (maker, USD)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1025": {
+  "product": "apqs-millie",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1026": {
+  "product": "apqs-millie",
+  "claim": "Table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millennium/"
+ },
+ "C1027": {
+  "product": "apqs-millie30",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millie30/"
+ },
+ "C1028": {
+  "product": "apqs-millie30",
+  "claim": "Machine head weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millie30/"
+ },
+ "C1029": {
+  "product": "apqs-millie30",
+  "claim": "Needle speed range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millie30/"
+ },
+ "C1030": {
+  "product": "apqs-millie30",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/support/apqs-limited-lifetime-warranty-preowned-10-year-warranty/"
+ },
+ "C1031": {
+  "product": "apqs-millie30",
+  "claim": "Starting price (maker, USD)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millie30/"
+ },
+ "C1032": {
+  "product": "apqs-millie30",
+  "claim": "Positioning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/millie30/"
+ },
+ "C1033": {
+  "product": "general",
+  "claim": "Computerized add-on price",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1034": {
+  "product": "general",
+  "claim": "US shipping cost range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.apqs.com/machines/lenni/"
+ },
+ "C1035": {
+  "product": "innova-m20",
+  "claim": "Throat size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1036": {
+  "product": "innova-m20",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/warranty"
+ },
+ "C1037": {
+  "product": "innova-m20",
+  "claim": "Stitch regulation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1038": {
+  "product": "innova-m20",
+  "claim": "Frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1039": {
+  "product": "innova-m20",
+  "claim": "Computerized option",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1040": {
+  "product": "innova-m24",
+  "claim": "Throat size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1041": {
+  "product": "innova-m24",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/warranty"
+ },
+ "C1042": {
+  "product": "innova-m24",
+  "claim": "Stitch regulation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1043": {
+  "product": "innova-m24",
+  "claim": "Frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1044": {
+  "product": "innova-m24",
+  "claim": "Computerized option",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://innovalongarm.com/pages/m-series"
+ },
+ "C1045": {
+  "product": "general",
+  "claim": "Pro-Stitcher add-on",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C1046": {
+  "product": "general",
+  "claim": "Frame size note",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://handiquilter.com/products/moxie"
  }
 }
