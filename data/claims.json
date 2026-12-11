@@ -6334,5 +6334,29 @@
   "claim": "Embroidery stitching speed",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1057": {
+  "product": "general",
+  "claim": "Bobbin thread visible on top: Brother's fix order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/09_05_04.html"
+ },
+ "C1058": {
+  "product": "general",
+  "claim": "Test on scrap and check threading before tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/09_05_04.html"
+ },
+ "C1059": {
+  "product": "general",
+  "claim": "Bobbin tension screw",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C1060": {
+  "product": "general",
+  "claim": "Upper threading with the presser foot lever up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
  }
 }
