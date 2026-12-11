@@ -6274,5 +6274,65 @@
   "claim": "Frame size note",
   "status": "Verified -- primary source",
   "sourceUrl": "https://handiquilter.com/products/moxie"
+ },
+ "C1047": {
+  "product": "general",
+  "claim": "Embroidery moves the hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1048": {
+  "product": "general",
+  "claim": "Hooping is hard for beginners",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1049": {
+  "product": "general",
+  "claim": "Sewing machines cannot read embroidery designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1050": {
+  "product": "general",
+  "claim": "Embroidery machines use design libraries",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1051": {
+  "product": "general",
+  "claim": "What each machine does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1052": {
+  "product": "general",
+  "claim": "Combination machine trade-offs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1053": {
+  "product": "general",
+  "claim": "Embroidery-only machines suit complex work",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1054": {
+  "product": "general",
+  "claim": "Embroidery machine cost",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1055": {
+  "product": "general",
+  "claim": "Sewing machine free-motion work",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
+ },
+ "C1056": {
+  "product": "general",
+  "claim": "Embroidery stitching speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/blogs/sewing-embroidery-guides/embroidery-machine-vs-sewing-machine"
  }
 }
