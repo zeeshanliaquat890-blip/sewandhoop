@@ -1,0 +1,25 @@
+---
+pageId: "S042"
+title: "Can You Embroider Leather?"
+seoTitle: "Can You Embroider Leather? Machine Tips, Needles, Stabilizer"
+description: "Yes, you can embroider leather with a home machine. See which needle, stabilizer and speed to use, why you should not hoop it, and the designs that work."
+template: informational
+contentType: "Informational Guide"
+primaryKeyword: "can you embroider leather"
+dek: "Yes, if the leather is thin and the setup is right: a leather needle, sticky stabilizer instead of a hoop, a slow speed and a light design."
+status: draft
+publishAt: "2026-12-11"
+updatedAt: "2026-12-11"
+faq:
+  - q: "Can you embroider on leather with a home machine?"
+    a: "Often yes, if the leather is thin and soft. Use a leather needle, hoop a sticky stabilizer instead of the leather, slow the machine and choose a light design. Thick or hard-tanned hide is a poor fit for most home machines, so test a scrap first."
+  - q: "Can you embroidery on leather without hoop marks?"
+    a: "Yes. Do not hoop the leather itself. Hoop sticky-back stabilizer on its own, remove the paper cover and press the leather onto it, smooth and flat. Because there is no ring pressing the hide, there are no hoop marks to hide."
+  - q: "What needle do I use to embroider leather?"
+    a: "A leather needle, which has a wedge-shaped point that cuts the hide. Sources do not agree on a size, so check your manual. Brother's general advice for its home machines is 75/11, trying 90/14 for heavy fabric if stitching is poor."
+  - q: "How do you embroider leather without ruining it?"
+    a: "Test on a scrap of the same leather first, because every needle hole is permanent. Use a light design with low density, polyester or rayon thread, a slow speed and no pins. Mark placement on the stabilizer or with tape."
+  - q: "Can you embroider faux leather the same way?"
+    a: "Mostly yes. Faux leather gets the same sticky stabilizer, sharp needle and slow speed. It also keeps holes, so a dense design can tear along its stitch line. Test on a scrap and keep the design light."
+---
+

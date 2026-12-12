@@ -6358,5 +6358,89 @@
   "claim": "Upper threading with the presser foot lever up",
   "status": "Verified -- primary source",
   "sourceUrl": "https://help.singer.com/en-US/singer-machine-faqs-399901"
+ },
+ "C1061": {
+  "product": "general",
+  "claim": "Leather needle cuts rather than pierces",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/ ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks ; https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects"
+ },
+ "C1062": {
+  "product": "general",
+  "claim": "Do not hoop leather",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/ ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks"
+ },
+ "C1063": {
+  "product": "general",
+  "claim": "Hoop sticky stabilizer and press leather on top",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/ ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks"
+ },
+ "C1064": {
+  "product": "general",
+  "claim": "Every needle hole is permanent",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/ ; https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects"
+ },
+ "C1065": {
+  "product": "general",
+  "claim": "Slow the machine to about 300-350 stitches per minute",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks"
+ },
+ "C1066": {
+  "product": "general",
+  "claim": "Choose thin supple leather",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks"
+ },
+ "C1067": {
+  "product": "general",
+  "claim": "Light open designs; dense fills perforate",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects ; https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks ; https://blog.sulky.com/machine-embroidery-series-leather/"
+ },
+ "C1068": {
+  "product": "general",
+  "claim": "Polyester or rayon thread",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks ; https://blog.sulky.com/machine-embroidery-series-leather/"
+ },
+ "C1069": {
+  "product": "general",
+  "claim": "Tearing away stabilizer: hold the stitches",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks"
+ },
+ "C1070": {
+  "product": "general",
+  "claim": "Avoid water-soluble marking pens",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/embroidering-on-leather-and-faux-leather-tips-and-tricks ; https://blog.sulky.com/machine-embroidery-series-leather/"
+ },
+ "C1071": {
+  "product": "general",
+  "claim": "Wash-away stabilizer on leather",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://swpea.com/blogs/machine-embroidery-blogs/helpful-tips-when-using-leather-for-machine-embroidery-projects"
+ },
+ "C1072": {
+  "product": "general",
+  "claim": "Brother home machine needle sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_04_03.html"
+ },
+ "C1073": {
+  "product": "general",
+  "claim": "Pins and hooping leave marks; protect from iron",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/"
+ },
+ "C1074": {
+  "product": "general",
+  "claim": "Test on scrap before the real project",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/"
  }
 }
