@@ -6514,5 +6514,11 @@
   "claim": "Needle choice: 75/11 default, 90/14 for heavy fabric",
   "status": "Verified -- primary source",
   "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_04_03.html"
+ },
+ "C1087": {
+  "product": "juki-hzl-nx7",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/juki-hzl-nx7; https://quiltedjoy.com/products/juki-kirei-hzl-nx7"
  }
 }

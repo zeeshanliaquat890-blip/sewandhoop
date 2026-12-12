@@ -1,0 +1,7 @@
+## How we chose these machines for experienced sewists
+
+We started with current machines that US dealers and manufacturers list today, then looked for the reasons an experienced sewist outgrows a beginner machine: more workspace to the right of the needle, a feed system that moves layers evenly, finer control over stitches and buttonholes, and speed. A machine had to have a confirmed type, stitch count, buttonhole style and US warranty to be included. Each one holds a role no other machine here holds.
+
+We left out entry-level models that other lists call "advanced", such as the Singer 4423 and Brother CS7000X, because they are better matched to our guides for [beginners](/best-sewing-machine-for-beginners/) and [heavy-duty sewing](/best-heavy-duty-sewing-machine/). Sailrite's canvas machine and the Janome 780DC and 5300QDC-LBQ are covered in other guides, so they are not repeated here.
+
+This guide is research-based. We have not sewn on any of these machines and do not claim to have. Owner reports were thin for most of these machines, so owner comments appear only where a pattern showed up on several pages. Dealer prices conflicted for three models, so those carry no price band. The order reflects fit and evidence, not commission, though the site earns a commission on Amazon.com purchases, and we used no commercial tiebreak. The full method is on [how we review](/how-we-review/).
