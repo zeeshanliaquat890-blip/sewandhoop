@@ -6442,5 +6442,77 @@
   "claim": "Test on scrap before the real project",
   "status": "Verified -- primary source",
   "sourceUrl": "https://blog.sulky.com/machine-embroidery-series-leather/"
+ },
+ "C1075": {
+  "product": "general",
+  "claim": "Place on a stable surface; use no extension cord",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/00_01.html"
+ },
+ "C1076": {
+  "product": "general",
+  "claim": "Damaged cord and unplugging",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/00_01.html"
+ },
+ "C1077": {
+  "product": "general",
+  "claim": "Children and small parts",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/00_01.html"
+ },
+ "C1078": {
+  "product": "general",
+  "claim": "Foot controller storage and vents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/00_01.html"
+ },
+ "C1079": {
+  "product": "general",
+  "claim": "Connecting power and switching on",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/01_02.html"
+ },
+ "C1080": {
+  "product": "general",
+  "claim": "Connecting the foot controller",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_02_01.html"
+ },
+ "C1081": {
+  "product": "general",
+  "claim": "Changing the needle: flat side back, fully seated",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_03.html"
+ },
+ "C1082": {
+  "product": "general",
+  "claim": "Check a needle is straight; when to replace",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_03.html"
+ },
+ "C1083": {
+  "product": "general",
+  "claim": "Replacing the presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_05_01.html"
+ },
+ "C1084": {
+  "product": "general",
+  "claim": "Use the correct presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_02.html"
+ },
+ "C1085": {
+  "product": "general",
+  "claim": "Trial sew on the same fabric and thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_02.html"
+ },
+ "C1086": {
+  "product": "general",
+  "claim": "Needle choice: 75/11 default, 90/14 for heavy fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_04_03.html"
  }
 }
