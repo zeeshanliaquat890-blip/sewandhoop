@@ -2481,7 +2481,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking onyx 15 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-onyx-15.webp",
   "priceRange": "$250–$350",
   "specs": {
    "Type": "Mechanical sewing machine",
@@ -2504,7 +2504,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking onyx 25 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-onyx-25.webp",
   "priceRange": "$300–$400",
   "specs": {
    "Type": "Mechanical sewing machine",
@@ -2527,7 +2527,7 @@
   "type": "Sewing machine with electronic speed control",
   "asin": null,
   "amazonQuery": "husqvarna viking emerald 118 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-emerald-118.webp",
   "priceRange": "$500–$600",
   "specs": {
    "Type": "Sewing machine with electronic speed control",
@@ -2552,7 +2552,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking onyx 30 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-onyx-30.webp",
   "priceRange": "$550–$650",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -2579,7 +2579,7 @@
   "type": "Electronic sewing machine (LED display)",
   "asin": null,
   "amazonQuery": "husqvarna viking jade 20 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-jade-20.webp",
   "priceRange": "$750–$850",
   "specs": {
    "Type": "Electronic sewing machine (LED display)",
@@ -2605,7 +2605,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking opal 650 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-opal-650.webp",
   "priceRange": "$950–$1,050",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -2631,7 +2631,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking opal 670 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-opal-670.webp",
   "priceRange": "$1,250–$1,350",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -2657,7 +2657,7 @@
   "type": "Computerized quilting sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking opal 690q sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-opal-690q.webp",
   "priceRange": "$1,450–$1,700",
   "specs": {
    "Type": "Computerized quilting sewing machine",
@@ -2683,7 +2683,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "husqvarna viking sapphire 930 sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-sapphire-930.webp",
   "priceRange": "$2,250–$2,350",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -2709,7 +2709,7 @@
   "type": "Sewing and embroidery machine",
   "asin": null,
   "amazonQuery": "husqvarna viking designer topaz 40 sewing embroidery machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-designer-topaz-40.webp",
   "priceRange": "$2,650–$2,750",
   "specs": {
    "Type": "Sewing and embroidery machine",
@@ -2736,7 +2736,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "husqvarna viking topaz 55q sewing machine",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-topaz-55q.webp",
   "priceRange": "$3,450–$3,550",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
