@@ -1,0 +1,7 @@
+## How we chose these Husqvarna Viking machines
+
+We started from the models Husqvarna Viking sells in the US today. The brand's own US shop and warranty pages are run by its owner, SVP, at singer.com, which also sells Singer and Pfaff <Cite id="C1292" />, so each specification below comes from that shop's page for the exact model, and each warranty tier from the brand's US support center. The husqvarnaviking.com site would not load a US product page for us, so we did not rely on it.
+
+A machine needed a confirmed type, stitch count, buttonhole type and warranty to be included. Two sewing-and-embroidery machines, the Designer Quartz 29 and the Designer Jade 35, were left out because the maker's product pages and its support center disagree about their warranty tier. We also left out the Epic range and other machines that sit well above most home budgets, plus sergers, which are a different kind of machine (see [what a serger is](/what-is-a-serger/)). Refurbished machines are sold as separate listings, so a listing that looks cheap may not be a new machine <Cite id="C1293" />.
+
+This guide is research-based. We have not sewn on any of these machines and we do not claim to have. Owner reports we could find were too thin and too scattered to show a pattern for any model, so none are used. Order reflects fit and evidence, not commission, though the site earns a commission on Amazon.com purchases. The full method is on [how we review](/how-we-review/).

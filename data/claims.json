@@ -7108,5 +7108,665 @@
   "claim": "bernette sold through dealers",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1186": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1187": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1188": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1189": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1190": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1191": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1192": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1193": {
+  "product": "husqvarna-viking-onyx-15",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-15-sewing-machine"
+ },
+ "C1194": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1195": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1196": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1197": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1198": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1199": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1200": {
+  "product": "husqvarna-viking-onyx-25",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-onyx-25-sewing-machine"
+ },
+ "C1201": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1202": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1203": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1204": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1205": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Needle stop and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1206": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1207": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1208": {
+  "product": "husqvarna-viking-emerald-118",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-emerald-118-sewing-machine"
+ },
+ "C1209": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1210": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1211": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1212": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1213": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1214": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Needle stop and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1215": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1216": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1217": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1218": {
+  "product": "husqvarna-viking-onyx-30",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-onyx-30-sewing-machine"
+ },
+ "C1219": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1220": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1221": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1222": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1223": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Needle positions",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1224": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1225": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Needle stop and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1226": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1227": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1228": {
+  "product": "husqvarna-viking-jade-20",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-jade-20-sewing-machine"
+ },
+ "C1229": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1230": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1231": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1232": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1233": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1234": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Needle stop and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1235": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1236": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1237": {
+  "product": "husqvarna-viking-opal-650",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-650-sewing-machine"
+ },
+ "C1238": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1239": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1240": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1241": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1242": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1243": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Bobbin thread sensor",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1244": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1245": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1246": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1247": {
+  "product": "husqvarna-viking-opal-670",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-670-sewing-machine"
+ },
+ "C1248": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1249": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1250": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1251": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1252": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Fabric sensing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1253": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1254": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1255": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1256": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1257": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1258": {
+  "product": "husqvarna-viking-opal-690q",
+  "claim": "Listing wording",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-opal-690q-sewing-machine"
+ },
+ "C1259": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1260": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1261": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1262": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1263": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Fabric sensing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1264": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1265": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1266": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1267": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1268": {
+  "product": "husqvarna-viking-sapphire-930",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-sapphire-930-sewing-machine"
+ },
+ "C1269": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1270": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1271": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1272": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Embroidery area, maximum",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1273": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1274": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1275": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1276": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1277": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1278": {
+  "product": "husqvarna-viking-designer-topaz-40",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-topaz-40-sewing-embroidery-machine"
+ },
+ "C1279": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1280": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1281": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1282": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1283": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1284": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1285": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1286": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1287": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1288": {
+  "product": "husqvarna-viking-topaz-55q",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-topaz-55q-sewing-machine"
+ },
+ "C1289": {
+  "product": "general",
+  "claim": "Warranty eligibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1290": {
+  "product": "general",
+  "claim": "Warranty tier 10/2/1",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1291": {
+  "product": "general",
+  "claim": "Warranty tier 20/5/1",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1292": {
+  "product": "general",
+  "claim": "US warranty issuer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/husqvarna-vikings-warranty-coverage-395291"
+ },
+ "C1293": {
+  "product": "general",
+  "claim": "Refurbished listings",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-refurbished-opal-690q-sewing-machine"
+ },
+ "C1294": {
+  "product": "husqvarna-viking-designer-quartz-29",
+  "claim": "US warranty",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-designer-quartz-29-sewing-embroidery-machine"
+ },
+ "C1295": {
+  "product": "husqvarna-viking-designer-jade-35",
+  "claim": "US warranty",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.singer.com/products/husqvarna-viking-designer-jade-35-sewing-machine"
  }
 }
