@@ -6520,5 +6520,593 @@
   "claim": "Price band",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://sewingmachinesplus.com/products/juki-hzl-nx7; https://quiltedjoy.com/products/juki-kirei-hzl-nx7"
+ },
+ "C1088": {
+  "product": "bernette-38",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1089": {
+  "product": "bernette-38",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1090": {
+  "product": "bernette-38",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1091": {
+  "product": "bernette-38",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1092": {
+  "product": "bernette-38",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1093": {
+  "product": "bernette-38",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1094": {
+  "product": "bernette-38",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1095": {
+  "product": "bernette-38",
+  "claim": "Position in range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-38"
+ },
+ "C1096": {
+  "product": "bernette-38",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1097": {
+  "product": "bernette-38",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/3965/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/"
+ },
+ "C1098": {
+  "product": "bernette-77",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1099": {
+  "product": "bernette-77",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1100": {
+  "product": "bernette-77",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1101": {
+  "product": "bernette-77",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1102": {
+  "product": "bernette-77",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1103": {
+  "product": "bernette-77",
+  "claim": "Feeding",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1104": {
+  "product": "bernette-77",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1105": {
+  "product": "bernette-77",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1106": {
+  "product": "bernette-77",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1107": {
+  "product": "bernette-77",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/4535/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1108": {
+  "product": "bernette-37",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1109": {
+  "product": "bernette-37",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1110": {
+  "product": "bernette-37",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1111": {
+  "product": "bernette-37",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1112": {
+  "product": "bernette-37",
+  "claim": "Needle stop and speed slider",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1113": {
+  "product": "bernette-37",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-37"
+ },
+ "C1114": {
+  "product": "bernette-37",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1115": {
+  "product": "bernette-37",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/4535/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1116": {
+  "product": "bernette-35",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1117": {
+  "product": "bernette-35",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1118": {
+  "product": "bernette-35",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1119": {
+  "product": "bernette-35",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1120": {
+  "product": "bernette-35",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1121": {
+  "product": "bernette-35",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-35"
+ },
+ "C1122": {
+  "product": "bernette-35",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1123": {
+  "product": "bernette-35",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/4535/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1124": {
+  "product": "bernette-33",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1125": {
+  "product": "bernette-33",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1126": {
+  "product": "bernette-33",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1127": {
+  "product": "bernette-33",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1128": {
+  "product": "bernette-33",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1129": {
+  "product": "bernette-33",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-33"
+ },
+ "C1130": {
+  "product": "bernette-33",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1131": {
+  "product": "bernette-33",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/4535/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1132": {
+  "product": "bernette-05-academy",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1133": {
+  "product": "bernette-05-academy",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1134": {
+  "product": "bernette-05-academy",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1135": {
+  "product": "bernette-05-academy",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1136": {
+  "product": "bernette-05-academy",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1137": {
+  "product": "bernette-05-academy",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1138": {
+  "product": "bernette-05-academy",
+  "claim": "Hook system",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-05-academy"
+ },
+ "C1139": {
+  "product": "bernette-05-academy",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1140": {
+  "product": "bernette-05-academy",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/4535/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1141": {
+  "product": "bernette-57",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1142": {
+  "product": "bernette-57",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1143": {
+  "product": "bernette-57",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1144": {
+  "product": "bernette-57",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1145": {
+  "product": "bernette-57",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1146": {
+  "product": "bernette-57",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1147": {
+  "product": "bernette-57",
+  "claim": "Screen",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1148": {
+  "product": "bernette-57",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-57"
+ },
+ "C1149": {
+  "product": "bernette-57",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1150": {
+  "product": "bernette-59",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1151": {
+  "product": "bernette-59",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1152": {
+  "product": "bernette-59",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1153": {
+  "product": "bernette-59",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1154": {
+  "product": "bernette-59",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1155": {
+  "product": "bernette-59",
+  "claim": "Embroidery field",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1156": {
+  "product": "bernette-59",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1157": {
+  "product": "bernette-59",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-59"
+ },
+ "C1158": {
+  "product": "bernette-59",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1159": {
+  "product": "bernette-79",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1160": {
+  "product": "bernette-79",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1161": {
+  "product": "bernette-79",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1162": {
+  "product": "bernette-79",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1163": {
+  "product": "bernette-79",
+  "claim": "Embroidery field",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1164": {
+  "product": "bernette-79",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1165": {
+  "product": "bernette-79",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1166": {
+  "product": "bernette-79",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1167": {
+  "product": "bernette-79",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1168": {
+  "product": "bernette-79",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/3965/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1169": {
+  "product": "bernette-79",
+  "claim": "Buttonholes",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1170": {
+  "product": "bernette-70-deco",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-70-deco"
+ },
+ "C1171": {
+  "product": "bernette-70-deco",
+  "claim": "Embroidery field",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-70-deco"
+ },
+ "C1172": {
+  "product": "bernette-70-deco",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-70-deco"
+ },
+ "C1173": {
+  "product": "bernette-70-deco",
+  "claim": "Built-in designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-70-deco"
+ },
+ "C1174": {
+  "product": "bernette-70-deco",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-70-deco"
+ },
+ "C1175": {
+  "product": "bernette-70-deco",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1176": {
+  "product": "bernette-70-deco",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/3965/printer_friendly; https://shop.moderndomesticpdx.com/machines/bernette/sewing-machines/; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1177": {
+  "product": "bernette-08",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1178": {
+  "product": "bernette-08",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1179": {
+  "product": "bernette-08",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1180": {
+  "product": "bernette-08",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1181": {
+  "product": "bernette-08",
+  "claim": "Thread cutter and threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1182": {
+  "product": "bernette-08",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-08-straight-stitch"
+ },
+ "C1183": {
+  "product": "bernette-08",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1184": {
+  "product": "bernette-08",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://allbrands.com/categories/3965/printer_friendly; https://rockymountainsewing.com/collections/bernette"
+ },
+ "C1185": {
+  "product": "general",
+  "claim": "bernette sold through dealers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
  }
 }

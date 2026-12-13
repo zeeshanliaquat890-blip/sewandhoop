@@ -112,5 +112,29 @@
   "theme": "buttonholes",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0020": {
+  "product": "bernette-37",
+  "theme": "thick fabric",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
+ },
+ "R0021": {
+  "product": "bernette-37",
+  "theme": "learning curve",
+  "frequency": "isolated",
+  "direction": "recurring praise"
+ },
+ "R0022": {
+  "product": "bernette-79",
+  "theme": "thread cutter",
+  "frequency": "isolated",
+  "direction": "mixed"
+ },
+ "R0023": {
+  "product": "bernette-77",
+  "theme": "dual feed",
+  "frequency": "isolated",
+  "direction": "mixed"
  }
 }
