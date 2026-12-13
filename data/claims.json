@@ -7768,5 +7768,17 @@
   "claim": "US warranty",
   "status": "Conflict -- do not publish",
   "sourceUrl": "https://www.singer.com/products/husqvarna-viking-designer-jade-35-sewing-machine"
+ },
+ "C1296": {
+  "product": "general",
+  "claim": "Blanket stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Blanket_stitch"
+ },
+ "C1297": {
+  "product": "general",
+  "claim": "Couching",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Couching_(embroidery)"
  }
 }
