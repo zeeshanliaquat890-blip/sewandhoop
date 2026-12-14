@@ -7780,5 +7780,53 @@
   "claim": "Couching",
   "status": "Verified -- primary source",
   "sourceUrl": "https://en.wikipedia.org/wiki/Couching_(embroidery)"
+ },
+ "C1298": {
+  "product": "general",
+  "claim": "Janome manufacturing countries",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/support/faqs"
+ },
+ "C1299": {
+  "product": "general",
+  "claim": "Janome America distribution",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/support/faqs"
+ },
+ "C1300": {
+  "product": "general",
+  "claim": "Janome first-year warranty service",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/support/faqs"
+ },
+ "C1301": {
+  "product": "general",
+  "claim": "Janome origin and headquarters",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Janome"
+ },
+ "C1302": {
+  "product": "general",
+  "claim": "Janome and New Home",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/about-us/history"
+ },
+ "C1303": {
+  "product": "general",
+  "claim": "Janome America location",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/about-us/history"
+ },
+ "C1304": {
+  "product": "general",
+  "claim": "Janome MEMORY 7",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/about-us/history"
+ },
+ "C1305": {
+  "product": "general",
+  "claim": "Janome and Elna",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Janome"
  }
 }
