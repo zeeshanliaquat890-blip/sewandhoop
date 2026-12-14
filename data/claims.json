@@ -7828,5 +7828,245 @@
   "claim": "Janome and Elna",
   "status": "Verified -- primary source",
   "sourceUrl": "https://en.wikipedia.org/wiki/Janome"
+ },
+ "C1306": {
+  "product": "brother-1034d",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C1307": {
+  "product": "brother-1034d",
+  "claim": "Included feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C1308": {
+  "product": "brother-1034d",
+  "claim": "Differential feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C1309": {
+  "product": "brother-1634dx",
+  "claim": "Threads and speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1634dx"
+ },
+ "C1310": {
+  "product": "brother-1634dx",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1634dx"
+ },
+ "C1311": {
+  "product": "brother-1634dx",
+  "claim": "Included feet and differential feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/1634dx"
+ },
+ "C1312": {
+  "product": "singer-s0080",
+  "claim": "Stitches and threads",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0080-serger"
+ },
+ "C1313": {
+  "product": "singer-s0080",
+  "claim": "Frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0080-serger"
+ },
+ "C1314": {
+  "product": "singer-s0080",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0080-serger"
+ },
+ "C1315": {
+  "product": "singer-s0080",
+  "claim": "Threading and rolled hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0080-serger"
+ },
+ "C1316": {
+  "product": "singer-heavy-duty-0420",
+  "claim": "Stitches and threads",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-0420-serger"
+ },
+ "C1317": {
+  "product": "singer-heavy-duty-0420",
+  "claim": "Motor and frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-0420-serger"
+ },
+ "C1318": {
+  "product": "singer-heavy-duty-0420",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-0420-serger"
+ },
+ "C1319": {
+  "product": "singer-hd0500s",
+  "claim": "Threads, stitches, speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-hd0500s-classic-black-serger"
+ },
+ "C1320": {
+  "product": "singer-hd0500s",
+  "claim": "Lower looper LED",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-hd0500s-classic-black-serger"
+ },
+ "C1321": {
+  "product": "singer-hd0500s",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-hd0500s-classic-black-serger"
+ },
+ "C1322": {
+  "product": "singer-hd0500s",
+  "claim": "Accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-hd0500s-classic-black-serger"
+ },
+ "C1323": {
+  "product": "singer-s0600",
+  "claim": "Threads and stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0600-serger"
+ },
+ "C1324": {
+  "product": "singer-s0600",
+  "claim": "Threading aids",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0600-serger"
+ },
+ "C1325": {
+  "product": "singer-s0600",
+  "claim": "Maximum speed",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.singer.com/products/singer-s0600-serger"
+ },
+ "C1326": {
+  "product": "singer-s0600",
+  "claim": "Presser foot and frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0600-serger"
+ },
+ "C1327": {
+  "product": "singer-s0600",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0600-serger"
+ },
+ "C1328": {
+  "product": "singer-professional-5-14t968dc",
+  "claim": "Threads and coverstitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-professional-5-14t968dc-serger"
+ },
+ "C1329": {
+  "product": "singer-professional-5-14t968dc",
+  "claim": "Speed and frame",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-professional-5-14t968dc-serger"
+ },
+ "C1330": {
+  "product": "singer-professional-5-14t968dc",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-professional-5-14t968dc-serger"
+ },
+ "C1331": {
+  "product": "husqvarna-viking-amber-air-s-400",
+  "claim": "Air threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-amber-air-s-400-overlock-machine"
+ },
+ "C1332": {
+  "product": "husqvarna-viking-amber-air-s-400",
+  "claim": "Threads and speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-amber-air-s-400-overlock-machine"
+ },
+ "C1333": {
+  "product": "husqvarna-viking-amber-air-s-400",
+  "claim": "Stitch count",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-amber-air-s-400-overlock-machine"
+ },
+ "C1334": {
+  "product": "husqvarna-viking-amber-air-s-400",
+  "claim": "Warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-amber-air-s-400-overlock-machine"
+ },
+ "C1335": {
+  "product": "janome-8002d",
+  "claim": "Threads, speed, differential feed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingmachinesplus.com/janome-8002D.php"
+ },
+ "C1336": {
+  "product": "janome-8002d",
+  "claim": "Rolled hem and threading",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingmachinesplus.com/janome-8002D.php"
+ },
+ "C1337": {
+  "product": "janome-8002d",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingmachinesplus.com/janome-8002D.php; https://www.bestbuy.com/product/janome-8002d-3-4-thread-portable-overlock-mechanical-serger/JXKV26PR8Y"
+ },
+ "C1338": {
+  "product": "babylock-vibrant",
+  "claim": "Threads and hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/vibrant"
+ },
+ "C1339": {
+  "product": "babylock-vibrant",
+  "claim": "Threading and feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/vibrant"
+ },
+ "C1340": {
+  "product": "babylock-vibrant",
+  "claim": "Weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/vibrant"
+ },
+ "C1341": {
+  "product": "babylock-celebrate",
+  "claim": "Threads and hem",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/celebrate"
+ },
+ "C1342": {
+  "product": "babylock-celebrate",
+  "claim": "Air threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/celebrate"
+ },
+ "C1343": {
+  "product": "babylock-celebrate",
+  "claim": "Weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/celebrate"
+ },
+ "C1344": {
+  "product": "general",
+  "claim": "Baby Lock warranty route",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/warranty-policy"
+ },
+ "C1345": {
+  "product": "general",
+  "claim": "Baby Lock beginner models",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/baby-lock-serger-faq-basics-2026"
  }
 }

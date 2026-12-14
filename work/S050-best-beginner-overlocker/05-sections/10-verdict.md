@@ -1,0 +1,7 @@
+<Verdict buyIf="You sew knits or clothing, own a regular sewing machine and want a first serger: choose the Brother 1034D, or the Brother 1634DX to spend less. Choose the Husqvarna Viking Amber Air S 400 if threading is the sticking point and the price band does not scare you." skipIf="You mostly quilt or sew woven cotton, or have no sewing machine yet. A serger finishes and joins edges but does not replace the regular machine.">
+For a first serger, we would pick the Brother 1034D: it combines color-coded threading help, three feet in the box and a clear warranty. The 1634DX saves money, the Singers add a metal frame or a lit looper, and the dealer-backed Janome and Baby Lock machines make sense if you want someone local to call.
+</Verdict>
+
+## How this article was researched
+
+This guide is research-based. We have not tested, owned or measured these machines. The specifications come from the makers' US product pages, with two US dealers used for the Janome 8002D because Janome's page blocked automated access. Figures carry a source link through each citation. Owner notes are patterns from a small number of retailer and review pages, written in our own words, and appear only for the Brother 1034D. We left out any figure we could not verify, including top speed on the Singer S0600 and the stitch count on the Husqvarna Viking Amber Air S 400, where the maker's own page gave two different numbers. Prices are bands from US pages on the access date. Our general method is on [how we review](/how-we-review/).

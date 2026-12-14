@@ -136,5 +136,17 @@
   "theme": "dual feed",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0025": {
+  "product": "brother-1034d",
+  "theme": "learning curve",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0026": {
+  "product": "brother-1034d",
+  "theme": "tension",
+  "frequency": "recurring",
+  "direction": "mixed"
  }
 }
