@@ -8764,5 +8764,35 @@
   "claim": "Speed reducer in listed configuration",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.techsew.com/products/techsew-1660-pro-walking-foot-leather-industrial-sewing-machine"
+ },
+ "C1462": {
+  "product": "general",
+  "claim": "Front-loading bobbin: removing the bobbin case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000098/ls2125i_qg03en.pdf"
+ },
+ "C1463": {
+  "product": "general",
+  "claim": "Front-loading bobbin: thread direction and slot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000098/ls2125i_qg03en.pdf"
+ },
+ "C1464": {
+  "product": "general",
+  "claim": "Front-loading bobbin: putting the case back",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000098/ls2125i_qg03en.pdf"
+ },
+ "C1465": {
+  "product": "general",
+  "claim": "Drop-in bobbin (computerized): lock keys and open cover",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_03.html"
+ },
+ "C1466": {
+  "product": "general",
+  "claim": "Drop-in bobbin (computerized): thread path and closing the cover",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_03.html"
  }
 }

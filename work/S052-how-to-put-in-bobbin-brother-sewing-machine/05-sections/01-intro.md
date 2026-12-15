@@ -1,0 +1,3 @@
+To put in a bobbin in a Brother sewing machine, raise the needle, open the bobbin area, drop in a wound bobbin so the thread unwinds the way your machine shows, slide the thread under the tension spring, and close up. The details depend on whether your Brother has a top drop-in bobbin or a front-loading bobbin case, so this page covers both.
+
+Nothing here comes from sewing on a machine ourselves. It is research-based, built from Brother's own manuals and quick guides, and your model's manual is the last word. This page is only about seating the bobbin. If you still need to wind one, or you want the upper thread too, see our guide to [threading a Brother sewing machine](/how-to-thread-a-brother-sewing-machine/).
