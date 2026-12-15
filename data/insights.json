@@ -148,5 +148,29 @@
   "theme": "tension",
   "frequency": "recurring",
   "direction": "mixed"
+ },
+ "R0027": {
+  "product": "consew-206rb-5",
+  "theme": "tension and setup",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0028": {
+  "product": "techsew-2750-pro",
+  "theme": "speed control",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0029": {
+  "product": "juki-dnu-1541s",
+  "theme": "speed control",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0030": {
+  "product": "sailrite-ultrafeed-lsz",
+  "theme": "feeding thick fabric",
+  "frequency": "isolated",
+  "direction": "mixed"
  }
 }
