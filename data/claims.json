@@ -8794,5 +8794,77 @@
   "claim": "Drop-in bobbin (computerized): thread path and closing the cover",
   "status": "Verified -- primary source",
   "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/02_01_03.html"
+ },
+ "C1467": {
+  "product": "general",
+  "claim": "Dealer advice: start mechanical",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/beginner-sewing-machine-buying-guide"
+ },
+ "C1468": {
+  "product": "general",
+  "claim": "Dealer advice: built-in needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/beginner-sewing-machine-buying-guide"
+ },
+ "C1469": {
+  "product": "general",
+  "claim": "Dealer advice: top-loading bobbin with clear cover",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/beginner-sewing-machine-buying-guide"
+ },
+ "C1470": {
+  "product": "general",
+  "claim": "Dealer advice: free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/beginner-sewing-machine-buying-guide"
+ },
+ "C1471": {
+  "product": "general",
+  "claim": "Dealer advice: stitch count matters less than the essentials",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/blogs/news/beginner-sewing-machine-buying-guide"
+ },
+ "C1472": {
+  "product": "general",
+  "claim": "Janome: count stitches against what you will sew",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/top-tips-for-choosing-a-sewing-machine/"
+ },
+ "C1473": {
+  "product": "general",
+  "claim": "Janome: feet differ by sewing type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/top-tips-for-choosing-a-sewing-machine/"
+ },
+ "C1474": {
+  "product": "general",
+  "claim": "Sew4Home: buy the best machine you can afford",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/the-top-five-things-to-remember-about-how-to-shop-for-buy-a-sewing-machine-2/"
+ },
+ "C1475": {
+  "product": "general",
+  "claim": "Sew4Home: match features to how you sew",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/the-top-five-things-to-remember-about-how-to-shop-for-buy-a-sewing-machine-2/"
+ },
+ "C1476": {
+  "product": "general",
+  "claim": "Sew4Home: where you buy affects support",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/the-top-five-things-to-remember-about-how-to-shop-for-buy-a-sewing-machine-2/"
+ },
+ "C1477": {
+  "product": "general",
+  "claim": "Sew4Home: research online, then test in person",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/the-top-five-things-to-remember-about-how-to-shop-for-buy-a-sewing-machine-2/"
+ },
+ "C1478": {
+  "product": "general",
+  "claim": "Brother: features on mechanical machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
  }
 }
