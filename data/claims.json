@@ -8914,5 +8914,131 @@
   "claim": "Wide table",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C1487": {
+  "product": "general",
+  "claim": "An overcast foot snaps onto most low-shank machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1488": {
+  "product": "general",
+  "claim": "The overcast foot does not cut; trim the seam allowance firs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1489": {
+  "product": "general",
+  "claim": "A serger trims the edge as it stitches; the overcast foot do",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1490": {
+  "product": "general",
+  "claim": "Zigzag works if the machine has no overcast stitch, with a l",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1491": {
+  "product": "general",
+  "claim": "Forward-moving overcast stitches suit light-to-medium fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1492": {
+  "product": "general",
+  "claim": "Setup: edge against the guide, threads on right of bridge; t",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1493": {
+  "product": "general",
+  "claim": "On curves, stop every few stitches, pivot slightly and reali",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1494": {
+  "product": "general",
+  "claim": "At the end, pull fabric toward the back to free stitches fro",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1495": {
+  "product": "general",
+  "claim": "Finish edges before sewing the seam, or finish both allowanc",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1496": {
+  "product": "general",
+  "claim": "Lightweight fabrics: overlock allowances together and press ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1497": {
+  "product": "general",
+  "claim": "Without the foot, a regular foot makes the edge curl or bunc",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1498": {
+  "product": "general",
+  "claim": "An overcast foot needs only the top thread and bobbin thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://madamsew.com/blogs/sewing-blog/finishing-your-edges"
+ },
+ "C1499": {
+  "product": "general",
+  "claim": "Overcast with a regular foot is neat enough; the overcast fo",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewguide.com/sew-overcast-stitch-machine-hand/"
+ },
+ "C1500": {
+  "product": "general",
+  "claim": "The machine overcast stitch works on knits and wovens and st",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewguide.com/sew-overcast-stitch-machine-hand/"
+ },
+ "C1501": {
+  "product": "general",
+  "claim": "Seam first with a straight stitch then overcast the raw edge",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewguide.com/sew-overcast-stitch-machine-hand/"
+ },
+ "C1502": {
+  "product": "general",
+  "claim": "Overcast stitch encloses a raw edge or seam to stop fraying;",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Overcast_stitch"
+ },
+ "C1503": {
+  "product": "general",
+  "claim": "Extension sewing guide uses a zigzag or serge on raw edges a",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pubs.nmsu.edu/_c/C104/"
+ },
+ "C1504": {
+  "product": "general",
+  "claim": "Seam finish prevents a seam from fraying; easiest is to zigz",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://extension.usu.edu/sewing/research/designer-pillowcase"
+ },
+ "C1505": {
+  "product": "general",
+  "claim": "On lightweight fabric a three-step zigzag stitch can help pr",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://extension.usu.edu/sewing/research/designer-pillowcase"
+ },
+ "C1506": {
+  "product": "general",
+  "claim": "Serging over the seam also prevents fraying",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://extension.usu.edu/sewing/research/designer-pillowcase"
+ },
+ "C1507": {
+  "product": "general",
+  "claim": "Finish the seam edge if the fabric is a loose weave that wil",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://extension.usu.edu/sewing/research/youth-elastic-waist-skirt"
  }
 }

@@ -1,0 +1,3 @@
+## How this article was researched
+
+This guide is research-based. We did not sew these samples ourselves or test any machine or foot for it. The technique comes from a sewing retailer's overcast foot guide (Madam Sew), a craft how-to site (SewGuide) and a university extension publication (NMSU C-104); the serger facts come from NMSU C-218 and reference works; needle sizes come from Schmetz's fabric chart. Each figure is tied to a source in the page's citations. Singer's and Janome's own pages on the overcast foot did not load during research (rate-limited or blocked), so we left out any foot detail we could not confirm. Read how we work on [How we review](/how-we-review/).
