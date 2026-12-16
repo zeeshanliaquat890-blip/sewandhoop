@@ -11,7 +11,11 @@ const nextConfig: NextConfig = {
     "/**": ["./content/**/*", "./data/**/*", "./assets/**/*"],
   },
   async redirects() {
-    return [{ source: "/how-we-test/", destination: "/how-we-review/", permanent: true }];
+    return [
+      { source: "/how-we-test/", destination: "/how-we-review/", permanent: true },
+      // Duplicate merged on 2026-12-16 (it was not indexed); keep this redirect forever.
+      { source: "/what-is-a-good-starter-sewing-machine/", destination: "/best-sewing-machine-for-beginners/", permanent: true },
+    ];
   },
   async headers() {
     return [
