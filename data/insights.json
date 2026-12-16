@@ -172,5 +172,11 @@
   "theme": "feeding thick fabric",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0031": {
+  "product": "brother-xm2701",
+  "theme": "tension",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
  }
 }

@@ -8866,5 +8866,53 @@
   "claim": "Brother: features on mechanical machines",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother.co.za/en/contents/sewing-machine-buyers-guide"
+ },
+ "C1479": {
+  "product": "general",
+  "claim": "Missouri Star: 1/4 inch foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.missouriquiltco.com/blogs/missouri-star-blog/sewing-machine-accessories-quilting"
+ },
+ "C1480": {
+  "product": "general",
+  "claim": "Missouri Star: walking foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.missouriquiltco.com/blogs/missouri-star-blog/sewing-machine-accessories-quilting"
+ },
+ "C1481": {
+  "product": "general",
+  "claim": "Missouri Star: free-motion foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.missouriquiltco.com/blogs/missouri-star-blog/sewing-machine-accessories-quilting"
+ },
+ "C1482": {
+  "product": "general",
+  "claim": "Missouri Star: extension table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.missouriquiltco.com/blogs/missouri-star-blog/sewing-machine-accessories-quilting"
+ },
+ "C1483": {
+  "product": "brother-xm2701",
+  "claim": "Included presser feet (named)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C1484": {
+  "product": "brother-xm2701",
+  "claim": "Quilting features on page",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xm2701"
+ },
+ "C1485": {
+  "product": "brother-cs7000x",
+  "claim": "Walking foot and quilting foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C1486": {
+  "product": "brother-cs7000x",
+  "claim": "Wide table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
  }
 }
