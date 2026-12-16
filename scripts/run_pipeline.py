@@ -58,6 +58,8 @@ def page_input(page):
         *([f"- {k}" for k in page["secondaryKeywords"]] or ["- —"]),
         "", "## Sibling pages in this silo with overlapping keywords (this page must be distinct from each)",
         *([f"- {p['pageId']} `/{p['slug']}/` — {p['primaryKeyword']} ({p['contentType']})" for p in siblings[:15]] or ["- none"]),
+        "", "## ALREADY PUBLISHED pages on a similar topic (if any serves the same search intent, this page is a duplicate -> Hold)",
+        *([f"- `/{r['Slug'].strip('/')}/` — {r['Title']}" for r in live if len(mine & words(r['Title'] + ' ' + r['Slug'].replace('-', ' '))) >= 1 and r['Slug'].strip('/') in silo_slugs] or ["- none"]),
         "", "## Published pages you may link to (anything else goes to 'Pending links')",
         *([f"- `/{r['Slug'].strip('/')}/` — {r['Title']}" + (" (same silo)" if r['Slug'].strip('/') in silo_slugs else "") for r in live] or ["- none yet"]),
         f"- Always allowed: the hub `/{page['silo']}/`, `/tools/…`, `/how-we-review/`, `/about/`",

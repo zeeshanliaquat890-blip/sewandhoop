@@ -53,7 +53,8 @@ def main():
     a = ap.parse_args()
 
     by_id = {p["pageId"]: p for p in pages()}
-    order = load("schedule.json").get("order", [])
+    skip = load("plan-skip.json").get("skip", {}) if load("plan-skip.json") else {}
+    order = [pid for pid in load("schedule.json").get("order", []) if pid not in skip]
     queue = [by_id[pid] for pid in order if pid in by_id and not finished(by_id[pid])]
     # A page that has already failed twice (e.g. its sources were blocked) goes to the back of the queue, so one
     # stubborn page can't stop the daily article. It is retried after everything else.

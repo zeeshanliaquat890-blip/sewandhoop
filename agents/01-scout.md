@@ -66,9 +66,14 @@ Per page, in `work/{PageID}-{slug}/`:
 `01-page-input.md`, the four shared files, `data/pages.json` rows in the same silo.
 
 ## JOB
-1. Read the page input. State in one paragraph what this page must do and how it differs from every sibling
-   page listed in it (same silo, overlapping keywords). If you cannot state a distinct reason for it to exist,
-   write `SERP decision: Hold` and explain -- do not proceed to product work.
+1. Read the page input. **Duplicate check first:** compare this page's search intent with every ALREADY PUBLISHED
+   page listed in the input, and with the live site (`ls content/articles`). If a published page already answers
+   the same search (same reader, same question or same shortlist -- different wording, word order, singular/
+   plural, "best"/"top", or a verb like put/load/insert does not make a new intent), this page is a duplicate:
+   add `"<PageID>": "same as <slug>"` to `data/plan-skip.json` (under "skip"), commit with
+   `Article: <PageID> <keyword> (hold-duplicate)` and stop. Otherwise state in one paragraph what this page must
+   do and how it differs from every sibling page listed (same silo, overlapping keywords). If you cannot state a
+   distinct reason for it to exist, treat it as a duplicate the same way.
 2. Research the live **US** Google results for the primary keyword and its main variants. Attempt 5-10
    organic results. **Record how many competitor pages you actually reached.** If fewer than 3, say so and fall
    back to result titles, snippets, People Also Ask, related searches and retailer Q&A. Use the plan's SERP

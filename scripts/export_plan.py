@@ -100,6 +100,9 @@ def main():
 
     os.makedirs(DATA, exist_ok=True)
     json.dump(pages, io.open(os.path.join(DATA, "pages.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    skip_path = os.path.join(DATA, "plan-skip.json")
+    skip = json.load(io.open(skip_path, encoding="utf-8")).get("skip", {}) if os.path.exists(skip_path) else {}
+    order = [pid for pid in order if pid not in skip]
     json.dump({"order": order, "perDay": 1}, io.open(os.path.join(DATA, "schedule.json"), "w", encoding="utf-8"), indent=1)
     from collections import Counter
     print(f"{len(pages)} pages →", dict(Counter(p["contentType"] for p in pages)))

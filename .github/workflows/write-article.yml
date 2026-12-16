@@ -123,8 +123,8 @@ jobs:
             6. Make sure every product row has `Brand URL` = the exact manufacturer US product page (product photos
                are fetched from it automatically by the workflow). Then `python scripts/build_data.py` and
                `npm run build`. Do not commit a build that fails.
-            7. Commit with the message `Article: <PageID> <title> (<status>)` where status is ready, draft or
-               hold-sources. Do not push -- the workflow pushes.
+            7. Commit with the message `Article: <PageID> <title> (<status>)` where status is ready, draft,
+               hold-sources or hold-duplicate. Do not push -- the workflow pushes.
             8. Blocked sources are NOT a reason to stop: follow the "Source fallbacks" in the agent files. Stop
                with hold-sources only if fewer than 10 products (buying guides) or the reviewed product itself
                (reviews) cannot be verified after every fallback.
