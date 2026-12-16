@@ -39,7 +39,9 @@ GROUND = """## Ground rules (apply to every agent)
 - Amazon blocks automated browsing; never scrape Amazon at volume.
 
 ### Source fallbacks (when a page will not load)
-1. HTTP 429 (rate limited): wait as long as the site's Retry-After asks (or 60 seconds), retry at most twice.
+1. HTTP 429 (rate limited): wait as long as the site's Retry-After asks (or 60 seconds) with a plain foreground
+   `sleep 60` in Bash, then retry, at most twice. You run unattended: never start a background timer or end your
+   turn to "wait" -- ending your turn ends the whole run. While waiting is pointless, work on another product.
 2. 404 or wrong page: find the real URL with WebSearch (`site:singer.com 4423`, `site:janome.com "memory craft"`)
    instead of guessing.
 3. Manufacturer page blocked (403) -> the **official manual, quick-start guide or brochure PDF** for the exact model,

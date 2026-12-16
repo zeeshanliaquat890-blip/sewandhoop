@@ -129,6 +129,10 @@ jobs:
                with hold-sources only if fewer than 10 products (buying guides) or the reviewed product itself
                (reviews) cannot be verified after every fallback.
 
+            You are running unattended in GitHub Actions: nobody will reply, and ending your turn ends the run. Never
+            stop to wait for anything, never use background commands or timers; if a site asks you to wait, run a
+            foreground `sleep 60` and retry, or move on to the next source. Finish the whole article in this run.
+
             Hard rules:
             - USA, Amazon.com, American English, US-dollar price bands only. Never an exact live-looking price.
             - Never imply first-hand testing. Never quote a customer review or reproduce a rating.
