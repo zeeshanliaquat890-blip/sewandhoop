@@ -9100,5 +9100,23 @@
   "claim": "Test on the same stabilizer and a similar fabric; gaps sugge",
   "status": "Verified -- primary source",
   "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C1518": {
+  "product": "general",
+  "claim": "Decorator text-size guidance",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.customink.com/help_center/embroidery-design-tips"
+ },
+ "C1519": {
+  "product": "general",
+  "claim": "Lettering too small or too large",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.wilcom.com/portal/en/kb/articles/embroidery-fonts-printing-fonts"
+ },
+ "C1520": {
+  "product": "general",
+  "claim": "Embroidery fonts versus printing fonts",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.wilcom.com/portal/en/kb/articles/embroidery-fonts-printing-fonts"
  }
 }
