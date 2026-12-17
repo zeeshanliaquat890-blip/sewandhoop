@@ -178,5 +178,11 @@
   "theme": "tension",
   "frequency": "recurring",
   "direction": "recurring complaint"
+ },
+ "R0032": {
+  "product": "babylock-jazz-ii",
+  "theme": "throat space for quilting",
+  "frequency": "recurring",
+  "direction": "recurring praise"
  }
 }
