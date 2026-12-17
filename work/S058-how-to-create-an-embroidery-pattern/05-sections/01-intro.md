@@ -1,0 +1,5 @@
+To create an embroidery pattern, you draw or choose a simple picture, redraw it in shapes and lines that thread can follow, and then either transfer it onto fabric to stitch by hand or turn it into a stitch file for a machine. The drawing is the part you control completely, and it is the part that decides whether the finished piece looks good. Skill with a needle comes second.
+
+A pattern is just a plan. A printed sheet with a flower outline is a pattern for hand stitching. A file your machine reads is a pattern for machine stitching. The ideas behind both are the same: keep the picture simple, make every line something a thread can really make, and test small before you commit to a big piece.
+
+This guide covers the design stage only. It tells you how to get from "I'd like to stitch this" to a pattern that is ready to stitch. If your artwork is already finished and you need the technical conversion for a machine, the guide to [how to digitize for embroidery](/how-to-digitize-for-embroidery/) picks up where this one leaves off.

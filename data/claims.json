@@ -9040,5 +9040,65 @@
   "claim": "Finish the seam edge if the fabric is a loose weave that wil",
   "status": "Verified -- primary source",
   "sourceUrl": "https://extension.usu.edu/sewing/research/youth-elastic-waist-skirt"
+ },
+ "C1508": {
+  "product": "general",
+  "claim": "Tracing with a light source: tape the printed design to a su",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://egausa.org/5-easy-methods-to-transfer-embroidery-patterns-to-fabric/"
+ },
+ "C1509": {
+  "product": "general",
+  "claim": "Tracing paper method: trace the design onto tracing paper, b",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://egausa.org/5-easy-methods-to-transfer-embroidery-patterns-to-fabric/"
+ },
+ "C1510": {
+  "product": "general",
+  "claim": "Carbon transfer paper: layer fabric, carbon paper and the pr",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://egausa.org/5-easy-methods-to-transfer-embroidery-patterns-to-fabric/"
+ },
+ "C1511": {
+  "product": "general",
+  "claim": "Iron-on transfer pen or pencil: draw or trace the design, pl",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://egausa.org/5-easy-methods-to-transfer-embroidery-patterns-to-fabric/"
+ },
+ "C1512": {
+  "product": "general",
+  "claim": "Printable water-soluble stabilizer with sticky backing: prin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://egausa.org/5-easy-methods-to-transfer-embroidery-patterns-to-fabric/"
+ },
+ "C1513": {
+  "product": "general",
+  "claim": "Familiar symbols and designs, or a simple combination of a f",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.copyright.gov/circs/circ33.pdf"
+ },
+ "C1514": {
+  "product": "general",
+  "claim": "Copyright excludes any idea, procedure, process, system or m",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.copyright.gov/circs/circ33.pdf"
+ },
+ "C1515": {
+  "product": "general",
+  "claim": "Ink/Stitch stitch choice: running (stroke) stitches for thin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C1516": {
+  "product": "general",
+  "claim": "Ink/Stitch sews objects from the bottom of the object stack ",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
+ },
+ "C1517": {
+  "product": "general",
+  "claim": "Test on the same stabilizer and a similar fabric; gaps sugge",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/workflow/"
  }
 }
