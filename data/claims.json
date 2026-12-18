@@ -9418,5 +9418,89 @@
   "claim": "Amann bobbin range",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.amann.com/products/product/bobbins"
+ },
+ "C1571": {
+  "product": "bernette-77",
+  "claim": "Presser Foot Up/Down button",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1415478155.html"
+ },
+ "C1572": {
+  "product": "bernette-77",
+  "claim": "Start/Stop button and foot position",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1415478155.html"
+ },
+ "C1573": {
+  "product": "bernette-77",
+  "claim": "Hovering height",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1326882699.html"
+ },
+ "C1574": {
+  "product": "bernette-77",
+  "claim": "Foot hover with needle stop down",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1325930891.html"
+ },
+ "C1575": {
+  "product": "bernette-77",
+  "claim": "Foot control back-kick and foot position",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1325835659.html"
+ },
+ "C1576": {
+  "product": "bernette-77",
+  "claim": "Knee lifter operation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1347476363.html"
+ },
+ "C1577": {
+  "product": "bernette-77",
+  "claim": "Knee lifter use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1322796555.html"
+ },
+ "C1578": {
+  "product": "bernette-77",
+  "claim": "Needle threader and presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1320694539.html"
+ },
+ "C1579": {
+  "product": "bernette-77",
+  "claim": "Thread cutter button",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1415478155.html"
+ },
+ "C1580": {
+  "product": "bernette-77",
+  "claim": "Automatic foot lift by name",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77"
+ },
+ "C1581": {
+  "product": "bernette-77",
+  "claim": "Presser foot pressure",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/37497611.html"
+ },
+ "C1582": {
+  "product": "bernette-77",
+  "claim": "Knee lifter included or optional",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-77; https://allbrands.com/products/94118"
+ },
+ "C1583": {
+  "product": "bernette-77",
+  "claim": "Dual Feed and presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1327126283.html"
+ },
+ "C1584": {
+  "product": "bernette-77",
+  "claim": "Pivoting at corners",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://manuals.bernette.com/b77/en/1326556299.html"
  }
 }
