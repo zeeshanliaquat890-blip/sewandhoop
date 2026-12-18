@@ -3236,5 +3236,221 @@
   "supersededBy": null,
   "status": "Verified -- primary source (specs); two secondary sources (warranty, price)",
   "lastVerified": "2026-12-14"
+ },
+ "sulky-bobbin-thread-1100": {
+  "id": "sulky-bobbin-thread-1100",
+  "name": "Sulky 60 wt. Bobbin Thread",
+  "brand": "Sulky",
+  "variant": "White, 1,100 yd spool (882-0015)",
+  "type": "Spun polyester bobbin thread",
+  "asin": null,
+  "amazonQuery": "sulky 60 wt bobbin thread white 1100 yd",
+  "image": "/images/products/sulky-bobbin-thread-1100.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Spun polyester bobbin thread",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "sulky-prewound-a": {
+  "id": "sulky-prewound-a",
+  "name": "Sulky A Style Prewound Bobbins",
+  "brand": "Sulky",
+  "variant": "White, 4 bobbins per tube, 110 yd each (884-1001)",
+  "type": "Prewound continuous filament polyester bobbins (A style)",
+  "asin": null,
+  "amazonQuery": "sulky a style prewound bobbin thread white 110 yd",
+  "image": "/images/products/sulky-prewound-a.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Prewound continuous filament polyester bobbins (A style)",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "sulky-prewound-l": {
+  "id": "sulky-prewound-l",
+  "name": "Sulky L Style Prewound Bobbins",
+  "brand": "Sulky",
+  "variant": "White, 5 bobbins per tube, 91 yd each (883-1001)",
+  "type": "Prewound continuous filament polyester bobbins (L style)",
+  "asin": null,
+  "amazonQuery": "sulky l style prewound bobbin thread white 91 yd",
+  "image": "/images/products/sulky-prewound-l.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "Prewound continuous filament polyester bobbins (L style)",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "brother-pwb250": {
+  "id": "brother-pwb250",
+  "name": "Brother PWB250 Prewound Bobbins",
+  "brand": "Brother",
+  "variant": "Pre-wound white size 11.5 bobbins, 10-pack",
+  "type": "Prewound polyester embroidery bobbins (size 11.5)",
+  "asin": null,
+  "amazonQuery": "brother pwb250 prewound embroidery bobbins",
+  "image": "/images/products/brother-pwb250.webp",
+  "priceRange": "$25-$50",
+  "specs": {
+   "Type": "Prewound polyester embroidery bobbins (size 11.5)",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "brother-saebt": {
+  "id": "brother-saebt",
+  "name": "Brother SAEBT Bobbin Thread",
+  "brand": "Brother",
+  "variant": "White 60 weight bobbin thread, 5 spools of 1100 m",
+  "type": "60 weight white embroidery bobbin thread on spools",
+  "asin": null,
+  "amazonQuery": "brother saebt embroidery bobbin thread 5 spools",
+  "image": "/images/products/brother-saebt.webp",
+  "priceRange": "Over $100",
+  "specs": {
+   "Type": "60 weight white embroidery bobbin thread on spools",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "wonderfil-decobob-l": {
+  "id": "wonderfil-decobob-l",
+  "name": "WonderFil DecoBob Prewound L",
+  "brand": "WonderFil",
+  "variant": "80wt cottonized polyester, 12 bobbins per box, 110 yd each",
+  "type": "Prewound 80 wt cottonized polyester bobbins (size L)",
+  "asin": null,
+  "amazonQuery": "wonderfil decobob prewound bobbins size l",
+  "image": "/images/products/wonderfil-decobob-l.webp",
+  "priceRange": "$10-$15",
+  "specs": {
+   "Type": "Prewound 80 wt cottonized polyester bobbins (size L)",
+   "Weight": "80 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-12-18"
+ },
+ "madeira-bobbinfil-60": {
+  "id": "madeira-bobbinfil-60",
+  "name": "Madeira Bobbinfil 60",
+  "brand": "Madeira",
+  "variant": "White, 1,100 yd cone (item 9770)",
+  "type": "100% polyester filament bobbin thread cone",
+  "asin": null,
+  "amazonQuery": "madeira bobbinfil 60 bobbin thread white 1100 yd",
+  "image": "/images/products/madeira-bobbinfil-60.webp",
+  "priceRange": "Under $10",
+  "specs": {
+   "Type": "100% polyester filament bobbin thread cone",
+   "Weight": "60 weight"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-12-18"
+ },
+ "madeira-plastic-sided-l": {
+  "id": "madeira-plastic-sided-l",
+  "name": "Madeira Plastic-Sided L Bobbins",
+  "brand": "Madeira",
+  "variant": "White, 144 per box, 120 yd each",
+  "type": "Prewound plastic-sided polyester filament bobbins (style L)",
+  "asin": null,
+  "amazonQuery": "madeira plastic sided l style embroidery bobbins white",
+  "image": "/images/products/madeira-plastic-sided-l.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Prewound plastic-sided polyester filament bobbins (style L)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "madeira-magnetic-core-l": {
+  "id": "madeira-magnetic-core-l",
+  "name": "Madeira Magnetic Core L Bobbins",
+  "brand": "Madeira",
+  "variant": "White, 144 per box, 148 yd each",
+  "type": "Prewound sideless magnetic-core polyester filament bobbins (style L)",
+  "asin": null,
+  "amazonQuery": "madeira magnetic core l style bobbins",
+  "image": "/images/products/madeira-magnetic-core-l.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Prewound sideless magnetic-core polyester filament bobbins (style L)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "madeira-sideless-l": {
+  "id": "madeira-sideless-l",
+  "name": "Madeira Sideless L Bobbins",
+  "brand": "Madeira",
+  "variant": "White, 144 per box, 150 yd each",
+  "type": "Prewound sideless polyester filament bobbins (style L)",
+  "asin": null,
+  "amazonQuery": "madeira sideless l style embroidery bobbins",
+  "image": "/images/products/madeira-sideless-l.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Prewound sideless polyester filament bobbins (style L)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
+ },
+ "madeira-sensa-green-bobbin": {
+  "id": "madeira-sensa-green-bobbin",
+  "name": "Madeira Sensa Green Bobbin Thread",
+  "brand": "Madeira",
+  "variant": "White, 8,200 yd cone",
+  "type": "Natural-fiber bobbin thread cone (Sensa Green)",
+  "asin": null,
+  "amazonQuery": "madeira sensa green bobbin thread white cone",
+  "image": "/images/products/madeira-sensa-green-bobbin.webp",
+  "priceRange": null,
+  "specs": {
+   "Type": "Natural-fiber bobbin thread cone (Sensa Green)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-18"
  }
 }

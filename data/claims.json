@@ -9118,5 +9118,305 @@
   "claim": "Embroidery fonts versus printing fonts",
   "status": "Verified -- primary source",
   "sourceUrl": "https://help.wilcom.com/portal/en/kb/articles/embroidery-fonts-printing-fonts"
+ },
+ "C1521": {
+  "product": "sulky-bobbin-thread-1100",
+  "claim": "Material",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-bobbin-thread-white-1100-yd-spool"
+ },
+ "C1522": {
+  "product": "sulky-bobbin-thread-1100",
+  "claim": "Weight and put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-bobbin-thread-white-1100-yd-spool"
+ },
+ "C1523": {
+  "product": "sulky-bobbin-thread-1100",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-bobbin-thread-white-1100-yd-spool"
+ },
+ "C1524": {
+  "product": "sulky-bobbin-thread-1100",
+  "claim": "Price band and returns",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-bobbin-thread-white-1100-yd-spool"
+ },
+ "C1525": {
+  "product": "sulky-prewound-a",
+  "claim": "Material and construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-a-style-prewound-bobbin-thread-white-110-yds-4-bobbinstube"
+ },
+ "C1526": {
+  "product": "sulky-prewound-a",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-a-style-prewound-bobbin-thread-white-110-yds-4-bobbinstube"
+ },
+ "C1527": {
+  "product": "sulky-prewound-a",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-a-style-prewound-bobbin-thread-white-110-yds-4-bobbinstube"
+ },
+ "C1528": {
+  "product": "sulky-prewound-l",
+  "claim": "Material and construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-l-style-prewound-bobbin-thread-white-91-yds-5-bobbinstube"
+ },
+ "C1529": {
+  "product": "sulky-prewound-l",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-l-style-prewound-bobbin-thread-white-91-yds-5-bobbinstube"
+ },
+ "C1530": {
+  "product": "sulky-prewound-l",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sulky.com/sulky-l-style-prewound-bobbin-thread-white-91-yds-5-bobbinstube"
+ },
+ "C1531": {
+  "product": "brother-pwb250",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/PWB250"
+ },
+ "C1532": {
+  "product": "brother-pwb250",
+  "claim": "Thread type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/PWB250"
+ },
+ "C1533": {
+  "product": "brother-pwb250",
+  "claim": "Machine fit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/PWB250"
+ },
+ "C1534": {
+  "product": "brother-pwb250",
+  "claim": "Price band and availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/PWB250"
+ },
+ "C1535": {
+  "product": "brother-saebt",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/SAEBT"
+ },
+ "C1536": {
+  "product": "brother-saebt",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/SAEBT"
+ },
+ "C1537": {
+  "product": "brother-saebt",
+  "claim": "Price band and availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/threads-spools-stands/SAEBT"
+ },
+ "C1538": {
+  "product": "wonderfil-decobob-l",
+  "claim": "Material",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://shopwonderfil.com/pre-wound-bobbins/"
+ },
+ "C1539": {
+  "product": "wonderfil-decobob-l",
+  "claim": "Construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://shopwonderfil.com/pre-wound-bobbins/"
+ },
+ "C1540": {
+  "product": "wonderfil-decobob-l",
+  "claim": "Colors and sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://shopwonderfil.com/pre-wound-bobbins/"
+ },
+ "C1541": {
+  "product": "wonderfil-decobob-l",
+  "claim": "Put-up (Size L)",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/wonderfil-decobob-prewound-l-style-bobbins; https://www.shabbyfabrics.com/p113626/decobob-prewound-bobbins-size-l-12ct"
+ },
+ "C1542": {
+  "product": "wonderfil-decobob-l",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/wonderfil-decobob-prewound-l-style-bobbins; https://www.shabbyfabrics.com/p113626/decobob-prewound-bobbins-size-l-12ct"
+ },
+ "C1543": {
+  "product": "madeira-bobbinfil-60",
+  "claim": "Material and weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://gequiltdesigns.com/products/madeira-bobbinfil-60-bobbin-thread-cones-white-1100-yds-item-9770; https://allstitch.com/products/madeira-bobbinfil-60-bobbin-thread-white-black-1093-yds-1000m"
+ },
+ "C1544": {
+  "product": "madeira-bobbinfil-60",
+  "claim": "Put-up",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://gequiltdesigns.com/products/madeira-bobbinfil-60-bobbin-thread-cones-white-1100-yds-item-9770; https://allstitch.com/products/madeira-bobbinfil-60-bobbin-thread-white-black-1093-yds-1000m"
+ },
+ "C1545": {
+  "product": "madeira-bobbinfil-60",
+  "claim": "Maker description",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://gequiltdesigns.com/products/madeira-bobbinfil-60-bobbin-thread-cones-white-1100-yds-item-9770"
+ },
+ "C1546": {
+  "product": "madeira-bobbinfil-60",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://gequiltdesigns.com/products/madeira-bobbinfil-60-bobbin-thread-cones-white-1100-yds-item-9770; https://allstitch.com/products/madeira-bobbinfil-60-bobbin-thread-white-black-1093-yds-1000m"
+ },
+ "C1547": {
+  "product": "madeira-plastic-sided-l",
+  "claim": "Construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-141w-plastic-sided-l-style-bobbin.html"
+ },
+ "C1548": {
+  "product": "madeira-plastic-sided-l",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-141w-plastic-sided-l-style-bobbin.html"
+ },
+ "C1549": {
+  "product": "madeira-plastic-sided-l",
+  "claim": "Benefit (maker claim)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-141w-plastic-sided-l-style-bobbin.html"
+ },
+ "C1550": {
+  "product": "madeira-magnetic-core-l",
+  "claim": "Construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-507-madeiramagcorebobbinl.html"
+ },
+ "C1551": {
+  "product": "madeira-magnetic-core-l",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-507-madeiramagcorebobbinl.html"
+ },
+ "C1552": {
+  "product": "madeira-magnetic-core-l",
+  "claim": "Use note",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-507-madeiramagcorebobbinl.html"
+ },
+ "C1553": {
+  "product": "madeira-magnetic-core-l",
+  "claim": "Maker claim",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-507-madeiramagcorebobbinl.html"
+ },
+ "C1554": {
+  "product": "madeira-sideless-l",
+  "claim": "Construction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-511-madeira-sideless-bobbin-l.html"
+ },
+ "C1555": {
+  "product": "madeira-sideless-l",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-511-madeira-sideless-bobbin-l.html"
+ },
+ "C1556": {
+  "product": "madeira-sideless-l",
+  "claim": "Maker claim",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/308-511-madeira-sideless-bobbin-l.html"
+ },
+ "C1557": {
+  "product": "madeira-sensa-green-bobbin",
+  "claim": "Put-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/319-501-madeira-sensa-green-white-bobbin-thread.html"
+ },
+ "C1558": {
+  "product": "madeira-sensa-green-bobbin",
+  "claim": "Thread size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/319-501-madeira-sensa-green-white-bobbin-thread.html"
+ },
+ "C1559": {
+  "product": "madeira-sensa-green-bobbin",
+  "claim": "Certification and pairing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/319-501-madeira-sensa-green-white-bobbin-thread.html"
+ },
+ "C1560": {
+  "product": "general",
+  "claim": "Bobbin thread types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/about-madeira-usa-bobbins/"
+ },
+ "C1561": {
+  "product": "general",
+  "claim": "Spun versus filament",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/education/blog/7-questions-every-embroiderer-needs-to-know-about-bobbins/default.aspx"
+ },
+ "C1562": {
+  "product": "general",
+  "claim": "Bobbin sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/about-madeira-usa-bobbins/"
+ },
+ "C1563": {
+  "product": "general",
+  "claim": "Wrong bobbin size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/education/blog/7-questions-every-embroiderer-needs-to-know-about-bobbins/default.aspx"
+ },
+ "C1564": {
+  "product": "general",
+  "claim": "Tension symptoms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/education/blog/7-questions-every-embroiderer-needs-to-know-about-bobbins/default.aspx"
+ },
+ "C1565": {
+  "product": "general",
+  "claim": "Balanced tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeira.co.uk/bobbins-underthreads/"
+ },
+ "C1566": {
+  "product": "general",
+  "claim": "Sideless bobbins",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/about-madeira-usa-bobbins/"
+ },
+ "C1567": {
+  "product": "general",
+  "claim": "Plastic-sided bobbins",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/about-madeira-usa-bobbins/"
+ },
+ "C1568": {
+  "product": "general",
+  "claim": "Paper-sided bobbins",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/about-madeira-usa-bobbins/"
+ },
+ "C1569": {
+  "product": "general",
+  "claim": "Wind your own versus prewound",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/education/blog/7-questions-every-embroiderer-needs-to-know-about-bobbins/default.aspx"
+ },
+ "C1570": {
+  "product": "general",
+  "claim": "Amann bobbin range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.amann.com/products/product/bobbins"
  }
 }
