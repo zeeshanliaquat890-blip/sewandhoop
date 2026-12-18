@@ -1,0 +1,25 @@
+---
+pageId: "S063"
+title: "Bernina Sewing Feet Guide"
+seoTitle: "Bernina Sewing Feet Guide: Numbers, Letters and Uses"
+description: "Learn what Bernina foot numbers and the C and D letters mean, which presser foot does which job, and how to check a foot fits your machine before you buy."
+template: informational
+contentType: "Informational Guide"
+primaryKeyword: "bernina sewing feet guide"
+dek: "Bernina foot numbers, letters and jobs explained, so you buy the right foot the first time."
+status: draft
+publishAt: "2026-12-18"
+updatedAt: "2026-12-18"
+faq:
+  - q: "What does the C after a Bernina foot number mean?"
+    a: "C stands for coded. The foot works with a sensor that tells the machine the stitch width, and it is made for machines with a 9 mm maximum stitch width. The sole is longer and wider than on the plain 5.5 mm version."
+  - q: "What does the D mean on a Bernina foot?"
+    a: "D stands for Dual Feed. These feet are used with the Bernina Dual Feed system, have a recess at the back of the sole for it, and suit machines with a 9 mm maximum stitch width."
+  - q: "Which Bernina foot should a beginner buy first?"
+    a: "Most garment sewing is covered by the reverse pattern foot, a zipper foot, a blindstitch foot and a buttonhole foot. Check each one is listed for your machine's catalog category before buying."
+  - q: "Are Bernina presser feet interchangeable between models?"
+    a: "Not always. Bernina uses a 2-point shank on category A machines and a closed shank on categories B to F, and letters C and D tie feet to stitch width and Dual Feed. Check your model's category."
+  - q: "Which Bernina foot is best for quilting?"
+    a: "The walking foot suits straight-line quilting, patchwork feet #37 or #97 help with 1/4 inch seams, and the clear-sole quilting foot #29 suits free-motion work. Match each to your machine's category."
+---
+
