@@ -9670,5 +9670,17 @@
   "claim": "How to find compatible feet",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.bernina.com/bernina/media/products/Zubeh%C3%B6r/Zubeh%C3%B6rkatalog/2019/0338795_70A_04_Bernina_Zubehoerkatalog_EN.pdf"
+ },
+ "C1613": {
+  "product": "brother-cs7000x",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C1614": {
+  "product": "brother-gx37",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/gx37"
  }
 }

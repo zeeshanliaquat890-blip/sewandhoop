@@ -190,5 +190,17 @@
   "theme": "prewound versus self-wound bobbins",
   "frequency": "recurring",
   "direction": "mixed"
+ },
+ "R0034": {
+  "product": "brother-gx37",
+  "theme": "buttonholes and tension",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0035": {
+  "product": "brother-se700",
+  "theme": "embroidery field size",
+  "frequency": "recurring",
+  "direction": "mixed"
  }
 }
