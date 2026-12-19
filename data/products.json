@@ -3452,5 +3452,61 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-18"
+ },
+ "bernina-335": {
+  "id": "bernina-335",
+  "name": "BERNINA 335",
+  "brand": "Bernina",
+  "variant": "BERNINA 335",
+  "type": "Sewing machine with LCD screen",
+  "asin": null,
+  "amazonQuery": "bernina 335 sewing machine",
+  "image": null,
+  "priceRange": "$1,800–$1,900",
+  "specs": {
+   "Type": "Sewing machine with LCD screen",
+   "Built-in stitches": "221 including 2 alphabets",
+   "Buttonholes": "4 plus 1 eyelet; automatic with foot #3A",
+   "Max speed": "900 spm",
+   "Throat space": "6.3 in (160 mm)",
+   "Weight": "17.6 lb (8 kg)",
+   "Needle threader": "Semi-automatic",
+   "Needle up/down": "Needle stop up/down",
+   "Speed control": "Slide speed control",
+   "Warranty (US)": "Terms set by BERNINA and the selling authorized dealer; sources differ, confirm in writing before buying"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source (specs); two secondary sources (price band); US warranty terms conflict between sources",
+  "lastVerified": "2026-12-18"
+ },
+ "bernina-480": {
+  "id": "bernina-480",
+  "name": "BERNINA 480",
+  "brand": "Bernina",
+  "variant": "BERNINA 480",
+  "type": "Sewing machine with color touch screen",
+  "asin": null,
+  "amazonQuery": "bernina 480 sewing machine",
+  "image": null,
+  "priceRange": "$3,000–$3,800",
+  "specs": {
+   "Type": "Sewing machine with color touch screen",
+   "Built-in stitches": "994 including 5 alphabets",
+   "Buttonholes": "11 including eyelets; automatic with foot #3A",
+   "Max speed": "900 spm",
+   "Throat space": "7 in (177.7 mm)",
+   "Weight": "20.9 lb (9.5 kg)",
+   "Needle threader": "Semi-automatic",
+   "Needle up/down": "Needle stop up/down",
+   "Speed control": "Slide speed control",
+   "Warranty (US)": "Terms set by BERNINA and the selling authorized dealer; sources differ, confirm in writing before buying"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source (specs); two secondary sources (price band); US warranty terms conflict between sources",
+  "lastVerified": "2026-12-18"
  }
 }

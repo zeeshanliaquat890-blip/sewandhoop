@@ -9682,5 +9682,227 @@
   "claim": "Price band",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/gx37"
+ },
+ "C1615": {
+  "product": "bernina-335",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1616": {
+  "product": "bernina-335",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1617": {
+  "product": "bernina-335",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1618": {
+  "product": "bernina-335",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1619": {
+  "product": "bernina-335",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1620": {
+  "product": "bernina-335",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1621": {
+  "product": "bernina-335",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1622": {
+  "product": "bernina-335",
+  "claim": "Maximum stitch width",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1623": {
+  "product": "bernina-335",
+  "claim": "Free Hand System",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1624": {
+  "product": "bernina-335",
+  "claim": "Needle stop and speed control",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-335"
+ },
+ "C1625": {
+  "product": "bernina-335",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-335"
+ },
+ "C1626": {
+  "product": "bernina-335",
+  "claim": "US warranty",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.bernette.com/en-US"
+ },
+ "C1627": {
+  "product": "bernina-335",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-335; https://meissnersewing.com/products/bernette-b335"
+ },
+ "C1628": {
+  "product": "bernina-335",
+  "claim": "Availability",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-335"
+ },
+ "C1629": {
+  "product": "bernina-335",
+  "claim": "Variant note",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1630": {
+  "product": "bernina-480",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1631": {
+  "product": "bernina-480",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1632": {
+  "product": "bernina-480",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1633": {
+  "product": "bernina-480",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1634": {
+  "product": "bernina-480",
+  "claim": "Space right of needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1635": {
+  "product": "bernina-480",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1636": {
+  "product": "bernina-480",
+  "claim": "Maximum stitch width",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1637": {
+  "product": "bernina-480",
+  "claim": "Needle threader and thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1638": {
+  "product": "bernina-480",
+  "claim": "Presser foot pressure and tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1639": {
+  "product": "bernina-480",
+  "claim": "Bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1640": {
+  "product": "bernina-480",
+  "claim": "Knee lifter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1641": {
+  "product": "bernina-480",
+  "claim": "Stitch regulator",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1642": {
+  "product": "bernina-480",
+  "claim": "Dual Feed",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1643": {
+  "product": "bernina-480",
+  "claim": "Included feet and accessories",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-b480"
+ },
+ "C1644": {
+  "product": "bernina-480",
+  "claim": "Availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://shop.berninausa.com/sewing-machines/4-series/BERNINA-480"
+ },
+ "C1645": {
+  "product": "bernina-480",
+  "claim": "US warranty",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.bernette.com/en-US"
+ },
+ "C1646": {
+  "product": "bernina-480",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/bernina-b480; https://hcquilts.com/products/bernina-480; https://meissnersewing.com/products/bernina-b480"
+ },
+ "C1647": {
+  "product": "bernina-480",
+  "claim": "Variant note",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1648": {
+  "product": "general",
+  "claim": "bernette brand relationship",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US"
+ },
+ "C1649": {
+  "product": "general",
+  "claim": "bernette dealer-only sale",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/faq"
+ },
+ "C1650": {
+  "product": "general",
+  "claim": "Catalog regional note",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1651": {
+  "product": "general",
+  "claim": "Bernina 3 Series B 325 vs B 335",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
  }
 }
