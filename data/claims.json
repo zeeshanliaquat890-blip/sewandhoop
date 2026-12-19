@@ -9904,5 +9904,83 @@
   "claim": "Bernina 3 Series B 325 vs B 335",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.bernina.com/getmedia/c78d681b-c864-4f40-8b17-815d279363a5/BERNINA_Gesamtkatalog_EN.pdf"
+ },
+ "C1652": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: type and power",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer%C2%AE-stitch-sew-quick%E2%84%A2-single-thread-hand-held-mending-machine"
+ },
+ "C1653": {
+  "product": "general",
+  "claim": "Stitch Quick+ : handheld or tabletop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer%C2%AE-stitch-quick"
+ },
+ "C1654": {
+  "product": "general",
+  "claim": "Stitch Sew Quick first use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1655": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: getting ready",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1656": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: holding and guiding",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1657": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: finishing a seam",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1658": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: tying a knot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1659": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1660": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1661": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: needle and bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1662": {
+  "product": "general",
+  "claim": "Stitch Sew Quick: power and safety",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0222/3324/files/428_20191202121748_singer-stitch-sew-quick-user-manual.pdf"
+ },
+ "C1663": {
+  "product": "general",
+  "claim": "Singer No. 27 hand machine: starting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/364673/Singer-No-27.html"
+ },
+ "C1664": {
+  "product": "general",
+  "claim": "Singer No. 27 hand machine: threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/364673/Singer-No-27.html?page=8"
  }
 }
