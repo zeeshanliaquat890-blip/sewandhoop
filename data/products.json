@@ -1807,7 +1807,7 @@
   "type": "Rayon embroidery thread",
   "asin": null,
   "amazonQuery": "sulky 40 wt rayon thread 250 yd",
-  "image": null,
+  "image": "/images/products/sulky-rayon-40.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Rayon embroidery thread",
@@ -3247,7 +3247,7 @@
   "type": "Spun polyester bobbin thread",
   "asin": null,
   "amazonQuery": "sulky 60 wt bobbin thread white 1100 yd",
-  "image": null,
+  "image": "/images/products/sulky-bobbin-thread-1100.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Spun polyester bobbin thread",
@@ -3267,7 +3267,7 @@
   "type": "Prewound continuous filament polyester bobbins (A style)",
   "asin": null,
   "amazonQuery": "sulky a style prewound bobbin thread white 110 yd",
-  "image": null,
+  "image": "/images/products/sulky-prewound-a.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Prewound continuous filament polyester bobbins (A style)",
@@ -3287,7 +3287,7 @@
   "type": "Prewound continuous filament polyester bobbins (L style)",
   "asin": null,
   "amazonQuery": "sulky l style prewound bobbin thread white 91 yd",
-  "image": null,
+  "image": "/images/products/sulky-prewound-l.webp",
   "priceRange": "Under $10",
   "specs": {
    "Type": "Prewound continuous filament polyester bobbins (L style)",
@@ -3307,7 +3307,7 @@
   "type": "Prewound polyester embroidery bobbins (size 11.5)",
   "asin": null,
   "amazonQuery": "brother pwb250 prewound embroidery bobbins",
-  "image": null,
+  "image": "/images/products/brother-pwb250.webp",
   "priceRange": "$25-$50",
   "specs": {
    "Type": "Prewound polyester embroidery bobbins (size 11.5)",
@@ -3327,7 +3327,7 @@
   "type": "60 weight white embroidery bobbin thread on spools",
   "asin": null,
   "amazonQuery": "brother saebt embroidery bobbin thread 5 spools",
-  "image": null,
+  "image": "/images/products/brother-saebt.webp",
   "priceRange": "Over $100",
   "specs": {
    "Type": "60 weight white embroidery bobbin thread on spools",
