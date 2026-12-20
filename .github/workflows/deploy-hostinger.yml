@@ -45,6 +45,8 @@ jobs:
           cache: npm
 
       - name: Build static site
+        env:
+          STATIC_EXPORT: "1"
         run: |
           npm ci --no-audit --no-fund
           npm run build

@@ -3,6 +3,10 @@
 import fs from "node:fs";
 
 const root = new URL("..", import.meta.url);
+if (!fs.existsSync(new URL("out/index.html", root))) {
+  console.log("gen_htaccess: no out/ folder (normal Next.js server build) - nothing to do");
+  process.exit(0);
+}
 const { redirects } = JSON.parse(fs.readFileSync(new URL("redirects.json", root), "utf8"));
 const config = fs.readFileSync(new URL("site.config.ts", root), "utf8");
 const indexing = /allowIndexing:\s*true/.test(config);
