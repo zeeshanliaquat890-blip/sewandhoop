@@ -9982,5 +9982,11 @@
   "claim": "Singer No. 27 hand machine: threading",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.manualslib.com/manual/364673/Singer-No-27.html?page=8"
+ },
+ "C1665": {
+  "product": "bernette-59",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.qualitysewing.com/products/bernette-59-sewing-embroidery-machine; https://www.nebraskaquiltcompany.com/collections/bernette-machines/products/bernette-b59-sewing-and-embroidery-machine; https://meissnersewing.com/products/bernette-59-sewing-embroidery-machine"
  }
 }
