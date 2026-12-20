@@ -202,5 +202,29 @@
   "theme": "embroidery field size",
   "frequency": "recurring",
   "direction": "mixed"
+ },
+ "R0036": {
+  "product": "singer-4411",
+  "theme": "foot pedal and speed control",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
+ },
+ "R0037": {
+  "product": "singer-4411",
+  "theme": "heavy fabric limits",
+  "frequency": "isolated",
+  "direction": "mixed"
+ },
+ "R0038": {
+  "product": "singer-4411",
+  "theme": "skipped stitches and bobbin thread",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
+ },
+ "R0039": {
+  "product": "singer-4411",
+  "theme": "sewing light",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
  }
 }

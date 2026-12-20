@@ -591,14 +591,16 @@
    "Buttonholes": "Four-step",
    "Max speed": "1100 spm",
    "Throat space": "6.25 in",
+   "Needle threader": "Not listed by Singer",
+   "Free arm": "Yes",
    "Metal frame": "Yes (interior frame)",
-   "Warranty (US)": "Lifetime on metal frame; some restrictions"
+   "Warranty (US)": "Up to 25-year limited; some restrictions"
   },
   "score": null,
   "scores": null,
   "supersededBy": null,
   "status": "Verified -- primary source",
-  "lastVerified": "2026-11-26"
+  "lastVerified": "2026-12-19"
  },
  "singer-9120": {
   "id": "singer-9120",

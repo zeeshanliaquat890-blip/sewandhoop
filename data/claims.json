@@ -9988,5 +9988,125 @@
   "claim": "Price band",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://www.qualitysewing.com/products/bernette-59-sewing-embroidery-machine; https://www.nebraskaquiltcompany.com/collections/bernette-machines/products/bernette-b59-sewing-and-embroidery-machine; https://meissnersewing.com/products/bernette-59-sewing-embroidery-machine"
+ },
+ "C1666": {
+  "product": "singer-4411",
+  "claim": "Built-in stitch breakdown",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/pages/singer-good-better-best-heavy-duty"
+ },
+ "C1667": {
+  "product": "singer-4411",
+  "claim": "Stitch applications",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4411-sewing-machine"
+ },
+ "C1668": {
+  "product": "singer-4411",
+  "claim": "Top drop-in bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4411-sewing-machine"
+ },
+ "C1669": {
+  "product": "singer-4411",
+  "claim": "Free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4411-sewing-machine"
+ },
+ "C1670": {
+  "product": "singer-4411",
+  "claim": "Drop feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1671": {
+  "product": "singer-4411",
+  "claim": "Needle position dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1672": {
+  "product": "singer-4411",
+  "claim": "Presser foot lifter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1673": {
+  "product": "singer-4411",
+  "claim": "Removable extension table with accessory storage",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1674": {
+  "product": "singer-4411",
+  "claim": "Standard accessories in the box",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1675": {
+  "product": "singer-4411",
+  "claim": "Standard presser feet count",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1676": {
+  "product": "singer-4411",
+  "claim": "Needle size for heavy fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1677": {
+  "product": "singer-4411",
+  "claim": "Speed regulation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1678": {
+  "product": "singer-4411",
+  "claim": "Sound pressure level",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1679": {
+  "product": "singer-4411",
+  "claim": "Sewing light",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1680": {
+  "product": "singer-4411",
+  "claim": "Buttonhole method",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1681": {
+  "product": "singer-4411",
+  "claim": "Manual troubleshooting for skipped stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1682": {
+  "product": "singer-4411",
+  "claim": "US warranty (current page)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4411-sewing-machine"
+ },
+ "C1683": {
+  "product": "singer-4411",
+  "claim": "Singer's positioning of the model",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/pages/singer-good-better-best-heavy-duty"
+ },
+ "C1684": {
+  "product": "singer-4411",
+  "claim": "Stitch applications (re-check)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-4423-sewing-machine"
+ },
+ "C1685": {
+  "product": "singer-4411",
+  "claim": "Controls and parts",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
  }
 }
