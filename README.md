@@ -161,7 +161,12 @@ If you have your own `URL-MAP.csv`, replace this file with it. Keep the same col
 
 ---
 
-## Hosting: Hostinger (static files)
+## Hosting: Hostinger
+
+**In use: Hostinger Git deploy.** Hostinger is connected to this repo and rebuilds the site (a normal Next.js
+build, `npm run build` + `npm start`) on every push to `main`, including the daily article pushes.
+
+### Fallback: static files over FTP (not in use)
 
 The site is a static export: `npm run build` writes every page as HTML to `out/` and
 `scripts/gen_htaccess.mjs` adds `out/.htaccess` (https + non-www, redirects from `redirects.json`, caching,

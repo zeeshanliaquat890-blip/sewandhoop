@@ -1,4 +1,4 @@
-name: Deploy to Hostinger
+name: Deploy to Hostinger by FTP (manual fallback)
 
 # Builds the static site (next build -> out/, plus out/.htaccess) and uploads it to Hostinger by FTPS.
 # Only changed files are sent (FTP-Deploy-Action keeps a sync-state file on the server).
@@ -13,14 +13,9 @@ name: Deploy to Hostinger
 # Optional repository variable HOSTINGER_FTP_DIR: the folder the site lives in, as the FTP account sees it
 #   (default "public_html/"; use "/" if the FTP account already opens inside public_html).
 
+# NOT IN USE: the site is deployed by Hostinger's own Git integration (it rebuilds on every push to main).
+# Kept as a manual fallback (static files over FTP) in case the Git deploy is ever switched off.
 on:
-  push:
-    branches: [main]
-  workflow_run:
-    workflows: ["Write the next article", "Fetch product photos"]
-    types: [completed]
-  schedule:
-    - cron: "15 5 * * *"   # 10:15 PKT daily: picks up anything that became due and any missed deploy
   workflow_dispatch:
 
 concurrency:
