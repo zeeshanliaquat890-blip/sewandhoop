@@ -181,6 +181,11 @@ One-time setup (owner):
 
 Permanent redirects live in `redirects.json` (never delete an entry).
 
+**Alternative — Hostinger's Git deploy (Node.js):** connect the repo with "Continue with GitHub" (never the public
+URL field: the repo is private and that makes a one-time copy). Build command `npm run build`, output directory
+`out`, start command `npm start` (runs `serve out` on `$PORT`, using the generated `out/serve.json` for redirects
+and headers). No environment variables are needed.
+
 ---
 
 ## Automatic daily articles (the pipeline)

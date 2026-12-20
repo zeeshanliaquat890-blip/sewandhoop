@@ -53,4 +53,16 @@ const lines = [
   "",
 ];
 fs.writeFileSync(new URL("out/.htaccess", root), lines.join("\n"));
+
+// Same rules for hosts that run the site with Node (`npm start` -> serve out), e.g. Hostinger's Git deploy.
+const serveJson = {
+  // no trailingSlash rule: it would also add "/" to the extension-less opengraph-image files
+  redirects: redirects.map((r) => ({ source: r.from.replace(/\/$/, ""), destination: r.to, type: 301 })),
+  headers: [
+    { source: "**/*.@(svg|png|jpg|jpeg|webp|avif|woff2|ico|js|css)", headers: [{ key: "Cache-Control", value: "public, max-age=31536000, immutable" }] },
+    { source: "**/opengraph-image", headers: [{ key: "Content-Type", value: "image/png" }] },
+    ...(indexing ? [] : [{ source: "**", headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }] }]),
+  ],
+};
+fs.writeFileSync(new URL("out/serve.json", root), JSON.stringify(serveJson, null, 2));
 console.log(`gen_htaccess: ${redirects.length} redirect(s), indexing ${indexing ? "on" : "off"}`);
