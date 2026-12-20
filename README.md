@@ -100,7 +100,7 @@ faq:                         # any template — also creates FAQPage schema
 
    Internal links are normal Markdown links: `[beginner guide](/best-sewing-machine-for-beginners/)`.
 
-6. **Run `npm run dev`** and check the page, then commit and push. Vercel rebuilds automatically.
+6. **Run `npm run dev`** and check the page, then commit and push. the Hostinger deploy runs automatically.
 
 ### What happens automatically
 
@@ -161,17 +161,25 @@ If you have your own `URL-MAP.csv`, replace this file with it. Keep the same col
 
 ---
 
-## Deploy on Vercel
+## Hosting: Hostinger (static files)
 
-1. Push this repo to GitHub.
-2. Go to vercel.com → **Add New… → Project** → import the GitHub repo.
-3. Framework preset: **Next.js** (auto-detected). Leave build settings on their defaults. No environment variables are needed.
-4. Click **Deploy**.
-5. In the project, open **Settings → Domains** → add `sewandhoop.com` and `www.sewandhoop.com`. Set `sewandhoop.com` as primary and redirect `www` to it.
-6. At your domain registrar add the DNS records Vercel shows (usually an `A` record `76.76.21.21` for the root and a `CNAME` `cname.vercel-dns.com` for `www`).
-7. After it goes live, submit `https://sewandhoop.com/sitemap.xml` in Google Search Console.
+The site is a static export: `npm run build` writes every page as HTML to `out/` and
+`scripts/gen_htaccess.mjs` adds `out/.htaccess` (https + non-www, redirects from `redirects.json`, caching,
+404 page). `.github/workflows/deploy-hostinger.yml` uploads `out/` to Hostinger by FTPS after every change,
+after every article run, and once a day.
 
-Every push to `main` deploys automatically.
+One-time setup (owner):
+1. hPanel → **Websites → Add website** for `sewandhoop.com` (no WordPress, empty site).
+2. hPanel → **Files → FTP Accounts**: note the FTP host, username and password (or create an FTP account
+   whose folder is the site's `public_html`).
+3. GitHub → this repo → Settings → Secrets and variables → Actions → add `HOSTINGER_FTP_SERVER`,
+   `HOSTINGER_FTP_USERNAME`, `HOSTINGER_FTP_PASSWORD`. If the FTP account opens directly inside `public_html`,
+   add the **variable** `HOSTINGER_FTP_DIR` = `/`.
+4. Actions → **Deploy to Hostinger** → Run workflow; check the site on Hostinger's temporary URL.
+5. DNS: point `sewandhoop.com` to Hostinger (A record / nameservers shown in hPanel), remove the Vercel records,
+   then enable the free SSL in hPanel. Disconnect the Vercel project afterwards.
+
+Permanent redirects live in `redirects.json` (never delete an entry).
 
 ---
 
@@ -189,9 +197,9 @@ other site — but completely separate (see `CLAUDE.md`, Rule 0).
 - Gate: `python scripts/audit.py content/articles/<slug>.mdx` — 15 code checks + 4 judged by the agent.
 - Publish gate: an article is built only when `status: ready` **and** `publishAt` ≤ today (US Eastern).
   Run `npm run dev` (or set `PREVIEW_ALL=true` locally) to see drafts and the demo articles. Never set
-  `PREVIEW_ALL` on Vercel.
+  `PREVIEW_ALL` in the deploy workflow.
 - Runner: `.github/workflows/write-article.yml` — starts only between 04:00 and 08:59 Pakistan time (3D Print
-  Picks writes at ~01:30 and ~09:00 PKT), one article per day, then pushes; Vercel deploys on push.
+  Picks writes at ~01:30 and ~09:00 PKT), one article per day, then pushes; the Hostinger deploy workflow uploads the site.
 
 ### One-time setup (owner)
 

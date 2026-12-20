@@ -72,7 +72,8 @@ def main():
             "type": r.get("Machine Type", ""),
             "asin": (r.get("Amazon.com ASIN") or "").strip() or None,
             "amazonQuery": (r.get("Amazon Search Query") or "").strip() or None,
-            "image": (r.get("Image") or "").strip() or None,
+            # only an image file that really exists (otherwise the site shows the illustration)
+            "image": img if (img := (r.get("Image") or "").strip()) and os.path.exists(os.path.join(ROOT, "public", img.lstrip("/"))) else None,
             "priceRange": clean(r.get("Price Band")) or None,
             "specs": specs,
             "score": num(r.get("Sew Score")),

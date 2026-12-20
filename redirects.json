@@ -1,0 +1,7 @@
+{
+  "_note": "Permanent redirects. Used to generate out/.htaccess for Hostinger (scripts/gen_htaccess.mjs). Never remove an entry.",
+  "redirects": [
+    { "from": "/how-we-test/", "to": "/how-we-review/" },
+    { "from": "/what-is-a-good-starter-sewing-machine/", "to": "/best-sewing-machine-for-beginners/" }
+  ]
+}

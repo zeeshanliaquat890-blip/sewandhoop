@@ -1,14 +1,30 @@
 import type { Metadata, Viewport } from "next";
-import { Source_Serif_4, Figtree, Barlow_Condensed } from "next/font/google";
+import localFont from "next/font/local";
 import { siteConfig } from "@/site.config";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { AffiliateClickTracker } from "@/components/AffiliateClickTracker";
 import "./globals.css";
 
-const serif = Source_Serif_4({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-source-serif", display: "swap" });
-const cond = Barlow_Condensed({ subsets: ["latin"], weight: ["600", "700"], variable: "--font-barlow", display: "swap" });
-const sans = Figtree({ subsets: ["latin"], weight: ["400", "600", "700"], style: ["normal", "italic"], variable: "--font-figtree", display: "swap" });
+// Self-hosted fonts (from @fontsource packages): the build never needs to reach Google Fonts.
+const serif = localFont({
+  src: "../node_modules/@fontsource-variable/source-serif-4/files/source-serif-4-latin-wght-normal.woff2",
+  weight: "200 900", variable: "--font-source-serif", display: "swap", fallback: ["Georgia", "serif"],
+});
+const cond = localFont({
+  src: [
+    { path: "../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-600-normal.woff2", weight: "600" },
+    { path: "../node_modules/@fontsource/barlow-condensed/files/barlow-condensed-latin-700-normal.woff2", weight: "700" },
+  ],
+  variable: "--font-barlow", display: "swap", fallback: ["Arial Narrow", "sans-serif"],
+});
+const sans = localFont({
+  src: [
+    { path: "../node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-normal.woff2", weight: "300 900", style: "normal" },
+    { path: "../node_modules/@fontsource-variable/figtree/files/figtree-latin-wght-italic.woff2", weight: "300 900", style: "italic" },
+  ],
+  variable: "--font-figtree", display: "swap", fallback: ["system-ui", "sans-serif"],
+});
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),

@@ -1523,7 +1523,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "janome sewist 780dc sewing machine",
-  "image": "/images/products/janome-780dc.webp",
+  "image": null,
   "priceRange": "$800–$1,100",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -1550,7 +1550,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "janome sewist 725s sewing machine",
-  "image": "/images/products/janome-725s.webp",
+  "image": null,
   "priceRange": "$400–$500",
   "specs": {
    "Type": "Mechanical sewing machine",
@@ -1575,7 +1575,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome 5300qdc sewing machine",
-  "image": "/images/products/janome-5300qdc-lbq.webp",
+  "image": null,
   "priceRange": "$900–$1,100",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1601,7 +1601,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome memory craft 6650 sewing machine",
-  "image": "/images/products/janome-mc6650.webp",
+  "image": null,
   "priceRange": "$2,000–$2,200",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1627,7 +1627,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome skyline 8 sewing quilting machine",
-  "image": "/images/products/janome-skyline-s8.webp",
+  "image": null,
   "priceRange": "$3,400–$3,600",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1653,7 +1653,7 @@
   "type": "Sewing and embroidery machine",
   "asin": null,
   "amazonQuery": "janome skyline s9 sewing embroidery machine",
-  "image": "/images/products/janome-skyline-s9.webp",
+  "image": null,
   "priceRange": "$3,800–$4,100",
   "specs": {
    "Type": "Sewing and embroidery machine",
@@ -1680,7 +1680,7 @@
   "type": "High-speed straight-stitch sewing machine",
   "asin": null,
   "amazonQuery": "janome hd9 professional v3 sewing machine",
-  "image": "/images/products/janome-hd9v3.webp",
+  "image": null,
   "priceRange": "$1,600–$1,800",
   "specs": {
    "Type": "High-speed straight-stitch sewing machine",
@@ -1707,7 +1707,7 @@
   "type": "100% polyester embroidery thread",
   "asin": null,
   "amazonQuery": "madeira polyneon 40 embroidery thread 1100 yd",
-  "image": "/images/products/madeira-polyneon-40.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "100% polyester embroidery thread",
@@ -1727,7 +1727,7 @@
   "type": "100% recycled polyester embroidery thread",
   "asin": null,
   "amazonQuery": "isacord recycled embroidery thread 1000m",
-  "image": "/images/products/isacord-recycled.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "100% recycled polyester embroidery thread",
@@ -1747,7 +1747,7 @@
   "type": "Variegated polyester embroidery thread",
   "asin": null,
   "amazonQuery": "isacord multicolour variegated embroidery thread 1000m",
-  "image": "/images/products/isacord-multicolour.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Variegated polyester embroidery thread",
@@ -1767,7 +1767,7 @@
   "type": "100% viscose rayon embroidery thread",
   "asin": null,
   "amazonQuery": "madeira classic rayon 40 embroidery thread 1100 yd",
-  "image": "/images/products/madeira-classic-rayon-40.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "100% viscose rayon embroidery thread",
@@ -1787,7 +1787,7 @@
   "type": "Trilobal polyester embroidery thread",
   "asin": null,
   "amazonQuery": "robison anton super brite polyester embroidery thread 1100 yd",
-  "image": "/images/products/robison-anton-super-brite.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Trilobal polyester embroidery thread",
@@ -1807,7 +1807,7 @@
   "type": "Rayon embroidery thread",
   "asin": null,
   "amazonQuery": "sulky 40 wt rayon thread 250 yd",
-  "image": "/images/products/sulky-rayon-40.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "Rayon embroidery thread",
@@ -1827,7 +1827,7 @@
   "type": "Metallic embroidery thread (polyester/polyamide)",
   "asin": null,
   "amazonQuery": "isamet metallic embroidery thread 1000m",
-  "image": "/images/products/isamet.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Metallic embroidery thread (polyester/polyamide)",
@@ -1847,7 +1847,7 @@
   "type": "100% polyester embroidery thread",
   "asin": null,
   "amazonQuery": "madeira polyneon 60 embroidery thread 1640 yd",
-  "image": "/images/products/madeira-polyneon-60.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "100% polyester embroidery thread",
@@ -1867,7 +1867,7 @@
   "type": "Matte polyester embroidery thread",
   "asin": null,
   "amazonQuery": "madeira frosted matt 40 embroidery thread",
-  "image": "/images/products/madeira-frosted-matt.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Matte polyester embroidery thread",
@@ -1887,7 +1887,7 @@
   "type": "Glow-in-the-dark embroidery thread (PBT/PP)",
   "asin": null,
   "amazonQuery": "isa texlight glow in the dark embroidery thread",
-  "image": "/images/products/isa-texlight.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Glow-in-the-dark embroidery thread (PBT/PP)",
@@ -3247,7 +3247,7 @@
   "type": "Spun polyester bobbin thread",
   "asin": null,
   "amazonQuery": "sulky 60 wt bobbin thread white 1100 yd",
-  "image": "/images/products/sulky-bobbin-thread-1100.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "Spun polyester bobbin thread",
@@ -3267,7 +3267,7 @@
   "type": "Prewound continuous filament polyester bobbins (A style)",
   "asin": null,
   "amazonQuery": "sulky a style prewound bobbin thread white 110 yd",
-  "image": "/images/products/sulky-prewound-a.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "Prewound continuous filament polyester bobbins (A style)",
@@ -3287,7 +3287,7 @@
   "type": "Prewound continuous filament polyester bobbins (L style)",
   "asin": null,
   "amazonQuery": "sulky l style prewound bobbin thread white 91 yd",
-  "image": "/images/products/sulky-prewound-l.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "Prewound continuous filament polyester bobbins (L style)",
@@ -3307,7 +3307,7 @@
   "type": "Prewound polyester embroidery bobbins (size 11.5)",
   "asin": null,
   "amazonQuery": "brother pwb250 prewound embroidery bobbins",
-  "image": "/images/products/brother-pwb250.webp",
+  "image": null,
   "priceRange": "$25-$50",
   "specs": {
    "Type": "Prewound polyester embroidery bobbins (size 11.5)",
@@ -3327,7 +3327,7 @@
   "type": "60 weight white embroidery bobbin thread on spools",
   "asin": null,
   "amazonQuery": "brother saebt embroidery bobbin thread 5 spools",
-  "image": "/images/products/brother-saebt.webp",
+  "image": null,
   "priceRange": "Over $100",
   "specs": {
    "Type": "60 weight white embroidery bobbin thread on spools",
@@ -3347,7 +3347,7 @@
   "type": "Prewound 80 wt cottonized polyester bobbins (size L)",
   "asin": null,
   "amazonQuery": "wonderfil decobob prewound bobbins size l",
-  "image": "/images/products/wonderfil-decobob-l.webp",
+  "image": null,
   "priceRange": "$10-$15",
   "specs": {
    "Type": "Prewound 80 wt cottonized polyester bobbins (size L)",
@@ -3367,7 +3367,7 @@
   "type": "100% polyester filament bobbin thread cone",
   "asin": null,
   "amazonQuery": "madeira bobbinfil 60 bobbin thread white 1100 yd",
-  "image": "/images/products/madeira-bobbinfil-60.webp",
+  "image": null,
   "priceRange": "Under $10",
   "specs": {
    "Type": "100% polyester filament bobbin thread cone",
@@ -3387,7 +3387,7 @@
   "type": "Prewound plastic-sided polyester filament bobbins (style L)",
   "asin": null,
   "amazonQuery": "madeira plastic sided l style embroidery bobbins white",
-  "image": "/images/products/madeira-plastic-sided-l.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Prewound plastic-sided polyester filament bobbins (style L)"
@@ -3406,7 +3406,7 @@
   "type": "Prewound sideless magnetic-core polyester filament bobbins (style L)",
   "asin": null,
   "amazonQuery": "madeira magnetic core l style bobbins",
-  "image": "/images/products/madeira-magnetic-core-l.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Prewound sideless magnetic-core polyester filament bobbins (style L)"
@@ -3425,7 +3425,7 @@
   "type": "Prewound sideless polyester filament bobbins (style L)",
   "asin": null,
   "amazonQuery": "madeira sideless l style embroidery bobbins",
-  "image": "/images/products/madeira-sideless-l.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Prewound sideless polyester filament bobbins (style L)"
@@ -3444,7 +3444,7 @@
   "type": "Natural-fiber bobbin thread cone (Sensa Green)",
   "asin": null,
   "amazonQuery": "madeira sensa green bobbin thread white cone",
-  "image": "/images/products/madeira-sensa-green-bobbin.webp",
+  "image": null,
   "priceRange": null,
   "specs": {
    "Type": "Natural-fiber bobbin thread cone (Sensa Green)"

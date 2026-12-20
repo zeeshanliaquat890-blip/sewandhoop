@@ -99,8 +99,9 @@ def main():
         pid = (r.get("Product ID") or "").strip()
         if not pid or (only and pid not in only):
             continue
-        if (r.get("Image") or "").strip() and not only:
-            continue
+        img = (r.get("Image") or "").strip()
+        if img and os.path.exists(os.path.join(ROOT, "public", img.lstrip("/"))) and not only:
+            continue                      # already has a real image file
         url = (r.get("Brand URL") or "").strip()
         if not url:
             print(f"{pid}: no Brand URL - skipped")

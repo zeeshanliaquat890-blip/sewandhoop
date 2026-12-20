@@ -2,6 +2,7 @@ import { renderOg, ogSize } from "@/lib/og";
 import { siteConfig } from "@/site.config";
 import { getAllArticles, getArticle, getSilo, templateLabel } from "@/lib/content";
 
+export const dynamic = "force-static";
 export const size = ogSize;
 export const contentType = "image/png";
 export const alt = "Sew & Hoop";
