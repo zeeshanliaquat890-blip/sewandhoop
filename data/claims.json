@@ -10108,5 +10108,35 @@
   "claim": "Controls and parts",
   "status": "Verified -- primary source",
   "sourceUrl": "https://svpworldwide.widen.net/content/corhvxojn2/pdf/4411_EN.pdf"
+ },
+ "C1686": {
+  "product": "singer-m3500",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-m3500-sewing-machine"
+ },
+ "C1687": {
+  "product": "singer-se9180",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-se9180-sewing-and-embroidery-machine"
+ },
+ "C1688": {
+  "product": "singer-legacy-se300",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-legacy-se300-sewing-embroidery-machine"
+ },
+ "C1689": {
+  "product": "singer-s0080",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-s0080-serger"
+ },
+ "C1690": {
+  "product": "singer-professional-5-14t968dc",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-professional-5-14t968dc-serger"
  }
 }

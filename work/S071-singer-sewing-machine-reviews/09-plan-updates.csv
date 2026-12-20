@@ -1,0 +1,4 @@
+Page ID,Field,Current Value,Suggested Value,Reason
+S179,Status,pending,write after verifying M1000,Not verified this run (singer.com 429)
+S195,Status,pending,write after verifying M3220,Not verified this run (singer.com 429)
+S090,Status,pending,write after verifying 7285Q,Not verified this run (singer.com 429)
