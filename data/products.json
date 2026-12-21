@@ -1523,7 +1523,7 @@
   "type": "Computerized sewing machine",
   "asin": null,
   "amazonQuery": "janome sewist 780dc sewing machine",
-  "image": null,
+  "image": "/images/products/janome-780dc.webp",
   "priceRange": "$800–$1,100",
   "specs": {
    "Type": "Computerized sewing machine",
@@ -1550,7 +1550,7 @@
   "type": "Mechanical sewing machine",
   "asin": null,
   "amazonQuery": "janome sewist 725s sewing machine",
-  "image": null,
+  "image": "/images/products/janome-725s.webp",
   "priceRange": "$400–$500",
   "specs": {
    "Type": "Mechanical sewing machine",
@@ -1575,7 +1575,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome 5300qdc sewing machine",
-  "image": null,
+  "image": "/images/products/janome-5300qdc-lbq.webp",
   "priceRange": "$900–$1,100",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1601,7 +1601,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome memory craft 6650 sewing machine",
-  "image": null,
+  "image": "/images/products/janome-mc6650.webp",
   "priceRange": "$2,000–$2,200",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1627,7 +1627,7 @@
   "type": "Computerized sewing and quilting machine",
   "asin": null,
   "amazonQuery": "janome skyline 8 sewing quilting machine",
-  "image": null,
+  "image": "/images/products/janome-skyline-s8.webp",
   "priceRange": "$3,400–$3,600",
   "specs": {
    "Type": "Computerized sewing and quilting machine",
@@ -1653,7 +1653,7 @@
   "type": "Sewing and embroidery machine",
   "asin": null,
   "amazonQuery": "janome skyline s9 sewing embroidery machine",
-  "image": null,
+  "image": "/images/products/janome-skyline-s9.webp",
   "priceRange": "$3,800–$4,100",
   "specs": {
    "Type": "Sewing and embroidery machine",
@@ -1680,7 +1680,7 @@
   "type": "High-speed straight-stitch sewing machine",
   "asin": null,
   "amazonQuery": "janome hd9 professional v3 sewing machine",
-  "image": null,
+  "image": "/images/products/janome-hd9v3.webp",
   "priceRange": "$1,600–$1,800",
   "specs": {
    "Type": "High-speed straight-stitch sewing machine",
@@ -2942,7 +2942,7 @@
   "type": "2/3/4-thread serger",
   "asin": null,
   "amazonQuery": "janome 8002d serger",
-  "image": null,
+  "image": "/images/products/janome-8002d.webp",
   "priceRange": "$300–$400",
   "specs": {
    "Type": "2/3/4-thread serger",
