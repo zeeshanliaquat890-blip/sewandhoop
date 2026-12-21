@@ -10432,5 +10432,83 @@
   "claim": "Brother bi-level foot",
   "status": "Verified -- primary source",
   "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1740": {
+  "product": "bernette-79",
+  "claim": "Built-in embroidery designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1741": {
+  "product": "bernette-79",
+  "claim": "Screen",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1742": {
+  "product": "bernette-79",
+  "claim": "Bobbin system",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1743": {
+  "product": "bernette-79",
+  "claim": "Dual feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1744": {
+  "product": "bernette-79",
+  "claim": "Thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1745": {
+  "product": "bernette-79",
+  "claim": "Embroidery hoops",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1746": {
+  "product": "bernette-79",
+  "claim": "Design transfer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1747": {
+  "product": "bernette-79",
+  "claim": "Built-in design editing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1748": {
+  "product": "bernette-79",
+  "claim": "Sewing light",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1749": {
+  "product": "bernette-79",
+  "claim": "Free-arm table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1750": {
+  "product": "bernette-79",
+  "claim": "Machine weight and dimensions",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1751": {
+  "product": "bernette-79",
+  "claim": "Embroidery software",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1752": {
+  "product": "bernette-79",
+  "claim": "Embroidery alphabets",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
  }
 }
