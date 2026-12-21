@@ -10186,5 +10186,251 @@
   "claim": "USPS maximum mailpiece weight",
   "status": "Verified -- primary source",
   "sourceUrl": "https://pe.usps.com/text/dmm300/101.htm"
+ },
+ "C1699": {
+  "product": "general",
+  "claim": "Purpose of the presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1700": {
+  "product": "general",
+  "claim": "Presser foot and feed dogs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1701": {
+  "product": "general",
+  "claim": "Spring-hinged foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1702": {
+  "product": "general",
+  "claim": "Shank heights",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1703": {
+  "product": "general",
+  "claim": "Shank interchangeability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1704": {
+  "product": "general",
+  "claim": "Slant shank",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1705": {
+  "product": "general",
+  "claim": "Standard feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1706": {
+  "product": "general",
+  "claim": "Foot materials",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1707": {
+  "product": "general",
+  "claim": "Named specialty feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1708": {
+  "product": "general",
+  "claim": "Quarter-inch seam foot size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Presser_foot"
+ },
+ "C1709": {
+  "product": "general",
+  "claim": "Walking foot uses",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Walking_foot"
+ },
+ "C1710": {
+  "product": "general",
+  "claim": "Walking foot household availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Walking_foot"
+ },
+ "C1711": {
+  "product": "general",
+  "claim": "Janome shank height",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/wp-content/uploads/2024/11/accessory-compability-guide-updated.pdf"
+ },
+ "C1712": {
+  "product": "general",
+  "claim": "Janome identification questions",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/wp-content/uploads/2024/11/accessory-compability-guide-updated.pdf"
+ },
+ "C1713": {
+  "product": "general",
+  "claim": "Brother zipper feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1714": {
+  "product": "general",
+  "claim": "Brother blind stitch foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1715": {
+  "product": "general",
+  "claim": "Brother narrow hemmer foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1716": {
+  "product": "general",
+  "claim": "Brother non-stick and roller feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1717": {
+  "product": "general",
+  "claim": "Brother stitch guide, edge joining and stitch-in-the-ditch feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1718": {
+  "product": "general",
+  "claim": "Brother straight stitch foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1719": {
+  "product": "general",
+  "claim": "Brother gathering and ruffler feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1720": {
+  "product": "general",
+  "claim": "Brother pin tuck feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1721": {
+  "product": "general",
+  "claim": "Brother cording, piping and couching feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1722": {
+  "product": "general",
+  "claim": "Brother open toe and clear-view feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1723": {
+  "product": "general",
+  "claim": "Brother binder and binding feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1724": {
+  "product": "general",
+  "claim": "Brother quarter-inch piecing feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1725": {
+  "product": "general",
+  "claim": "Brother quilting (free-motion) foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1726": {
+  "product": "general",
+  "claim": "Brother walking foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1727": {
+  "product": "general",
+  "claim": "Brother Dual Feed feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1728": {
+  "product": "general",
+  "claim": "Brother shank adapter and high-shank feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1729": {
+  "product": "general",
+  "claim": "Brother ruler foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1730": {
+  "product": "general",
+  "claim": "Brother side cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1731": {
+  "product": "general",
+  "claim": "Brother catalog regions and models",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
+ },
+ "C1732": {
+  "product": "general",
+  "claim": "Brother pressure dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/01_05_01.html"
+ },
+ "C1733": {
+  "product": "general",
+  "claim": "Brother pressure for stretch fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_06_03.html"
+ },
+ "C1734": {
+  "product": "general",
+  "claim": "Brother thick fabric limit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_06_03.html"
+ },
+ "C1735": {
+  "product": "general",
+  "claim": "Brother start-of-seam thick fabric tip",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_06_03.html"
+ },
+ "C1736": {
+  "product": "general",
+  "claim": "Brother thin fabric tip",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_06_03.html"
+ },
+ "C1737": {
+  "product": "general",
+  "claim": "Brother fabric sensor",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/03_06_03.html"
+ },
+ "C1738": {
+  "product": "general",
+  "claim": "Janome genuine accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/wp-content/uploads/2024/11/accessory-compability-guide-updated.pdf"
+ },
+ "C1739": {
+  "product": "general",
+  "claim": "Brother bi-level foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/acc_info/catalogue_html/en/accessories/lineup/line_c.html"
  }
 }

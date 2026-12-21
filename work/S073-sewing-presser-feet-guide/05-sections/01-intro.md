@@ -1,0 +1,13 @@
+This sewing presser feet guide explains what a presser foot is, how to tell which feet fit your machine, and which foot does which job, in plain words and without a shopping list. In short: the presser foot is the small attachment that holds your fabric against the machine while the needle stitches, and swapping it for a purpose-made foot is the cheapest way to make a hard task easy <Cite id="C1699" />.
+
+Most people start with one foot, the all-purpose foot that comes on the machine, and a zipper foot in the accessory box <Cite id="C1705" />. That pair is enough for a surprising amount of sewing. Past that point the choices multiply quickly. A walking foot for quilts and slippery fabric, a blind hem foot for hems that do not show, a quarter-inch foot for patchwork, an open-toe foot for appliqué: each one solves a specific problem, and none of them is a must-have for everybody.
+
+The part that trips up almost everyone is fit. Feet are not all interchangeable between machines. The height and style of the shank, the part that attaches the foot to the machine, decide whether a foot will sit properly on your machine at all <Cite id="C1703" />. A foot that looks right and costs little can still be the wrong one, which is why the section on shanks comes before the section on the feet themselves.
+
+<KeyTakeaways points={["Check the shank type and your machine's accessory list before you buy any foot; low-shank and high-shank feet are not interchangeable.", "The all-purpose foot and a zipper foot cover most beginner projects, and a walking foot, blind hem foot and quarter-inch foot are the most useful next three.", "A presser foot helps feeding and visibility; it does not fix tension or needle problems, so match the foot to the fabric and the job."]} />
+
+## How to use this guide
+
+Read the first three sections once, because they explain how a foot works and how to find out which feet your machine takes. After that, treat the rest as a reference you dip into when a project calls for something new. Each foot is described by what it does, what fabric or task it suits, and what to check before buying.
+
+A word on where the information comes from. This guide is research-based. We have not tested these feet ourselves. The descriptions come from manufacturer accessory pages and manuals, plus a general reference work, and we name which is which. Where a foot has a different name from brand to brand, we say so, because that is the single biggest source of confusion when you search online. If you are shopping for a particular brand, the <a href="/bernina-sewing-feet-guide/">Bernina sewing feet guide</a> covers that brand's numbering system, and the sections below stay brand-neutral.
