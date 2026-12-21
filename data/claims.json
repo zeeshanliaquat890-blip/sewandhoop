@@ -10138,5 +10138,53 @@
   "claim": "Price band",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/singer-professional-5-14t968dc-serger"
+ },
+ "C1691": {
+  "product": "general",
+  "claim": "eBay selling fee, most categories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822"
+ },
+ "C1692": {
+  "product": "general",
+  "claim": "eBay per-order fee",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.ebay.com/help/selling/fees-credits-invoices/selling-fees?id=4822"
+ },
+ "C1693": {
+  "product": "general",
+  "claim": "Etsy vintage rule",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.etsy.com/hc/articles/360024112614"
+ },
+ "C1694": {
+  "product": "general",
+  "claim": "Singer on machine value",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/whats-my-sewing-machine-worth-407312"
+ },
+ "C1695": {
+  "product": "general",
+  "claim": "Singer serial and model number locations",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/whats-my-sewing-machine-worth-407312"
+ },
+ "C1696": {
+  "product": "general",
+  "claim": "Fair market value (IRS)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.irs.gov/publications/p561"
+ },
+ "C1697": {
+  "product": "general",
+  "claim": "IRS Form 8283 for household items",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.irs.gov/publications/p526"
+ },
+ "C1698": {
+  "product": "general",
+  "claim": "USPS maximum mailpiece weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://pe.usps.com/text/dmm300/101.htm"
  }
 }
