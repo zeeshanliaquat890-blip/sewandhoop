@@ -10510,5 +10510,65 @@
   "claim": "Embroidery alphabets",
   "status": "Conflict -- do not publish",
   "sourceUrl": "https://www.bernette.com/en-US/models/bernette-79"
+ },
+ "C1753": {
+  "product": "general",
+  "claim": "Interfacing purpose",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Interfacing"
+ },
+ "C1754": {
+  "product": "general",
+  "claim": "Interfacing construction types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Interfacing"
+ },
+ "C1755": {
+  "product": "general",
+  "claim": "Fusible versus non-fusible",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Interfacing"
+ },
+ "C1756": {
+  "product": "general",
+  "claim": "Interfacing weights",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Interfacing"
+ },
+ "C1757": {
+  "product": "general",
+  "claim": "Sulky: interfacing versus stabilizer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://answers.sulky.com/4365516/What-is-the-difference-between-stabilizers-interfacing-and-Pellon"
+ },
+ "C1758": {
+  "product": "general",
+  "claim": "Usual permanent versus temporary split",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://nationalsewingcircle.com/post/the-difference-between-interfacing-and-stabilizer ; https://www.thecreativefolk.com/stabilizer-vs-interfacing"
+ },
+ "C1759": {
+  "product": "general",
+  "claim": "Exceptions to the permanent/temporary rule",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.ageberry.com/interfacing-vs-stabilizer/"
+ },
+ "C1760": {
+  "product": "general",
+  "claim": "Swapping stabilizer into garment construction",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.ageberry.com/interfacing-vs-stabilizer/"
+ },
+ "C1761": {
+  "product": "general",
+  "claim": "Knit interfacing for knits",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://nationalsewingcircle.com/post/the-difference-between-interfacing-and-stabilizer"
+ },
+ "C1762": {
+  "product": "general",
+  "claim": "Stabilizer choice by removal and fabric",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://nationalsewingcircle.com/post/the-difference-between-interfacing-and-stabilizer"
  }
 }
