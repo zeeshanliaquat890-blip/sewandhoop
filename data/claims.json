@@ -11002,5 +11002,233 @@
   "claim": "Juki warranty service route",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.jukihome.com/warranty"
+ },
+ "C1835": {
+  "product": "general",
+  "claim": "What a presser foot does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1836": {
+  "product": "general",
+  "claim": "How feet attach",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1837": {
+  "product": "general",
+  "claim": "Snap-on adapter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1838": {
+  "product": "general",
+  "claim": "Snap-on foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1839": {
+  "product": "general",
+  "claim": "Changing a foot (Singer FAQ)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1840": {
+  "product": "general",
+  "claim": "Beginner feet (Singer FAQ)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1841": {
+  "product": "general",
+  "claim": "Walking foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1842": {
+  "product": "general",
+  "claim": "Zipper feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1843": {
+  "product": "general",
+  "claim": "All Purpose foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1844": {
+  "product": "general",
+  "claim": "Quarter-inch feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1845": {
+  "product": "general",
+  "claim": "1/4 Inch Piecing Foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1846": {
+  "product": "general",
+  "claim": "Blind Hem foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1847": {
+  "product": "general",
+  "claim": "Roller foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1848": {
+  "product": "general",
+  "claim": "Non-Stick foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1849": {
+  "product": "general",
+  "claim": "Clear Open Toe foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1850": {
+  "product": "general",
+  "claim": "Invisible Zipper foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1851": {
+  "product": "general",
+  "claim": "Gathering and ruffler feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1852": {
+  "product": "general",
+  "claim": "Rolled Hem foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1853": {
+  "product": "general",
+  "claim": "Overcasting foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1854": {
+  "product": "general",
+  "claim": "Button Sewing foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1855": {
+  "product": "general",
+  "claim": "Specialty decorative feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1856": {
+  "product": "general",
+  "claim": "Sew Easy Foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1857": {
+  "product": "general",
+  "claim": "Free-Motion / Darning foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1858": {
+  "product": "general",
+  "claim": "Foot care (Singer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1859": {
+  "product": "general",
+  "claim": "Troubleshooting with the foot (Singer)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1860": {
+  "product": "general",
+  "claim": "Attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1861": {
+  "product": "general",
+  "claim": "Singer Presser Foot Kit fit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1862": {
+  "product": "general",
+  "claim": "Presser Foot Kit snap-on",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1863": {
+  "product": "general",
+  "claim": "Presser Foot Kit model lists",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1864": {
+  "product": "general",
+  "claim": "Presser Foot Kit, mechanical models",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1865": {
+  "product": "general",
+  "claim": "Presser Foot Kit, Quantum Stylist",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1866": {
+  "product": "general",
+  "claim": "Presser Foot Kit contents",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-sewing-machine-presser-foot-kit"
+ },
+ "C1867": {
+  "product": "general",
+  "claim": "Garment kit compatibility wording",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.singer.com/products/singer-garment-sewing-presser-foot-kit"
+ },
+ "C1868": {
+  "product": "general",
+  "claim": "Feet made per machine family",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/presser-feet-attachments"
+ },
+ "C1869": {
+  "product": "singer-4423",
+  "claim": "Standard feet in the box (manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C1870": {
+  "product": "singer-4423",
+  "claim": "Attaching and removing a foot (manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C1871": {
+  "product": "singer-4423",
+  "claim": "Buttonhole foot (manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C1872": {
+  "product": "singer-4423",
+  "claim": "Button sewing foot (manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
  }
 }

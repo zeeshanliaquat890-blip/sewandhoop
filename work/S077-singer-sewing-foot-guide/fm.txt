@@ -1,0 +1,27 @@
+---
+pageId: "S077"
+title: "Singer Sewing Foot Guide"
+seoTitle: "Singer Sewing Foot Guide: Presser Feet, Fit and Uses"
+description: "Learn which Singer presser feet do which jobs, how to check a foot fits your machine, which feet come in the box, and which few to buy first. Research-based."
+template: informational
+contentType: "Informational Guide"
+primaryKeyword: "singer sewing foot guide"
+dek: "Which Singer presser feet do which jobs, how to tell what fits your machine, and what to buy first."
+status: draft
+publishAt: "2026-12-22"
+updatedAt: "2026-12-22"
+faq:
+  - q: "Do all Singer presser feet fit all Singer machines?"
+    a: "No. Singer says feet attach by snap-on, screw-on low-shank, high-shank and brand-specific systems, so check your shank type and model. Its kit pages list the models each foot fits and name some computerized models as not compatible."
+  - q: "Which Singer presser feet should a beginner buy first?"
+    a: "Singer suggests a general-purpose foot, a zipper foot and a buttonhole foot for most basic projects, then a blind hem foot and a quarter-inch foot. A walking foot and an overcast foot are the next purchases it recommends."
+  - q: "What is a Singer walking foot used for?"
+    a: "It has its own feed teeth that move the top layer in step with the bottom. Singer says it helps with quilting, thick or layered fabric, slippery fabric such as satin, stretch knits, and matching stripes or plaids."
+  - q: "How many presser feet come with a Singer Heavy Duty 4423?"
+    a: "The manual lists four standard feet: all-purpose, zipper, buttonhole and button sewing. Satin stitch, overcasting, hemmer, cording, blind hem, quilting, gathering, darning and even feed feet are optional extras that you buy separately."
+  - q: "What is a Singer snap-on presser foot?"
+    a: "A snap-on foot clips onto a shank that stays on the machine, so you can change feet without a screwdriver. The shank must match the foot's design, so check that your machine supports the foot you want before buying."
+  - q: "Which foot should I use for hemming?"
+    a: "Singer's blind hem foot is made for invisible hems in medium to heavy weight fabrics and works on knits with a stretch blind hem stitch. For a narrow, rolled finish on light fabric, its rolled hem foot is the option."
+---
+
