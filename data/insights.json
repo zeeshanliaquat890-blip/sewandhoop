@@ -244,5 +244,23 @@
   "theme": "learning curve",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0043": {
+  "product": "juki-hzl-f600",
+  "theme": "overall",
+  "frequency": "isolated",
+  "direction": "recurring praise"
+ },
+ "R0044": {
+  "product": "juki-tl-2010q",
+  "theme": "build and power",
+  "frequency": "isolated",
+  "direction": "mixed"
+ },
+ "R0045": {
+  "product": "juki-hzl-dx7",
+  "theme": "learning curve",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
  }
 }
