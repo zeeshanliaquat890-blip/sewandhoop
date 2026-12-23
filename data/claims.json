@@ -11320,5 +11320,95 @@
   "claim": "Twin needle setting",
   "status": "Verified -- primary source",
   "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
+ },
+ "C1888": {
+  "product": "brother-se700",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1889": {
+  "product": "brother-se700",
+  "claim": "Unit dimensions",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1890": {
+  "product": "brother-se700",
+  "claim": "Display",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1891": {
+  "product": "brother-se700",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1892": {
+  "product": "brother-se700",
+  "claim": "Work area (space to the right of the needle)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1893": {
+  "product": "brother-se700",
+  "claim": "Built-in lettering for sewing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1894": {
+  "product": "brother-se700",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1895": {
+  "product": "brother-se700",
+  "claim": "Features Brother lists as not included",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1896": {
+  "product": "brother-se700",
+  "claim": "Needle threading",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1897": {
+  "product": "brother-se700",
+  "claim": "Bobbin and controls",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1898": {
+  "product": "brother-se700",
+  "claim": "iBroidery library",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1899": {
+  "product": "brother-se700",
+  "claim": "Wireless LAN",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1900": {
+  "product": "brother-se700",
+  "claim": "Included accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1901": {
+  "product": "brother-se700",
+  "claim": "Power source",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
+ },
+ "C1902": {
+  "product": "brother-se700",
+  "claim": "Artspira app drawing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/se700"
  }
 }

@@ -262,5 +262,17 @@
   "theme": "learning curve",
   "frequency": "isolated",
   "direction": "recurring complaint"
+ },
+ "R0046": {
+  "product": "brother-se700",
+  "theme": "hoop hardware",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
+ },
+ "R0047": {
+  "product": "brother-se700",
+  "theme": "thread handling",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
  }
 }

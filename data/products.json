@@ -114,8 +114,11 @@
   "specs": {
    "Type": "Computerized sewing and embroidery machine",
    "Built-in stitches": "103",
-   "Buttonholes": "10 styles",
+   "Buttonholes": "10 one-step styles",
+   "Max speed": "710 spm",
+   "Throat space": "6.4 x 4.0 in work area",
    "Embroidery field": "4 x 4 in",
+   "Weight": "15.06 lb",
    "Needle threader": "Yes",
    "Warranty (US)": "1/2/25-year limited"
   },
@@ -123,7 +126,7 @@
   "scores": null,
   "supersededBy": null,
   "status": "Verified -- primary source",
-  "lastVerified": "2026-11-22"
+  "lastVerified": "2026-12-22"
  },
  "brother-se2000": {
   "id": "brother-se2000",
