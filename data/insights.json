@@ -274,5 +274,11 @@
   "theme": "thread handling",
   "frequency": "isolated",
   "direction": "recurring complaint"
+ },
+ "R0048": {
+  "product": "brother-1034dx",
+  "theme": "threading",
+  "frequency": "isolated",
+  "direction": "mixed"
  }
 }

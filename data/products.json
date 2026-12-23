@@ -3696,5 +3696,26 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-22"
+ },
+ "brother-1034dx": {
+  "id": "brother-1034dx",
+  "name": "Brother 1034DX",
+  "brand": "Brother",
+  "variant": "1034DX",
+  "type": "3/4-thread serger",
+  "asin": null,
+  "amazonQuery": "brother 1034dx serger",
+  "image": "/images/products/brother-1034dx.webp",
+  "priceRange": "$250–$350",
+  "specs": {
+   "Type": "3/4-thread serger",
+   "Max speed": "1,300 spm",
+   "Warranty (US)": "1/5/25 Year Limited Serger Warranty"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-23"
  }
 }
