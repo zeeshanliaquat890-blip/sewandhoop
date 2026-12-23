@@ -1,0 +1,3 @@
+To thread a Husqvarna Viking sewing machine, raise the presser foot and the needle, wind and set the bobbin, then follow the numbered guides from the spool to the needle, finishing with the needle threader or by hand. The path is not identical on every model, so this guide separates the two layouts that cover most current machines and tells you where to check your manual.
+
+Husqvarna Viking sells its machines in the US through Singer's store and support site, and that support site is where the steps below come from. This guide is research-based: we did not thread or test any machine ourselves. If you searched for how to thread a Viking Husqvarna, a Husqvarna sewing machine in the Sapphire, Topaz or Opal line, or an Emerald or Onyx, you are in the right place.

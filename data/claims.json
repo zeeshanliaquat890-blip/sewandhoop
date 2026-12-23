@@ -11230,5 +11230,95 @@
   "claim": "Button sewing foot (manual)",
   "status": "Verified -- primary source",
   "sourceUrl": "https://cdn.shopify.com/s/files/1/0554/7920/5934/files/4423.pdf"
+ },
+ "C1873": {
+  "product": "general",
+  "claim": "Upper thread: preparation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
+ },
+ "C1874": {
+  "product": "general",
+  "claim": "Upper thread path",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
+ },
+ "C1875": {
+  "product": "general",
+  "claim": "Main spool pin, horizontal",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
+ },
+ "C1876": {
+  "product": "general",
+  "claim": "Main spool pin, vertical",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
+ },
+ "C1877": {
+  "product": "general",
+  "claim": "Upper thread: preparation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-emerald-onyx-or-e10e20-415877"
+ },
+ "C1878": {
+  "product": "general",
+  "claim": "Upper thread path",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-emerald-onyx-or-e10e20-415877"
+ },
+ "C1879": {
+  "product": "general",
+  "claim": "Needle threader steps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-use-my-husqvarna-viking-needle-threader-415885"
+ },
+ "C1880": {
+  "product": "general",
+  "claim": "Needle threader limits",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-use-my-husqvarna-viking-needle-threader-415885"
+ },
+ "C1881": {
+  "product": "general",
+  "claim": "Threading by hand",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-use-my-husqvarna-viking-needle-threader-415885"
+ },
+ "C1882": {
+  "product": "general",
+  "claim": "Bobbin insertion",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-insert-the-bobbin-on-my-opal-414462"
+ },
+ "C1883": {
+  "product": "general",
+  "claim": "Bobbin insertion",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://euhelp.singer.com/en-US/how-do-i-insert-the-top-loading-bobbin-into-my-emerald-598126"
+ },
+ "C1884": {
+  "product": "general",
+  "claim": "Winding through the needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-wind-the-bobbin-on-my-husqvarna-viking-415760"
+ },
+ "C1885": {
+  "product": "general",
+  "claim": "Winding specialty thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-wind-the-bobbin-on-my-husqvarna-viking-415760"
+ },
+ "C1886": {
+  "product": "general",
+  "claim": "Bobbin winding",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-wind-the-bobbin-on-my-emerald-onyx-or-e10e20-415762"
+ },
+ "C1887": {
+  "product": "general",
+  "claim": "Twin needle setting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/how-do-i-thread-my-husqvarna-viking-415796"
  }
 }
