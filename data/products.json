@@ -3717,5 +3717,29 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-23"
+ },
+ "brother-cp100x": {
+  "id": "brother-cp100x",
+  "name": "Brother CP100X",
+  "brand": "Brother",
+  "variant": "CP100X",
+  "type": "Computerized sewing and quilting machine",
+  "asin": null,
+  "amazonQuery": "brother cp100x sewing machine",
+  "image": null,
+  "priceRange": "$200–$300",
+  "specs": {
+   "Type": "Computerized sewing and quilting machine",
+   "Built-in stitches": "100",
+   "Buttonholes": "8 one-step styles",
+   "Max speed": "750 spm",
+   "Needle threader": "Yes",
+   "Warranty (US)": "25-year limited"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
  }
 }

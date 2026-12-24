@@ -1,0 +1,2 @@
+# S081 research
+Purpose: Brother-only beginner shortlist organised by learner type; distinct from S004/S029 (multi-brand) and S064 (full Brother range reviews). SERP decision: Validated (no live Google access in this run; competitor pages reached: 0 — decided from plan SERP notes and sibling pages). Selected: xm2701, cp100x, cs6000i, gx37, lx3817, xr9550, st371hd, cs7000x, bq950, se700. Rejected: XR3774, XM3700, XM1010, CS5055 (out of stock on Brother US), SE725 (same role as SE700). No commercial tiebreaks.

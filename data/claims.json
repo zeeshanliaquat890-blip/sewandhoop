@@ -11494,5 +11494,71 @@
   "claim": "Stitch dial and voltage",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/1034d"
+ },
+ "C1917": {
+  "product": "brother-cp100x",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1918": {
+  "product": "brother-cp100x",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1919": {
+  "product": "brother-cp100x",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1920": {
+  "product": "brother-cp100x",
+  "claim": "Automatic needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1921": {
+  "product": "brother-cp100x",
+  "claim": "Quick-Set bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1922": {
+  "product": "brother-cp100x",
+  "claim": "Included presser feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1923": {
+  "product": "brother-cp100x",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1924": {
+  "product": "brother-cp100x",
+  "claim": "Included extras",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1925": {
+  "product": "brother-cp100x",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1926": {
+  "product": "brother-cp100x",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1927": {
+  "product": "brother-cp100x",
+  "claim": "Quilting stitches and speed control",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cp100x"
  }
 }
