@@ -1,0 +1,2 @@
+# Brief S085
+Pack A roundup. H1: Cheapest Sewing Machine. SEO title: Cheapest Sewing Machines Worth Buying: 12 Budget Picks. Order: price band ascending. Primary keyword in first 100 words once; "cheapest sewing machines" in title and the H2 on price bands. Claims: from ledger (Verified). Insights: R0001 R0002 R0009 R0011 R0012 R0014 R0031 R0034 only. Pending links: none beyond the published list.
