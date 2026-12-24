@@ -11560,5 +11560,95 @@
   "claim": "Quilting stitches and speed control",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.brother-usa.com/products/cp100x"
+ },
+ "C1928": {
+  "product": "babylock-allegro",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1929": {
+  "product": "babylock-allegro",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1930": {
+  "product": "babylock-allegro",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1931": {
+  "product": "babylock-allegro",
+  "claim": "Space to the right of the needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1932": {
+  "product": "babylock-allegro",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1933": {
+  "product": "babylock-allegro",
+  "claim": "Needle threader and needle up/down",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/LBSP-BLMAG_Allegro_Digital.pdf"
+ },
+ "C1934": {
+  "product": "babylock-allegro",
+  "claim": "Thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1935": {
+  "product": "babylock-allegro",
+  "claim": "Included accessories",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/LBSP-BLMAG_Allegro_Digital.pdf"
+ },
+ "C1936": {
+  "product": "babylock-allegro",
+  "claim": "Optional extension table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/LBSP-BLMAG_Allegro_Digital.pdf"
+ },
+ "C1937": {
+  "product": "babylock-allegro",
+  "claim": "Bobbin and display",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1938": {
+  "product": "babylock-allegro",
+  "claim": "Tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1939": {
+  "product": "babylock-allegro",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/LBSP-BLMAG_Allegro_Digital.pdf"
+ },
+ "C1940": {
+  "product": "babylock-allegro",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1941": {
+  "product": "babylock-allegro",
+  "claim": "Availability",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1942": {
+  "product": "babylock-allegro",
+  "claim": "Weight",
+  "status": "Unverified -- do not publish",
+  "sourceUrl": "https://babylock.com/machines/quilting/allegro"
  }
 }

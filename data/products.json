@@ -3741,5 +3741,32 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-24"
+ },
+ "babylock-allegro": {
+  "id": "babylock-allegro",
+  "name": "Baby Lock Allegro",
+  "brand": "Baby Lock",
+  "variant": "Allegro (BLMAG)",
+  "type": "Computerized sewing and quilting machine",
+  "asin": null,
+  "amazonQuery": "baby lock allegro sewing and quilting machine",
+  "image": null,
+  "priceRange": "$1,300–$1,600",
+  "specs": {
+   "Type": "Computerized sewing and quilting machine",
+   "Built-in stitches": "200 plus 2 alphabets",
+   "Buttonholes": "11 one-step styles",
+   "Max speed": "1000 spm",
+   "Throat space": "12 in",
+   "Needle threader": "Yes",
+   "Needle up/down": "Yes (programmable)",
+   "Free arm": "Yes",
+   "Warranty (US)": "25-year limited"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
  }
 }

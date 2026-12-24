@@ -280,5 +280,17 @@
   "theme": "threading",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0049": {
+  "product": "babylock-allegro",
+  "theme": "tension and presser foot",
+  "frequency": "isolated",
+  "direction": "mixed"
+ },
+ "R0050": {
+  "product": "babylock-allegro",
+  "theme": "long-term use",
+  "frequency": "isolated",
+  "direction": "mixed"
  }
 }
