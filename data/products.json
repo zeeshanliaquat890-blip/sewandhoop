@@ -3777,7 +3777,7 @@
   "type": "Made-to-order acrylic extension table, compact",
   "asin": null,
   "amazonQuery": "sew steady junior table",
-  "image": null,
+  "image": "/images/products/sew-steady-junior.webp",
   "priceRange": "$100–$150",
   "specs": {
    "Type": "Made-to-order acrylic extension table, compact"
@@ -3796,7 +3796,7 @@
   "type": "Made-to-order acrylic extension table with pop-on legs",
   "asin": null,
   "amazonQuery": "sew steady large table",
-  "image": null,
+  "image": "/images/products/sew-steady-large.webp",
   "priceRange": "$100–$200",
   "specs": {
    "Type": "Made-to-order acrylic extension table with pop-on legs"
@@ -3815,7 +3815,7 @@
   "type": "Made-to-order acrylic extension table",
   "asin": null,
   "amazonQuery": "sew steady big table",
-  "image": null,
+  "image": "/images/products/sew-steady-big.webp",
   "priceRange": "$150–$250",
   "specs": {
    "Type": "Made-to-order acrylic extension table"
@@ -3834,7 +3834,7 @@
   "type": "Made-to-order acrylic extension table, largest basic size",
   "asin": null,
   "amazonQuery": "sew steady giant table",
-  "image": null,
+  "image": "/images/products/sew-steady-giant.webp",
   "priceRange": "$250–$350",
   "specs": {
    "Type": "Made-to-order acrylic extension table, largest basic size"
@@ -3872,7 +3872,7 @@
   "type": "Made-to-order acrylic quilting table with notions tray",
   "asin": null,
   "amazonQuery": "sew steady wish table 2.0",
-  "image": null,
+  "image": "/images/products/sew-steady-wish.webp",
   "priceRange": "$250–$350",
   "specs": {
    "Type": "Made-to-order acrylic quilting table with notions tray"
@@ -3891,7 +3891,7 @@
   "type": "Modular made-to-order acrylic extension table",
   "asin": null,
   "amazonQuery": "sew steady versa table",
-  "image": null,
+  "image": "/images/products/sew-steady-versa.webp",
   "priceRange": "$100–$250",
   "specs": {
    "Type": "Modular made-to-order acrylic extension table"
@@ -3910,7 +3910,7 @@
   "type": "Slide-on extension table",
   "asin": null,
   "amazonQuery": "singer heavy duty extension table (6600c, 6700c, 6800c)",
-  "image": null,
+  "image": "/images/products/singer-hd-extension-table-computerized.webp",
   "priceRange": "$40–$60",
   "specs": {
    "Type": "Slide-on extension table"
@@ -3929,7 +3929,7 @@
   "type": "Slide-on extension table with folding legs",
   "asin": null,
   "amazonQuery": "singer se9180/se9150 extension table",
-  "image": null,
+  "image": "/images/products/singer-se9180-extension-table.webp",
   "priceRange": "$60–$80",
   "specs": {
    "Type": "Slide-on extension table with folding legs"
@@ -3948,7 +3948,7 @@
   "type": "Legged Lexan extension table for free-arm machines",
   "asin": null,
   "amazonQuery": "husqvarna viking quilter's table",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-quilters-table.webp",
   "priceRange": "$150–$250",
   "specs": {
    "Type": "Legged Lexan extension table for free-arm machines"
@@ -3967,7 +3967,7 @@
   "type": "Legless extension table with adjustable guide",
   "asin": null,
   "amazonQuery": "husqvarna viking extension table with adjustable guide",
-  "image": null,
+  "image": "/images/products/husqvarna-viking-extension-table-guide.webp",
   "priceRange": "$100–$150",
   "specs": {
    "Type": "Legless extension table with adjustable guide"
