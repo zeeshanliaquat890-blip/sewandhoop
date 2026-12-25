@@ -11956,5 +11956,65 @@
   "claim": "Price band",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/husqvarnaviking-extension-table-with-adjustable-guide-7"
+ },
+ "C1994": {
+  "product": "general",
+  "claim": "Brother warranty: who is covered",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://assets.brother.com/m/544861ad073acbf0/original/20917_Brother-3-Year-Limited-Warranty-pdf.pdf"
+ },
+ "C1995": {
+  "product": "general",
+  "claim": "Brother warranty: marketplaces",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://assets.brother.com/m/544861ad073acbf0/original/20917_Brother-3-Year-Limited-Warranty-pdf.pdf"
+ },
+ "C1996": {
+  "product": "general",
+  "claim": "Brother warranty: proof of purchase",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://assets.brother.com/m/544861ad073acbf0/original/20917_Brother-3-Year-Limited-Warranty-pdf.pdf"
+ },
+ "C1997": {
+  "product": "general",
+  "claim": "Brother warranty length (3-year document)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://assets.brother.com/m/544861ad073acbf0/original/20917_Brother-3-Year-Limited-Warranty-pdf.pdf"
+ },
+ "C1998": {
+  "product": "general",
+  "claim": "Brother dealer network",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/dealer-locator"
+ },
+ "C1999": {
+  "product": "general",
+  "claim": "Singer authorized dealers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.singer.com/en-US/finding-a-dealer-402372"
+ },
+ "C2000": {
+  "product": "general",
+  "claim": "Singer warranty receipt",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/pages/how-to-start-a-warranty-claim"
+ },
+ "C2001": {
+  "product": "general",
+  "claim": "Singer warranty length",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/pages/singer-sewing-machine-warranty-coverage"
+ },
+ "C2002": {
+  "product": "general",
+  "claim": "Singer refurbished machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/pages/singer-sewing-machine-warranty-coverage"
+ },
+ "C2003": {
+  "product": "general",
+  "claim": "Joann store closures",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.cbsnews.com/news/joann-fabrics-closing-stores-going-out-of-business-sales"
  }
 }
