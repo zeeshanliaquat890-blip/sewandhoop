@@ -3768,5 +3768,214 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-24"
+ },
+ "sew-steady-junior": {
+  "id": "sew-steady-junior",
+  "name": "Sew Steady Junior Table",
+  "brand": "Sew Steady",
+  "variant": "Junior 11-1/2 x 15 in table",
+  "type": "Made-to-order acrylic extension table, compact",
+  "asin": null,
+  "amazonQuery": "sew steady junior table",
+  "image": null,
+  "priceRange": "$100–$150",
+  "specs": {
+   "Type": "Made-to-order acrylic extension table, compact"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-large": {
+  "id": "sew-steady-large",
+  "name": "Sew Steady Large Table",
+  "brand": "Sew Steady",
+  "variant": "Large 18 x 24 in table",
+  "type": "Made-to-order acrylic extension table with pop-on legs",
+  "asin": null,
+  "amazonQuery": "sew steady large table",
+  "image": null,
+  "priceRange": "$100–$200",
+  "specs": {
+   "Type": "Made-to-order acrylic extension table with pop-on legs"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-big": {
+  "id": "sew-steady-big",
+  "name": "Sew Steady Big Table",
+  "brand": "Sew Steady",
+  "variant": "Big 24 x 24 in table",
+  "type": "Made-to-order acrylic extension table",
+  "asin": null,
+  "amazonQuery": "sew steady big table",
+  "image": null,
+  "priceRange": "$150–$250",
+  "specs": {
+   "Type": "Made-to-order acrylic extension table"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-giant": {
+  "id": "sew-steady-giant",
+  "name": "Sew Steady Giant Table",
+  "brand": "Sew Steady",
+  "variant": "Giant 24 x 32 in table",
+  "type": "Made-to-order acrylic extension table, largest basic size",
+  "asin": null,
+  "amazonQuery": "sew steady giant table",
+  "image": null,
+  "priceRange": "$250–$350",
+  "specs": {
+   "Type": "Made-to-order acrylic extension table, largest basic size"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-large-deluxe": {
+  "id": "sew-steady-large-deluxe",
+  "name": "Sew Steady Large Deluxe 2.0 Table",
+  "brand": "Sew Steady",
+  "variant": "Large Deluxe 2.0 table, 18 x 24 in",
+  "type": "Made-to-order acrylic extension table with notions drawer",
+  "asin": null,
+  "amazonQuery": "sew steady large deluxe 2.0 table",
+  "image": null,
+  "priceRange": "$150–$250",
+  "specs": {
+   "Type": "Made-to-order acrylic extension table with notions drawer"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-wish": {
+  "id": "sew-steady-wish",
+  "name": "Sew Steady Wish Table 2.0",
+  "brand": "Sew Steady",
+  "variant": "Wish Table 2.0 (22-1/2 x 25-1/2 in and 24 x 32 in)",
+  "type": "Made-to-order acrylic quilting table with notions tray",
+  "asin": null,
+  "amazonQuery": "sew steady wish table 2.0",
+  "image": null,
+  "priceRange": "$250–$350",
+  "specs": {
+   "Type": "Made-to-order acrylic quilting table with notions tray"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "sew-steady-versa": {
+  "id": "sew-steady-versa",
+  "name": "Sew Steady Versa Table",
+  "brand": "Sew Steady",
+  "variant": "Versa Core, Extension and optional Leaf pieces",
+  "type": "Modular made-to-order acrylic extension table",
+  "asin": null,
+  "amazonQuery": "sew steady versa table",
+  "image": null,
+  "priceRange": "$100–$250",
+  "specs": {
+   "Type": "Modular made-to-order acrylic extension table"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "singer-hd-extension-table-computerized": {
+  "id": "singer-hd-extension-table-computerized",
+  "name": "Singer Heavy Duty Extension Table (6600C, 6700C, 6800C)",
+  "brand": "Singer",
+  "variant": "Singer Heavy Duty Extension Table for Computerized HD Machines, SKU 250051396.01",
+  "type": "Slide-on extension table",
+  "asin": null,
+  "amazonQuery": "singer heavy duty extension table (6600c, 6700c, 6800c)",
+  "image": null,
+  "priceRange": "$40–$60",
+  "specs": {
+   "Type": "Slide-on extension table"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "singer-se9180-extension-table": {
+  "id": "singer-se9180-extension-table",
+  "name": "Singer SE9180/SE9150 Extension Table",
+  "brand": "Singer",
+  "variant": "Singer SE9180/SE9150 Extension Table, SKU 250709096.01",
+  "type": "Slide-on extension table with folding legs",
+  "asin": null,
+  "amazonQuery": "singer se9180/se9150 extension table",
+  "image": null,
+  "priceRange": "$60–$80",
+  "specs": {
+   "Type": "Slide-on extension table with folding legs"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "husqvarna-viking-quilters-table": {
+  "id": "husqvarna-viking-quilters-table",
+  "name": "Husqvarna Viking Quilter's Table",
+  "brand": "Husqvarna Viking",
+  "variant": "Husqvarna Viking Quilter's Table, SKU 413112001",
+  "type": "Legged Lexan extension table for free-arm machines",
+  "asin": null,
+  "amazonQuery": "husqvarna viking quilter's table",
+  "image": null,
+  "priceRange": "$150–$250",
+  "specs": {
+   "Type": "Legged Lexan extension table for free-arm machines"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
+ },
+ "husqvarna-viking-extension-table-guide": {
+  "id": "husqvarna-viking-extension-table-guide",
+  "name": "Husqvarna Viking Extension Table with Adjustable Guide",
+  "brand": "Husqvarna Viking",
+  "variant": "Husqvarna Viking Extension Table with Adjustable Guide (7), SKU 920361096",
+  "type": "Legless extension table with adjustable guide",
+  "asin": null,
+  "amazonQuery": "husqvarna viking extension table with adjustable guide",
+  "image": null,
+  "priceRange": "$100–$150",
+  "specs": {
+   "Type": "Legless extension table with adjustable guide"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-24"
  }
 }

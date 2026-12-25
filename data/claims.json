@@ -11650,5 +11650,311 @@
   "claim": "Weight",
   "status": "Unverified -- do not publish",
   "sourceUrl": "https://babylock.com/machines/quilting/allegro"
+ },
+ "C1943": {
+  "product": "sew-steady-junior",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/junior-11-1-2-x-15-table/"
+ },
+ "C1944": {
+  "product": "sew-steady-junior",
+  "claim": "Material and made to order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/junior-11-1-2-x-15-table/"
+ },
+ "C1945": {
+  "product": "sew-steady-junior",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/junior-11-1-2-x-15-table/"
+ },
+ "C1946": {
+  "product": "sew-steady-junior",
+  "claim": "Not available for",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/junior-11-1-2-x-15-table/"
+ },
+ "C1947": {
+  "product": "sew-steady-junior",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/junior-11-1-2-x-15-table/"
+ },
+ "C1948": {
+  "product": "sew-steady-large",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1949": {
+  "product": "sew-steady-large",
+  "claim": "Legs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1950": {
+  "product": "sew-steady-large",
+  "claim": "Ruler",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1951": {
+  "product": "sew-steady-large",
+  "claim": "Lead time",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1952": {
+  "product": "sew-steady-large",
+  "claim": "Accessory compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1953": {
+  "product": "sew-steady-large",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/large-table-18-x-24-table/"
+ },
+ "C1954": {
+  "product": "sew-steady-big",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/big-24-x-24-table/"
+ },
+ "C1955": {
+  "product": "sew-steady-big",
+  "claim": "Material and made to order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/big-24-x-24-table/"
+ },
+ "C1956": {
+  "product": "sew-steady-big",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/big-24-x-24-table/"
+ },
+ "C1957": {
+  "product": "sew-steady-big",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/big-24-x-24-table/"
+ },
+ "C1958": {
+  "product": "sew-steady-giant",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/giant-24-x-32-table/"
+ },
+ "C1959": {
+  "product": "sew-steady-giant",
+  "claim": "Rulers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/giant-24-x-32-table/"
+ },
+ "C1960": {
+  "product": "sew-steady-giant",
+  "claim": "Material and made to order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/giant-24-x-32-table/"
+ },
+ "C1961": {
+  "product": "sew-steady-giant",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/giant-24-x-32-table/"
+ },
+ "C1962": {
+  "product": "sew-steady-large-deluxe",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/sew-steady-large-deluxe-0-table/"
+ },
+ "C1963": {
+  "product": "sew-steady-large-deluxe",
+  "claim": "Notions drawer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/sew-steady-large-deluxe-0-table/"
+ },
+ "C1964": {
+  "product": "sew-steady-large-deluxe",
+  "claim": "Included tool",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/sew-steady-large-deluxe-0-table/"
+ },
+ "C1965": {
+  "product": "sew-steady-large-deluxe",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/sew-steady-large-deluxe-0-table/"
+ },
+ "C1966": {
+  "product": "sew-steady-wish",
+  "claim": "Sizes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/wish-table/"
+ },
+ "C1967": {
+  "product": "sew-steady-wish",
+  "claim": "Features",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/wish-table/"
+ },
+ "C1968": {
+  "product": "sew-steady-wish",
+  "claim": "Made to order",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/wish-table/"
+ },
+ "C1969": {
+  "product": "sew-steady-wish",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/wish-table/"
+ },
+ "C1970": {
+  "product": "sew-steady-versa",
+  "claim": "Core size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1971": {
+  "product": "sew-steady-versa",
+  "claim": "Core plus Extension size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1972": {
+  "product": "sew-steady-versa",
+  "claim": "Full four-piece workspace",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1973": {
+  "product": "sew-steady-versa",
+  "claim": "Left-edge minimum",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1974": {
+  "product": "sew-steady-versa",
+  "claim": "Not offered for",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1975": {
+  "product": "sew-steady-versa",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.sewsteady.com/product/versa-table/"
+ },
+ "C1976": {
+  "product": "singer-hd-extension-table-computerized",
+  "claim": "Table size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-extension-table-for-computerized-hd-machines"
+ },
+ "C1977": {
+  "product": "singer-hd-extension-table-computerized",
+  "claim": "Fits",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-extension-table-for-computerized-hd-machines"
+ },
+ "C1978": {
+  "product": "singer-hd-extension-table-computerized",
+  "claim": "Installation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-extension-table-for-computerized-hd-machines"
+ },
+ "C1979": {
+  "product": "singer-hd-extension-table-computerized",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-extension-table-for-computerized-hd-machines"
+ },
+ "C1980": {
+  "product": "singer-hd-extension-table-computerized",
+  "claim": "Return window",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-extension-table-for-computerized-hd-machines"
+ },
+ "C1981": {
+  "product": "singer-se9180-extension-table",
+  "claim": "Fits",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-se9180-se9150-extension-table"
+ },
+ "C1982": {
+  "product": "singer-se9180-extension-table",
+  "claim": "Legs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-se9180-se9150-extension-table"
+ },
+ "C1983": {
+  "product": "singer-se9180-extension-table",
+  "claim": "Installation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-se9180-se9150-extension-table"
+ },
+ "C1984": {
+  "product": "singer-se9180-extension-table",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/singer-se9180-se9150-extension-table"
+ },
+ "C1985": {
+  "product": "husqvarna-viking-quilters-table",
+  "claim": "Material",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-quilters-table"
+ },
+ "C1986": {
+  "product": "husqvarna-viking-quilters-table",
+  "claim": "Legs and height",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-quilters-table"
+ },
+ "C1987": {
+  "product": "husqvarna-viking-quilters-table",
+  "claim": "Ruler",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-quilters-table"
+ },
+ "C1988": {
+  "product": "husqvarna-viking-quilters-table",
+  "claim": "Fits",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-quilters-table"
+ },
+ "C1989": {
+  "product": "husqvarna-viking-quilters-table",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-quilters-table"
+ },
+ "C1990": {
+  "product": "husqvarna-viking-extension-table-guide",
+  "claim": "Legs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-extension-table-with-adjustable-guide-7"
+ },
+ "C1991": {
+  "product": "husqvarna-viking-extension-table-guide",
+  "claim": "Guide",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-extension-table-with-adjustable-guide-7"
+ },
+ "C1992": {
+  "product": "husqvarna-viking-extension-table-guide",
+  "claim": "Fits",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-extension-table-with-adjustable-guide-7"
+ },
+ "C1993": {
+  "product": "husqvarna-viking-extension-table-guide",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/products/husqvarnaviking-extension-table-with-adjustable-guide-7"
  }
 }
