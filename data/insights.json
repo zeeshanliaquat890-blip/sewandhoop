@@ -292,5 +292,23 @@
   "theme": "long-term use",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0051": {
+  "product": "singer-patchwork-7285q",
+  "theme": "quilting space",
+  "frequency": "isolated",
+  "direction": "mixed"
+ },
+ "R0052": {
+  "product": "singer-patchwork-7285q",
+  "theme": "thick fabric",
+  "frequency": "isolated",
+  "direction": "recurring complaint"
+ },
+ "R0053": {
+  "product": "singer-patchwork-7285q",
+  "theme": "features and noise",
+  "frequency": "isolated",
+  "direction": "recurring praise"
  }
 }

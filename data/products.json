@@ -3977,5 +3977,34 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-24"
+ },
+ "singer-patchwork-7285q": {
+  "id": "singer-patchwork-7285q",
+  "name": "Singer Patchwork 7285Q",
+  "brand": "Singer",
+  "variant": "Patchwork 7285Q (SKU 230023112)",
+  "type": "Computerized sewing and quilting machine",
+  "asin": null,
+  "amazonQuery": "singer patchwork 7285q sewing and quilting machine",
+  "image": null,
+  "priceRange": "$200–$300",
+  "specs": {
+   "Type": "Computerized sewing and quilting machine",
+   "Built-in stitches": "100",
+   "Buttonholes": "One-step (style count conflicts on page)",
+   "Throat space": "5.5 in",
+   "Weight": "14.8 lb",
+   "Needle threader": "Yes",
+   "Needle up/down": "Yes (programmable)",
+   "Speed control": "Yes (speed slider)",
+   "Free arm": "Yes",
+   "Metal frame": "Yes",
+   "Warranty (US)": "Limited 25-year frame / 5-year electronic / 1-year mechanical"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
  }
 }
