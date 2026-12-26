@@ -12154,5 +12154,167 @@
   "claim": "Singer page notes bundle option",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/singer-patchwork-7285q-sewing-quilting-machine"
+ },
+ "C2027": {
+  "product": "janome-mb-4s",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2028": {
+  "product": "janome-mb-4s",
+  "claim": "Max embroidery speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2029": {
+  "product": "janome-mb-4s",
+  "claim": "Max embroidery area",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2030": {
+  "product": "janome-mb-4s",
+  "claim": "Built-in designs and fonts",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2031": {
+  "product": "janome-mb-4s",
+  "claim": "Included hoops",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2032": {
+  "product": "janome-mb-4s",
+  "claim": "Machine weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2033": {
+  "product": "janome-mb-4s",
+  "claim": "Supported embroidery file types",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2034": {
+  "product": "janome-mb-4s",
+  "claim": "Needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2035": {
+  "product": "janome-mb-4s",
+  "claim": "Bobbin thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2036": {
+  "product": "janome-mb-4s",
+  "claim": "Intended use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2037": {
+  "product": "janome-mb-4s",
+  "claim": "Threading path",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2038": {
+  "product": "janome-mb-4s",
+  "claim": "Needle threader steps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2039": {
+  "product": "janome-mb-4s",
+  "claim": "Inserting bobbin case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2040": {
+  "product": "janome-mb-4s",
+  "claim": "Bobbin in case",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2041": {
+  "product": "janome-mb-4s",
+  "claim": "Hooping",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2042": {
+  "product": "janome-mb-4s",
+  "claim": "Starting to embroider",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2043": {
+  "product": "janome-mb-4s",
+  "claim": "Thread tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2044": {
+  "product": "janome-mb-4s",
+  "claim": "Power-on messages",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2045": {
+  "product": "janome-mb-4s",
+  "claim": "Hoop codes on screen",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2046": {
+  "product": "janome-mb-4s",
+  "claim": "Sub control panel",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2047": {
+  "product": "janome-mb-4s",
+  "claim": "Ready to sew window",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2048": {
+  "product": "janome-mb-4s",
+  "claim": "Maintenance",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2049": {
+  "product": "janome-mb-4s",
+  "claim": "RCS unit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2050": {
+  "product": "janome-mb-4s",
+  "claim": "US warranty",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mb4s-four-needle-embroidery-machine ; https://qualitysewing.com/products/janome-mb-4s-4-needle-embroidery-machine"
+ },
+ "C2051": {
+  "product": "janome-mb-4s",
+  "claim": "Tension release lever warning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2052": {
+  "product": "janome-mb-4s",
+  "claim": "Recommended thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
+ },
+ "C2053": {
+  "product": "janome-mb-4s",
+  "claim": "Start/Stop hoop reminder",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/965520/Janome-Mb-4s.html"
  }
 }

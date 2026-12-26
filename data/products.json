@@ -4006,5 +4006,27 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-26"
+ },
+ "janome-mb-4s": {
+  "id": "janome-mb-4s",
+  "name": "Janome MB-4S",
+  "brand": "Janome",
+  "variant": "MB-4S",
+  "type": "Single-head four-needle embroidery machine",
+  "asin": null,
+  "amazonQuery": "janome mb-4s embroidery machine",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Single-head four-needle embroidery machine",
+   "Max speed": "800 spm",
+   "Embroidery field": "9.4 x 7.9 in",
+   "Weight": "45.2 lb"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-12-26"
  }
 }
