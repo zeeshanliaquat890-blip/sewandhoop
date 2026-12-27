@@ -4056,5 +4056,214 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-26"
+ },
+ "guidicelli-embroidery-handbook-for-beginners": {
+  "id": "guidicelli-embroidery-handbook-for-beginners",
+  "name": "Embroidery Handbook for Beginners (Catherine Guidicelli)",
+  "brand": "Schiffer Craft",
+  "variant": "Paperback, 2025",
+  "type": "Hand embroidery beginner book, 96 pages, 25 stitches",
+  "asin": null,
+  "amazonQuery": "embroidery handbook for beginners catherine guidicelli",
+  "image": null,
+  "priceRange": "Under $20",
+  "specs": {
+   "Type": "Hand embroidery beginner book, 96 pages, 25 stitches"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "ganderton-embroidery-dk": {
+  "id": "ganderton-embroidery-dk",
+  "name": "Embroidery (Lucinda Ganderton, DK)",
+  "brand": "DK",
+  "variant": "Lucinda Ganderton, 2022",
+  "type": "Hand embroidery guide for beginners and experienced stitchers, 200+ stitches",
+  "asin": null,
+  "amazonQuery": "embroidery lucinda ganderton dk step-by-step stitching",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery guide for beginners and experienced stitchers, 200+ stitches"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "burstein-10-easy-stitches": {
+  "id": "burstein-10-easy-stitches",
+  "name": "10 Easy Stitches (Alicia Burstein)",
+  "brand": "C&T Publishing",
+  "variant": "Alicia Burstein, 2019",
+  "type": "Hand embroidery project book, 10 stitches, 30+ projects",
+  "asin": null,
+  "amazonQuery": "10 easy stitches alicia burstein embroider 30+ unexpected projects",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery project book, 10 stitches, 30+ projects"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "brown-embroidered-and-embellished": {
+  "id": "brown-embroidered-and-embellished",
+  "name": "Embroidered & Embellished (Christen Brown)",
+  "brand": "C&T Publishing",
+  "variant": "Christen Brown, 2013",
+  "type": "Hand embroidery and embellishing guide, 85 stitches, 8 projects",
+  "asin": null,
+  "amazonQuery": "embroidered and embellished christen brown 85 stitches",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery and embellishing guide, 85 stitches, 8 projects"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "brown-the-embroidery-book": {
+  "id": "brown-the-embroidery-book",
+  "name": "The Embroidery Book (Christen Brown)",
+  "brand": "C&T Publishing",
+  "variant": "Christen Brown, 2016",
+  "type": "Hand embroidery color and design guide, 149 stitches and motifs",
+  "asin": null,
+  "amazonQuery": "the embroidery book christen brown 149 stitches",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery color and design guide, 149 stitches and motifs"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "brown-hand-embroidery-dictionary": {
+  "id": "brown-hand-embroidery-dictionary",
+  "name": "Hand Embroidery Dictionary (Christen Brown)",
+  "brand": "C&T Publishing",
+  "variant": "Christen Brown, 2021",
+  "type": "Hand embroidery stitch dictionary, 500+ stitches",
+  "asin": null,
+  "amazonQuery": "hand embroidery dictionary christen brown 500 stitches",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery stitch dictionary, 500+ stitches"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "embroidery-sampler-collective": {
+  "id": "embroidery-sampler-collective",
+  "name": "Embroidery Sampler Collective (C&T Publishing)",
+  "brand": "C&T Publishing",
+  "variant": "2025",
+  "type": "Hand embroidery sampler book, 18 samplers, 75+ stitches",
+  "asin": null,
+  "amazonQuery": "embroidery sampler collective c&t publishing",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery sampler book, 18 samplers, 75+ stitches"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "inspirations-complete-a-z-embroidery-stitches": {
+  "id": "inspirations-complete-a-z-embroidery-stitches",
+  "name": "The Complete A-Z of Embroidery Stitches (Inspirations Studios)",
+  "brand": "Search Press",
+  "variant": "Inspirations Studios, 2025",
+  "type": "Hand embroidery stitch dictionary, 280+ stitches, 304 pages",
+  "asin": null,
+  "amazonQuery": "complete a-z of embroidery stitches inspirations studios",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Hand embroidery stitch dictionary, 280+ stitches, 304 pages"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "barnden-embroidery-stitch-bible": {
+  "id": "barnden-embroidery-stitch-bible",
+  "name": "Embroidery Stitch Bible (Betty Barnden)",
+  "brand": "Search Press",
+  "variant": "Betty Barnden, 2023 revision",
+  "type": "Hand embroidery stitch dictionary, 200+ stitches, 256 pages",
+  "asin": null,
+  "amazonQuery": "embroidery stitch bible betty barnden",
+  "image": null,
+  "priceRange": "Under $20",
+  "specs": {
+   "Type": "Hand embroidery stitch dictionary, 200+ stitches, 256 pages"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "mahon-machine-embroidery": {
+  "id": "mahon-machine-embroidery",
+  "name": "Machine Embroidery 101 (Joi Mahon)",
+  "brand": "Fox Chapel Publishing",
+  "variant": "Joi Mahon, 2026",
+  "type": "Machine embroidery beginner book, 104 pages",
+  "asin": null,
+  "amazonQuery": "machine embroidery 101 joi mahon",
+  "image": null,
+  "priceRange": "$20–$30",
+  "specs": {
+   "Type": "Machine embroidery beginner book, 104 pages"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
+ },
+ "fox-embroidery-for-dummies": {
+  "id": "fox-embroidery-for-dummies",
+  "name": "Embroidery For Dummies (Amanda Fox)",
+  "brand": "Wiley (For Dummies)",
+  "variant": "Amanda Fox, 2026",
+  "type": "Hand embroidery beginner book from the For Dummies series",
+  "asin": null,
+  "amazonQuery": "embroidery for dummies amanda fox",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Hand embroidery beginner book from the For Dummies series"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
  }
 }
