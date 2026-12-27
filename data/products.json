@@ -4028,5 +4028,33 @@
   "supersededBy": null,
   "status": "Verified -- two secondary sources",
   "lastVerified": "2026-12-26"
+ },
+ "singer-4432": {
+  "id": "singer-4432",
+  "name": "Singer Heavy Duty 4432",
+  "brand": "Singer",
+  "variant": "Heavy Duty 4432",
+  "type": "Dial-select heavy-duty sewing machine",
+  "asin": null,
+  "amazonQuery": "singer heavy duty 4432 sewing machine",
+  "image": null,
+  "priceRange": "$200–$300",
+  "specs": {
+   "Type": "Dial-select heavy-duty sewing machine",
+   "Built-in stitches": "32",
+   "Buttonholes": "One-step",
+   "Max speed": "1100 spm",
+   "Throat space": "6.25 in",
+   "Weight": "14.6 lb",
+   "Needle threader": "Yes",
+   "Free arm": "Yes",
+   "Metal frame": "Yes (interior frame)",
+   "Warranty (US)": "Up to 25-year limited; some restrictions"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-26"
  }
 }
