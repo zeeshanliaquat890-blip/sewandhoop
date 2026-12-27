@@ -12736,5 +12736,71 @@
   "claim": "Project types",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.dummies.com/book/embroidery-for-dummies"
+ },
+ "C2124": {
+  "product": "brother-cs7000x",
+  "claim": "Machine weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x; https://sewingmachinefun.com/brother-cs7000x-review; https://www.techgearlab.com/reviews/electronics/sewing-machine/brother-cs7000x"
+ },
+ "C2125": {
+  "product": "brother-cs7000x",
+  "claim": "Display",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2126": {
+  "product": "brother-cs7000x",
+  "claim": "Needle up/down",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2127": {
+  "product": "brother-cs7000x",
+  "claim": "Feet in the spec table",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2128": {
+  "product": "brother-cs7000x",
+  "claim": "Free-motion quilting foot and drop feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2129": {
+  "product": "brother-cs7000x",
+  "claim": "Quick-set bobbin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2130": {
+  "product": "brother-cs7000x",
+  "claim": "Features not on this machine",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2131": {
+  "product": "brother-cs7000x",
+  "claim": "Throat space",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2132": {
+  "product": "brother-cs7000x",
+  "claim": "Availability and status",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x"
+ },
+ "C2133": {
+  "product": "brother-cs7000x",
+  "claim": "Difference from the CS7000i",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinefun.com/brother-cs7000x-review"
+ },
+ "C2134": {
+  "product": "brother-cs7000x",
+  "claim": "Presser foot pressure and thread cutter",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.brother-usa.com/products/cs7000x; https://sewingmachinefun.com/brother-cs7000x-review"
  }
 }

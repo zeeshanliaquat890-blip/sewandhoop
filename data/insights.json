@@ -316,5 +316,35 @@
   "theme": "bobbin, speed and heavy-duty claim",
   "frequency": "isolated",
   "direction": "mixed"
+ },
+ "R0055": {
+  "product": "brother-cs7000x",
+  "theme": "quiet running",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0056": {
+  "product": "brother-cs7000x",
+  "theme": "screen and lighting",
+  "frequency": "recurring",
+  "direction": "recurring complaint"
+ },
+ "R0057": {
+  "product": "brother-cs7000x",
+  "theme": "speed",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0058": {
+  "product": "brother-cs7000x",
+  "theme": "thick fabric",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0059": {
+  "product": "brother-cs7000x",
+  "theme": "ease of setup and beginners",
+  "frequency": "recurring",
+  "direction": "recurring praise"
  }
 }
