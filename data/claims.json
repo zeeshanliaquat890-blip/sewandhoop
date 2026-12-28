@@ -12892,5 +12892,71 @@
   "claim": "Illinois patch tips: pressing",
   "status": "Verified -- primary source",
   "sourceUrl": "https://art.illinois.edu/about/resources-for-current-students/facilities/digital-labs/tutorials-templates/tutorial-hooping-fabric-for-embroidery-copy/"
+ },
+ "C2150": {
+  "product": "general",
+  "claim": "Janome Edge Guide Foot (9mm)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/edge-guide-foot/"
+ },
+ "C2151": {
+  "product": "general",
+  "claim": "Janome Edge Guide Foot (5-7mm)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/edge-guide-foot/"
+ },
+ "C2152": {
+  "product": "general",
+  "claim": "Janome Edge Guide Foot purpose",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/edge-guide-foot/"
+ },
+ "C2153": {
+  "product": "general",
+  "claim": "Janome compatibility lookup",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.janome.com/product/edge-guide-foot/"
+ },
+ "C2154": {
+  "product": "general",
+  "claim": "Janome Sliding Guide Foot (9mm and 5-7mm)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/blog/sliding-guide-foot"
+ },
+ "C2155": {
+  "product": "general",
+  "claim": "Janome Sliding Guide Foot adjustment",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/blog/sliding-guide-foot"
+ },
+ "C2156": {
+  "product": "general",
+  "claim": "Janome Sliding Guide Foot jobs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/blog/sliding-guide-foot"
+ },
+ "C2157": {
+  "product": "general",
+  "claim": "Janome Adjustable Seam Guide",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com/product/seam-guideadjustable"
+ },
+ "C2158": {
+  "product": "general",
+  "claim": "Edgestitching vs topstitching distance",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/topstitching-and-edgestitching-how-to-add-a-professional-finishing-touch/"
+ },
+ "C2159": {
+  "product": "general",
+  "claim": "Topstitching stitch length",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/topstitching-and-edgestitching-how-to-add-a-professional-finishing-touch/"
+ },
+ "C2160": {
+  "product": "general",
+  "claim": "Sew4Home view of edge guide foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/topstitching-and-edgestitching-how-to-add-a-professional-finishing-touch/"
  }
 }
