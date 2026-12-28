@@ -12802,5 +12802,95 @@
   "claim": "Presser foot pressure and thread cutter",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://www.brother-usa.com/products/cs7000x; https://sewingmachinefun.com/brother-cs7000x-review"
+ },
+ "C2135": {
+  "product": "general",
+  "claim": "Madeira patch method",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2136": {
+  "product": "general",
+  "claim": "Madeira top fabric and backing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2137": {
+  "product": "general",
+  "claim": "Madeira heat seal 4220",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2138": {
+  "product": "general",
+  "claim": "Madeira heat seal 3218",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2139": {
+  "product": "general",
+  "claim": "Madeira heat seal 5250",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2140": {
+  "product": "general",
+  "claim": "Madeira iron setting caution",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.madeirausa.com/resources/how-to-make-patches/"
+ },
+ "C2141": {
+  "product": "general",
+  "claim": "Merrowly patch edge",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://embrilliance.com/emb_downloads/MerrowlySupplement.pdf"
+ },
+ "C2142": {
+  "product": "general",
+  "claim": "Merrowly patch construction steps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://embrilliance.com/emb_downloads/MerrowlySupplement.pdf"
+ },
+ "C2143": {
+  "product": "general",
+  "claim": "Merrowly edge-last option",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://embrilliance.com/emb_downloads/MerrowlySupplement.pdf"
+ },
+ "C2144": {
+  "product": "general",
+  "claim": "Merrowly construction styles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://embrilliance.com/emb_downloads/MerrowlySupplement.pdf"
+ },
+ "C2145": {
+  "product": "general",
+  "claim": "Merrowly fill when no twill",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://embrilliance.com/emb_downloads/MerrowlySupplement.pdf"
+ },
+ "C2146": {
+  "product": "general",
+  "claim": "Illinois patch tips: stabilizer and thread",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/about/resources-for-current-students/facilities/digital-labs/tutorials-templates/tutorial-hooping-fabric-for-embroidery-copy/"
+ },
+ "C2147": {
+  "product": "general",
+  "claim": "Illinois patch tips: border",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/about/resources-for-current-students/facilities/digital-labs/tutorials-templates/tutorial-hooping-fabric-for-embroidery-copy/"
+ },
+ "C2148": {
+  "product": "general",
+  "claim": "Illinois patch tips: cutting and iron-on",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/about/resources-for-current-students/facilities/digital-labs/tutorials-templates/tutorial-hooping-fabric-for-embroidery-copy/"
+ },
+ "C2149": {
+  "product": "general",
+  "claim": "Illinois patch tips: pressing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://art.illinois.edu/about/resources-for-current-students/facilities/digital-labs/tutorials-templates/tutorial-hooping-fabric-for-embroidery-copy/"
  }
 }
