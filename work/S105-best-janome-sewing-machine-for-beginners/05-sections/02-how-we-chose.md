@@ -1,0 +1,9 @@
+## How we chose these Janome machines, and what beginner means here
+
+Janome makes everything from a plain dial machine to a multi-thousand-dollar sewing and embroidery combination. Most of that range is the wrong place for a first-time sewist to start, so we began with one question: could a person who has never threaded a machine use this one with a manual and a few evenings of practice? Our broader guide to the [Janome sewing machine reviews](/janome-sewing-machine-reviews/) covers the whole range, including the machines we left out here on purpose: the high-speed straight-stitch HD9, the Skyline series, the Memory Craft models and the embroidery machines.
+
+A machine had to have a confirmed machine type, built-in stitch count, buttonhole type and US warranty to be listed. We also left out machines that Janome's US site marks as discontinued, and we kept the exact variant in view: the 4120QDC-G is not the older 4120QDC, and the 5300QDC-LBQ is a Laundry Basket Quilts edition rather than the plain 5300QDC. Janome's own US pages refused our automated requests, so for several machines the figures come from Janome's published sell sheets or from two authorized US dealer listings that agree. Where dealers disagreed, we left the figure out and say so.
+
+We rank by how well each machine's checked features suit a new sewist, not by commission. The order here also reflects a trade-off Janome buyers face more than most: you pay a bit more for dealer-backed machines, and in return you can get help from a person.
+
+This is a research-based guide. We have not sewn on any of these machines and we do not claim to have. Where published owner discussion shows a clear pattern, we say so and label it as owner-reported. Where we found no consistent pattern, we say less rather than guess. Our full method is on the [how we review](/how-we-review/) page.

@@ -13246,5 +13246,299 @@
   "claim": "Singer HD 6600C not featured",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.singer.com/products/singer-heavy-duty-6600c-sewing-machine-br"
+ },
+ "C2209": {
+  "product": "janome-2222",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2210": {
+  "product": "janome-2222",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2211": {
+  "product": "janome-2222",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2212": {
+  "product": "janome-2222",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2213": {
+  "product": "janome-2222",
+  "claim": "Machine weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2214": {
+  "product": "janome-2222",
+  "claim": "Free arm and drop feed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2215": {
+  "product": "janome-2222",
+  "claim": "Bobbin type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2216": {
+  "product": "janome-2222",
+  "claim": "Maximum stitch width and length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2217": {
+  "product": "janome-2222",
+  "claim": "Workspace",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2218": {
+  "product": "janome-2222",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2219": {
+  "product": "janome-2222",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C2220": {
+  "product": "janome-2222",
+  "claim": "Availability",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-2222"
+ },
+ "C2221": {
+  "product": "janome-mystyle-100",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2222": {
+  "product": "janome-mystyle-100",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2223": {
+  "product": "janome-mystyle-100",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2224": {
+  "product": "janome-mystyle-100",
+  "claim": "Sewing speed range",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2225": {
+  "product": "janome-mystyle-100",
+  "claim": "Bobbin type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2226": {
+  "product": "janome-mystyle-100",
+  "claim": "Machine weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2227": {
+  "product": "janome-mystyle-100",
+  "claim": "Free arm and drop feed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2228": {
+  "product": "janome-mystyle-100",
+  "claim": "Maximum stitch width and length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2229": {
+  "product": "janome-mystyle-100",
+  "claim": "Included feet",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-mystyle-100-sewing-machine"
+ },
+ "C2230": {
+  "product": "janome-mystyle-100",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2231": {
+  "product": "janome-mystyle-100",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C2232": {
+  "product": "janome-mystyle-100",
+  "claim": "Needle threader",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/j-mystyle100"
+ },
+ "C2233": {
+  "product": "janome-loft-100",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2234": {
+  "product": "janome-loft-100",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2235": {
+  "product": "janome-loft-100",
+  "claim": "Buttonholes",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2236": {
+  "product": "janome-loft-100",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2237": {
+  "product": "janome-loft-100",
+  "claim": "Maximum sewing speed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2238": {
+  "product": "janome-loft-100",
+  "claim": "Bobbin type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2239": {
+  "product": "janome-loft-100",
+  "claim": "Maximum stitch width",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2240": {
+  "product": "janome-loft-100",
+  "claim": "Controls",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-loft-100-computerized-sewing-machine"
+ },
+ "C2241": {
+  "product": "janome-loft-100",
+  "claim": "Price band",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.target.com/p/janome-loft-100-sewing-machine/-/A-89466632"
+ },
+ "C2242": {
+  "product": "janome-loft-100",
+  "claim": "US warranty",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C2243": {
+  "product": "janome-4120qdc-g",
+  "claim": "Machine type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2244": {
+  "product": "janome-4120qdc-g",
+  "claim": "Built-in stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2245": {
+  "product": "janome-4120qdc-g",
+  "claim": "Buttonholes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2246": {
+  "product": "janome-4120qdc-g",
+  "claim": "Needle threader",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2247": {
+  "product": "janome-4120qdc-g",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/compchart-qdcg-5300-4120-3160-2030.pdf"
+ },
+ "C2248": {
+  "product": "janome-4120qdc-g",
+  "claim": "Maximum stitch width and length",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2249": {
+  "product": "janome-4120qdc-g",
+  "claim": "Bobbin type",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2250": {
+  "product": "janome-4120qdc-g",
+  "claim": "Needle up/down and controls",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2251": {
+  "product": "janome-4120qdc-g",
+  "claim": "Included extras",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1106/5488/files/4120qdc_g_sellsheet.pdf"
+ },
+ "C2252": {
+  "product": "janome-4120qdc-g",
+  "claim": "Automatic thread cutter",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/compchart-qdcg-5300-4120-3160-2030.pdf"
+ },
+ "C2253": {
+  "product": "janome-4120qdc-g",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.qualitysewing.com/products/janome-4120qdc-g-computerized-sewing-quilting-machine"
+ },
+ "C2254": {
+  "product": "janome-4120qdc-g",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C2255": {
+  "product": "janome-4120qdc-g",
+  "claim": "Availability",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.qualitysewing.com/products/janome-4120qdc-g-computerized-sewing-quilting-machine"
+ },
+ "C2256": {
+  "product": "janome-2212",
+  "claim": "Price band",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome2212"
+ },
+ "C2257": {
+  "product": "general",
+  "claim": "Janome warranty terms",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
  }
 }

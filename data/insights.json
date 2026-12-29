@@ -346,5 +346,23 @@
   "theme": "ease of setup and beginners",
   "frequency": "recurring",
   "direction": "recurring praise"
+ },
+ "R0060": {
+  "product": "janome-2212",
+  "theme": "learning curve",
+  "frequency": "recurring",
+  "direction": "mixed"
+ },
+ "R0061": {
+  "product": "janome-4120qdc-g",
+  "theme": "build",
+  "frequency": "recurring",
+  "direction": "recurring praise"
+ },
+ "R0062": {
+  "product": "janome-780dc",
+  "theme": "ease of use",
+  "frequency": "recurring",
+  "direction": "recurring praise"
  }
 }
