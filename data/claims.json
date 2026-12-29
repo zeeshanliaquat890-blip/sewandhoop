@@ -13732,5 +13732,83 @@
   "claim": "Framing satin on stretcher bars",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.needlenthread.com/2014/07/framing-up-satin-fabrics-for-embroidery.html"
+ },
+ "C2290": {
+  "product": "general",
+  "claim": "E6 means motor lock-up",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=id&lang=en&prod=hf_inova16eas&faqid=faqh00000068_002"
+ },
+ "C2291": {
+  "product": "general",
+  "claim": "E6 first symptom",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=id&lang=en&prod=hf_inova16eas&faqid=faqh00000068_002"
+ },
+ "C2292": {
+  "product": "general",
+  "claim": "E6 tangled thread below needle plate",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=id&lang=en&prod=hf_inova16eas&faqid=faqh00000068_002"
+ },
+ "C2293": {
+  "product": "general",
+  "claim": "E6 needle breaks or bends",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=id&lang=en&prod=hf_inova16eas&faqid=faqh00000068_002"
+ },
+ "C2294": {
+  "product": "general",
+  "claim": "E6 fabric does not feed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=id&lang=en&prod=hf_inova16eas&faqid=faqh00000068_002"
+ },
+ "C2295": {
+  "product": "general",
+  "claim": "E6 rethread steps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/156890/~/error-message-e6"
+ },
+ "C2296": {
+  "product": "general",
+  "claim": "E6 bobbin area",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/156890/~/error-message-e6"
+ },
+ "C2297": {
+  "product": "general",
+  "claim": "E6 needle check",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/156890/~/error-message-e6"
+ },
+ "C2298": {
+  "product": "general",
+  "claim": "E6 persistent contact Brother",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/156890/~/error-message-e6"
+ },
+ "C2299": {
+  "product": "general",
+  "claim": "E6 applies to many home models",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/156890/~/error-message-e6"
+ },
+ "C2300": {
+  "product": "general",
+  "claim": "Model-specific wording differs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p6x/en/09_06.html"
+ },
+ "C2301": {
+  "product": "general",
+  "claim": "E6 dealer service",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p6x/en/09_06.html"
+ },
+ "C2302": {
+  "product": "general",
+  "claim": "E6 repair-shop guidance",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/brother-sewing-machine-error-code-e6"
  }
 }
