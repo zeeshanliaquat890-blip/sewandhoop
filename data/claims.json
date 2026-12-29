@@ -13540,5 +13540,197 @@
   "claim": "Janome warranty terms",
   "status": "Verified -- two secondary sources",
   "sourceUrl": "https://sewingmachinesplus.com/pages/janome-limited-25-year-warranty"
+ },
+ "C2258": {
+  "product": "general",
+  "claim": "Satin stitch maximum span",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2259": {
+  "product": "general",
+  "claim": "Long satin out of hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2260": {
+  "product": "general",
+  "claim": "Padding for satin",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2261": {
+  "product": "general",
+  "claim": "Padding direction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2262": {
+  "product": "general",
+  "claim": "Split stitch outline",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2263": {
+  "product": "general",
+  "claim": "Ridging and hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2264": {
+  "product": "general",
+  "claim": "One strand final satin layer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/11/some-notes-on-satin-stitch.html"
+ },
+ "C2265": {
+  "product": "general",
+  "claim": "Satin stitch length and outline",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sublimestitching.com/pages/how-to-satin-stitch"
+ },
+ "C2266": {
+  "product": "general",
+  "claim": "Anchor stitches to start",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/09/starting-your-thread-anchor-stitches-on.html"
+ },
+ "C2267": {
+  "product": "general",
+  "claim": "Start without a knot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/09/starting-your-thread-anchor-stitches-on.html"
+ },
+ "C2268": {
+  "product": "general",
+  "claim": "Ending a thread securely",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/10/ending-embroidery-thread-pull-it.html"
+ },
+ "C2269": {
+  "product": "general",
+  "claim": "Extra hold at the back",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/10/ending-embroidery-thread-pull-it.html"
+ },
+ "C2270": {
+  "product": "general",
+  "claim": "Rayon thread starts",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2008/10/ending-embroidery-thread-pull-it.html"
+ },
+ "C2271": {
+  "product": "general",
+  "claim": "Hooping tension",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2272": {
+  "product": "general",
+  "claim": "Stabilizer match",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2273": {
+  "product": "general",
+  "claim": "Floating delicate fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2274": {
+  "product": "general",
+  "claim": "Needle and shifting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2275": {
+  "product": "general",
+  "claim": "Multi-hoop designs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2276": {
+  "product": "general",
+  "claim": "Tension and puckering",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://kimberbell.com/blogs/thekimberbellablog/how-to-prevent-embroidery-designs-from-shifting-mid-project"
+ },
+ "C2277": {
+  "product": "general",
+  "claim": "Cutaway with adhesive spray",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://emblibrary.com/blogs/help/fix-embroidery-shifting-gapping-or-puckering"
+ },
+ "C2278": {
+  "product": "general",
+  "claim": "Hoop together",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://emblibrary.com/blogs/help/fix-embroidery-shifting-gapping-or-puckering"
+ },
+ "C2279": {
+  "product": "general",
+  "claim": "Edited or resized files",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://emblibrary.com/blogs/help/fix-embroidery-shifting-gapping-or-puckering"
+ },
+ "C2280": {
+  "product": "general",
+  "claim": "Fabric and design match",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://emblibrary.com/blogs/help/fix-embroidery-shifting-gapping-or-puckering"
+ },
+ "C2281": {
+  "product": "general",
+  "claim": "Obstruction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://emblibrary.com/blogs/help/fix-embroidery-shifting-gapping-or-puckering"
+ },
+ "C2282": {
+  "product": "general",
+  "claim": "Pull compensation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.echidnasewing.com.au/article/embroidery/design-registration/"
+ },
+ "C2283": {
+  "product": "general",
+  "claim": "Hoop size",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.echidnasewing.com.au/article/embroidery/design-registration/"
+ },
+ "C2284": {
+  "product": "general",
+  "claim": "Knits and cutaway",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.echidnasewing.com.au/article/embroidery/design-registration/"
+ },
+ "C2285": {
+  "product": "general",
+  "claim": "Hoop tape",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.echidnasewing.com.au/article/embroidery/design-registration/"
+ },
+ "C2286": {
+  "product": "general",
+  "claim": "Over-tight hooping",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.echidnasewing.com.au/article/embroidery/design-registration/"
+ },
+ "C2287": {
+  "product": "general",
+  "claim": "Hand tightening the hoop",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/27-hooping-for-machine-embroidery"
+ },
+ "C2288": {
+  "product": "general",
+  "claim": "Over-tension puckers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.oesd.com/article/27-hooping-for-machine-embroidery"
+ },
+ "C2289": {
+  "product": "general",
+  "claim": "Framing satin on stretcher bars",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.needlenthread.com/2014/07/framing-up-satin-fabrics-for-embroidery.html"
  }
 }
