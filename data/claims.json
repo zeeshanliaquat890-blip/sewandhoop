@@ -13810,5 +13810,65 @@
   "claim": "E6 repair-shop guidance",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://sewingmachinesplus.com/pages/brother-sewing-machine-error-code-e6"
+ },
+ "C2303": {
+  "product": "ricoma-swift-2",
+  "claim": "Needles",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2304": {
+  "product": "ricoma-swift-2",
+  "claim": "Maximum embroidery speed",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2305": {
+  "product": "ricoma-swift-2",
+  "claim": "Embroidery area width",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2306": {
+  "product": "ricoma-swift-2",
+  "claim": "Machine weight",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2307": {
+  "product": "ricoma-swift-2",
+  "claim": "Cap rotation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2308": {
+  "product": "ricoma-swift-2",
+  "claim": "Included hoops and cap attachments",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2309": {
+  "product": "ricoma-swift-2",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2310": {
+  "product": "ricoma-swift-2",
+  "claim": "Price band",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2311": {
+  "product": "ricoma-swift-2",
+  "claim": "Support",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2312": {
+  "product": "ricoma-swift-2",
+  "claim": "Thread break detection",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
  }
 }

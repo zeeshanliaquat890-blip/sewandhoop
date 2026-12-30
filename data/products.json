@@ -4481,5 +4481,28 @@
   "supersededBy": null,
   "status": "Verified -- primary source (specs, sell sheet); two secondary sources (price, warranty)",
   "lastVerified": "2026-12-29"
+ },
+ "ricoma-swift-2": {
+  "id": "ricoma-swift-2",
+  "name": "Ricoma Swift 2",
+  "brand": "Ricoma",
+  "variant": "Swift 2 (15-needle)",
+  "type": "15-needle commercial embroidery machine",
+  "asin": null,
+  "amazonQuery": "ricoma swift 2 embroidery machine",
+  "image": null,
+  "priceRange": "around $15,000",
+  "specs": {
+   "Type": "15-needle commercial embroidery machine",
+   "Max speed": "1,350 spm",
+   "Embroidery field": "22 in wide (height 14.5-14.9 in)",
+   "Weight": "310 lb",
+   "Warranty (US)": "1-year standard or 5-year premium"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2026-12-30"
  }
 }
