@@ -13870,5 +13870,23 @@
   "claim": "Thread break detection",
   "status": "Verified -- primary source",
   "sourceUrl": "https://ricoma.com/products/swift-2-commercial-15-needle-high-speed-embroidery-machine"
+ },
+ "C2313": {
+  "product": "general",
+  "claim": "Schmetz Topstitch needle sizes and eye",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://schmetzneedles.com/pages/needle-guide"
+ },
+ "C2314": {
+  "product": "general",
+  "claim": "Schmetz Topstitch needle use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://schmetzneedles.com/pages/needle-guide"
+ },
+ "C2315": {
+  "product": "general",
+  "claim": "Topstitching with a standard foot and with guide feet",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sew4home.com/topstitching-and-edgestitching-how-to-add-a-professional-finishing-touch/"
  }
 }
