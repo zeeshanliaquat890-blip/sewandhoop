@@ -230,6 +230,9 @@ def run_checks(path):
 
     # structure
     extras = []
+    curly = re.findall(r'<[A-Za-z][^<>]*=\s*[“”][^<>]*>', body_nc)
+    if curly:
+        extras.append(f"attribute values must use straight quotes (\"), not “curly” ones: {[c[:40] for c in curly[:3]]}")
     unclosed = re.findall(r'<Cite\b[^>]*?(?<!/)>', body_nc)
     if unclosed:
         extras.append(f"<Cite> must be self-closing (<Cite id=\"…\" />): {unclosed[:3]}")

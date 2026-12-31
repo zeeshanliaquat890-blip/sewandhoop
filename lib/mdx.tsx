@@ -52,6 +52,8 @@ function components(article?: Pick<Article, "fm">) {
 export async function renderMdx(source: string, article?: Pick<Article, "fm">) {
   // <Cite/> renders nothing, so drop the space in front of it ("97 stitch applications <Cite/>, so" -> "...applications, so").
   source = source.replace(/[ \t]+(<Cite\b[^>]*\/>)/g, "$1");
+  // Curly quotes around attribute values (<Step title=“…”>) break MDX: straighten them inside tags only.
+  source = source.replace(/<[A-Za-z][^<>]*>/g, (tag) => tag.replace(/=\s*[“”]([^“”"]*)[“”]/g, '="$1"'));
   const { default: Content } = await evaluate(source, {
     ...runtime,
     remarkPlugins: [remarkGfm],

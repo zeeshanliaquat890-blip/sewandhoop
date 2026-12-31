@@ -106,6 +106,10 @@ jobs:
 
             0. If `work/<PageID>-<slug>/` already holds `02-research.md`, finished files under `05-sections/`, or
                new ledger rows for this page, a previous run stopped early -- continue from the first missing stage.
+               If `content/articles/<slug>.mdx` already exists with `status: draft`, the workflow's safety net put it
+               back to draft because `npm run build` failed: run `npm run build`, fix the error it reports in the
+               article (often an MDX syntax slip such as curly quotes in a tag), re-run the audit, set
+               `status: ready` and commit. Do not stop just because the page is in the published index.
             1. `python scripts/run_pipeline.py ${{ steps.pick.outputs.page }} --prepare-only`, then read
                `work/<PageID>-<slug>/01-page-input.md`, `agents/README.md`, `agents/packs.md` and `agents/sew-score.md`.
             2. Work through `agents/01-scout.md` to `agents/10-publisher.md` in order, following each one exactly.
