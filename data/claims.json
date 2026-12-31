@@ -13924,5 +13924,65 @@
   "claim": "Digitizing is one-time and reusable",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.printful.com/ca/blog/how-to-price-embroidered-products"
+ },
+ "C2322": {
+  "product": "general",
+  "claim": "Singer lists a free arm as a key mending feature",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.singer.com/collections/sewing-machines-for-mending-alterations"
+ },
+ "C2323": {
+  "product": "general",
+  "claim": "Free arm conversion on a flat bed machine (Kenmore 1357 manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/85645/Kenmore-1357.html?page=42"
+ },
+ "C2324": {
+  "product": "general",
+  "claim": "Free arm purpose (Kenmore 1357 manual)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/85645/Kenmore-1357.html?page=42"
+ },
+ "C2325": {
+  "product": "general",
+  "claim": "Free arm uses listed in a manual (Kenmore 1357)",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/85645/Kenmore-1357.html?page=42"
+ },
+ "C2326": {
+  "product": "general",
+  "claim": "Brother manual: free arm use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_05.html"
+ },
+ "C2327": {
+  "product": "general",
+  "claim": "Brother manual: blind hem on skirts and pants",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/s/hf/htmldoc/hsm/om/888p5x/en/04_05.html"
+ },
+ "C2328": {
+  "product": "general",
+  "claim": "Singer manual: free arm for tubular areas",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.manualslib.com/manual/453822/Singer-H74.html?page=37"
+ },
+ "C2329": {
+  "product": "general",
+  "claim": "Brother XR33 includes a free arm",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/xr33"
+ },
+ "C2330": {
+  "product": "general",
+  "claim": "Where the free arm is on most machines",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.thesewingstudio.co.uk/collections/freearm-sewing-machines"
+ },
+ "C2331": {
+  "product": "general",
+  "claim": "Other free arm uses",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.thesewingstudio.co.uk/collections/freearm-sewing-machines"
  }
 }
