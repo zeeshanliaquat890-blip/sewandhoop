@@ -4504,5 +4504,57 @@
   "supersededBy": null,
   "status": "Verified -- primary source",
   "lastVerified": "2026-12-30"
+ },
+ "janome-hd3000": {
+  "id": "janome-hd3000",
+  "name": "Janome HD3000",
+  "brand": "Janome",
+  "variant": "HD3000",
+  "type": "Mechanical heavy-duty sewing machine",
+  "asin": null,
+  "amazonQuery": "janome hd3000 heavy duty sewing machine",
+  "image": null,
+  "priceRange": "$500–$550",
+  "specs": {
+   "Type": "Mechanical heavy-duty sewing machine",
+   "Built-in stitches": "18",
+   "Buttonholes": "One-step",
+   "Throat space": "6.5 x 4.6 in",
+   "Weight": "18.7 lb",
+   "Needle threader": "Yes",
+   "Free arm": "Yes",
+   "Metal frame": "Yes",
+   "Warranty (US)": "25-year limited (authorized US dealers)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-12-31"
+ },
+ "janome-hd5000": {
+  "id": "janome-hd5000",
+  "name": "Janome HD5000",
+  "brand": "Janome",
+  "variant": "HD5000 (standard white; not the HD5000BE Black Edition)",
+  "type": "Mechanical heavy-duty sewing machine",
+  "asin": null,
+  "amazonQuery": "janome hd5000 heavy duty sewing machine",
+  "image": null,
+  "priceRange": "$500–$550",
+  "specs": {
+   "Type": "Mechanical heavy-duty sewing machine",
+   "Built-in stitches": "18",
+   "Buttonholes": "One-step",
+   "Needle threader": "Yes",
+   "Free arm": "Yes",
+   "Metal frame": "Yes",
+   "Warranty (US)": "25-year limited (authorized US dealers)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2026-12-31"
  }
 }

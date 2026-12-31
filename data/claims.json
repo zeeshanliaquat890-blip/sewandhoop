@@ -13984,5 +13984,197 @@
   "claim": "Other free arm uses",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://www.thesewingstudio.co.uk/collections/freearm-sewing-machines"
+ },
+ "C2332": {
+  "product": "janome-hd3000",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine; https://meissnersewing.com/products/janome-hd3000-sewing-quilting"
+ },
+ "C2333": {
+  "product": "janome-hd3000",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2334": {
+  "product": "janome-hd3000",
+  "claim": "Buttonhole",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2335": {
+  "product": "janome-hd3000",
+  "claim": "Max stitch width and length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2336": {
+  "product": "janome-hd3000",
+  "claim": "Feed dog",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.sewingpartsonline.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2337": {
+  "product": "janome-hd3000",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2338": {
+  "product": "janome-hd3000",
+  "claim": "Bobbin system",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2339": {
+  "product": "janome-hd3000",
+  "claim": "Thread tension",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2340": {
+  "product": "janome-hd3000",
+  "claim": "Presser foot pressure",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2341": {
+  "product": "janome-hd3000",
+  "claim": "Presser foot lift",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2342": {
+  "product": "janome-hd3000",
+  "claim": "Free arm and drop feed",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2343": {
+  "product": "janome-hd3000",
+  "claim": "Weight",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-hd3000-sewing-quilting; https://www.sewingpartsonline.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2344": {
+  "product": "janome-hd3000",
+  "claim": "Work space",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://meissnersewing.com/products/janome-hd3000-sewing-quilting; https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine"
+ },
+ "C2345": {
+  "product": "janome-hd3000",
+  "claim": "Included feet",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000"
+ },
+ "C2346": {
+  "product": "janome-hd3000",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.qualitysewing.com/products/janome-hd3000-heavy-duty-sewing-machine; https://meissnersewing.com/products/janome-hd3000-sewing-quilting"
+ },
+ "C2347": {
+  "product": "janome-hd3000",
+  "claim": "US warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://sewingmachinesplus.com/products/janome-hd3000"
+ },
+ "C2348": {
+  "product": "janome-hd5000",
+  "claim": "Machine type",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2349": {
+  "product": "janome-hd5000",
+  "claim": "Built-in stitches",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2350": {
+  "product": "janome-hd5000",
+  "claim": "Buttonhole",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2351": {
+  "product": "janome-hd5000",
+  "claim": "Feed system",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf; https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2352": {
+  "product": "janome-hd5000",
+  "claim": "Needle threader",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2353": {
+  "product": "janome-hd5000",
+  "claim": "Bobbin system",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf; https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2354": {
+  "product": "janome-hd5000",
+  "claim": "Thread tension",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf; https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2355": {
+  "product": "janome-hd5000",
+  "claim": "Presser foot lift and free arm",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf; https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2356": {
+  "product": "janome-hd5000",
+  "claim": "Max stitch length",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2357": {
+  "product": "janome-hd5000",
+  "claim": "Max stitch width",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://media.rainpos.com/2069/hd_5000_feature_sheet.pdf; https://cdn.shopify.com/s/files/1/1301/8477/files/HD5000-PC16.pdf"
+ },
+ "C2358": {
+  "product": "janome-hd5000",
+  "claim": "Weight",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2359": {
+  "product": "janome-hd5000",
+  "claim": "Price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2360": {
+  "product": "janome-hd5000",
+  "claim": "US warranty",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2361": {
+  "product": "janome-hd5000",
+  "claim": "US availability",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2362": {
+  "product": "general",
+  "claim": "Same footprint",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd3000-heavy-duty-sewing-machine; https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2363": {
+  "product": "general",
+  "claim": "Maker positioning",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
  }
 }
