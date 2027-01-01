@@ -14176,5 +14176,101 @@
   "claim": "Maker positioning",
   "status": "Inference -- label carefully",
   "sourceUrl": "https://www.sewingpartsonline.com/products/janome-hd-5000-heavy-duty-sewing-machine"
+ },
+ "C2364": {
+  "product": "general",
+  "claim": "Foot controller",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2365": {
+  "product": "general",
+  "claim": "Turn off before changing needle or presser foot",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2366": {
+  "product": "general",
+  "claim": "Needle change steps",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2367": {
+  "product": "general",
+  "claim": "Bent needle",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2368": {
+  "product": "general",
+  "claim": "Presser foot change",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2369": {
+  "product": "general",
+  "claim": "Use the correct presser foot for the stitch",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2370": {
+  "product": "general",
+  "claim": "Pattern selection dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2371": {
+  "product": "general",
+  "claim": "Stitch length dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2372": {
+  "product": "general",
+  "claim": "Bunched stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2373": {
+  "product": "general",
+  "claim": "Reverse sewing lever",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2374": {
+  "product": "general",
+  "claim": "Starting to sew: sequence",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2375": {
+  "product": "general",
+  "claim": "Stopping and removing fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2376": {
+  "product": "general",
+  "claim": "Pivoting to change direction",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2377": {
+  "product": "general",
+  "claim": "Thick fabric limit",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2378": {
+  "product": "general",
+  "claim": "Trial piece",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2379": {
+  "product": "general",
+  "claim": "Upper tension dial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
  }
 }
