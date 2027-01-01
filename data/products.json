@@ -4556,5 +4556,214 @@
   "supersededBy": null,
   "status": "Verified -- two secondary sources",
   "lastVerified": "2026-12-31"
+ },
+ "hatch-digitizer-4": {
+  "id": "hatch-digitizer-4",
+  "name": "Hatch Embroidery Digitizer 4",
+  "brand": "Hatch",
+  "variant": "Hatch Embroidery Digitizer 4",
+  "type": "Windows digitizing software (manual and auto-digitizing)",
+  "asin": null,
+  "amazonQuery": "hatch embroidery digitizer software",
+  "image": null,
+  "priceRange": "$1,000–$1,500",
+  "specs": {
+   "Type": "Windows digitizing software (manual and auto-digitizing)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "embrilliance-stitchartist-2": {
+  "id": "embrilliance-stitchartist-2",
+  "name": "Embrilliance StitchArtist Level 2",
+  "brand": "Embrilliance",
+  "variant": "StitchArtist Level 2",
+  "type": "Mac and Windows digitizing software",
+  "asin": null,
+  "amazonQuery": "embrilliance stitchartist embroidery software",
+  "image": null,
+  "priceRange": "$300–$400",
+  "specs": {
+   "Type": "Mac and Windows digitizing software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "embrilliance-stitchartist-1": {
+  "id": "embrilliance-stitchartist-1",
+  "name": "Embrilliance StitchArtist Level 1",
+  "brand": "Embrilliance",
+  "variant": "StitchArtist Level 1",
+  "type": "Mac and Windows stitch-drawing software",
+  "asin": null,
+  "amazonQuery": "embrilliance stitchartist embroidery software",
+  "image": null,
+  "priceRange": "$100–$200",
+  "specs": {
+   "Type": "Mac and Windows stitch-drawing software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "embrilliance-stitchartist-3": {
+  "id": "embrilliance-stitchartist-3",
+  "name": "Embrilliance StitchArtist Level 3",
+  "brand": "Embrilliance",
+  "variant": "StitchArtist Level 3",
+  "type": "Mac and Windows professional digitizing software",
+  "asin": null,
+  "amazonQuery": "embrilliance stitchartist embroidery software",
+  "image": null,
+  "priceRange": "$600–$700",
+  "specs": {
+   "Type": "Mac and Windows professional digitizing software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "embrilliance-essentials": {
+  "id": "embrilliance-essentials",
+  "name": "Embrilliance Essentials",
+  "brand": "Embrilliance",
+  "variant": "Embrilliance Essentials",
+  "type": "Mac and Windows design editing and lettering software",
+  "asin": null,
+  "amazonQuery": "embrilliance essentials embroidery software",
+  "image": null,
+  "priceRange": "$100–$200",
+  "specs": {
+   "Type": "Mac and Windows design editing and lettering software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "ink-stitch": {
+  "id": "ink-stitch",
+  "name": "Ink/Stitch",
+  "brand": "Ink/Stitch",
+  "variant": "Ink/Stitch 3.3",
+  "type": "Free open-source digitizing extension for Inkscape",
+  "asin": null,
+  "amazonQuery": "embroidery digitizing software",
+  "image": null,
+  "priceRange": "Free",
+  "specs": {
+   "Type": "Free open-source digitizing extension for Inkscape"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "bernina-embroidery-software-9": {
+  "id": "bernina-embroidery-software-9",
+  "name": "BERNINA Embroidery Software 9",
+  "brand": "BERNINA",
+  "variant": "DesignerPlus and Creator",
+  "type": "Windows digitizing software (two levels)",
+  "asin": null,
+  "amazonQuery": "bernina embroidery software 9",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Windows digitizing software (two levels)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "brother-pe-design-11": {
+  "id": "brother-pe-design-11",
+  "name": "Brother PE-DESIGN 11",
+  "brand": "Brother",
+  "variant": "PE-DESIGN 11",
+  "type": "Windows digitizing software for Brother machines",
+  "asin": null,
+  "amazonQuery": "brother pe-design 11 embroidery software",
+  "image": null,
+  "priceRange": "$1,500–$2,000",
+  "specs": {
+   "Type": "Windows digitizing software for Brother machines"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- two secondary sources",
+  "lastVerified": "2027-01-01"
+ },
+ "embird-studio": {
+  "id": "embird-studio",
+  "name": "Embird Studio",
+  "brand": "Embird",
+  "variant": "Embird with Studio digitizing module",
+  "type": "Windows modular digitizing software",
+  "asin": null,
+  "amazonQuery": "embird embroidery software",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Windows modular digitizing software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "melco-designshop-12": {
+  "id": "melco-designshop-12",
+  "name": "Melco DesignShop 12",
+  "brand": "Melco",
+  "variant": "DesignShop 12",
+  "type": "Windows digitizing software (four levels)",
+  "asin": null,
+  "amazonQuery": "melco designshop embroidery software",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Windows digitizing software (four levels)"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
+ },
+ "wilcom-embroiderystudio-2027": {
+  "id": "wilcom-embroiderystudio-2027",
+  "name": "Wilcom EmbroideryStudio 2027",
+  "brand": "Wilcom",
+  "variant": "EmbroideryStudio 2027",
+  "type": "Windows professional digitizing software",
+  "asin": null,
+  "amazonQuery": "wilcom embroiderystudio software",
+  "image": null,
+  "priceRange": null,
+  "specs": {
+   "Type": "Windows professional digitizing software"
+  },
+  "score": null,
+  "scores": null,
+  "supersededBy": null,
+  "status": "Verified -- primary source",
+  "lastVerified": "2027-01-01"
  }
 }

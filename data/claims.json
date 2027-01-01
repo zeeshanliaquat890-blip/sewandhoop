@@ -14272,5 +14272,329 @@
   "claim": "Upper tension dial",
   "status": "Verified -- primary source",
   "sourceUrl": "https://download.brother.com/welcome/doch000850/lx25ug01en.pdf"
+ },
+ "C2380": {
+  "product": "hatch-digitizer-4",
+  "claim": "What it is",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/digitizer"
+ },
+ "C2381": {
+  "product": "hatch-digitizer-4",
+  "claim": "Lettering and monogram content",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/digitizer"
+ },
+ "C2382": {
+  "product": "hatch-digitizer-4",
+  "claim": "Price for new customers",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/pricing"
+ },
+ "C2383": {
+  "product": "hatch-digitizer-4",
+  "claim": "Operating system",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/system-requirements"
+ },
+ "C2384": {
+  "product": "hatch-digitizer-4",
+  "claim": "Minimum computer",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/system-requirements"
+ },
+ "C2385": {
+  "product": "hatch-digitizer-4",
+  "claim": "Internet use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/system-requirements"
+ },
+ "C2386": {
+  "product": "hatch-digitizer-4",
+  "claim": "Trial and refund",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/money-back-guarantee/"
+ },
+ "C2387": {
+  "product": "hatch-digitizer-4",
+  "claim": "Levels",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://hatchembroidery.com/products/hatch-embroidery/system-requirements"
+ },
+ "C2388": {
+  "product": "embrilliance-essentials",
+  "claim": "What it does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/essentials"
+ },
+ "C2389": {
+  "product": "embrilliance-essentials",
+  "claim": "Price",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/essentials"
+ },
+ "C2390": {
+  "product": "embrilliance-essentials",
+  "claim": "Platforms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/essentials"
+ },
+ "C2391": {
+  "product": "embrilliance-essentials",
+  "claim": "Licence",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/faq"
+ },
+ "C2392": {
+  "product": "embrilliance-essentials",
+  "claim": "Refund",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/"
+ },
+ "C2393": {
+  "product": "embrilliance-stitchartist-1",
+  "claim": "What it does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-1"
+ },
+ "C2394": {
+  "product": "embrilliance-stitchartist-1",
+  "claim": "Price and platforms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-1"
+ },
+ "C2395": {
+  "product": "embrilliance-stitchartist-2",
+  "claim": "What it does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-2"
+ },
+ "C2396": {
+  "product": "embrilliance-stitchartist-2",
+  "claim": "Price and platforms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-2"
+ },
+ "C2397": {
+  "product": "embrilliance-stitchartist-3",
+  "claim": "What it does",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-3"
+ },
+ "C2398": {
+  "product": "embrilliance-stitchartist-3",
+  "claim": "Price and platforms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embrilliance.com/store/stitchartist-level-3"
+ },
+ "C2399": {
+  "product": "brother-pe-design-11",
+  "claim": "What it is",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pedesign11"
+ },
+ "C2400": {
+  "product": "brother-pe-design-11",
+  "claim": "Built-in content",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pedesign11"
+ },
+ "C2401": {
+  "product": "brother-pe-design-11",
+  "claim": "Tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pedesign11"
+ },
+ "C2402": {
+  "product": "brother-pe-design-11",
+  "claim": "ScanNCut and wireless",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pedesign11"
+ },
+ "C2403": {
+  "product": "brother-pe-design-11",
+  "claim": "Trial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/products/pedesign11"
+ },
+ "C2404": {
+  "product": "brother-pe-design-11",
+  "claim": "US price band",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.sewingpartsonline.com/products/brother-pe-design-11-embroidery-software"
+ },
+ "C2405": {
+  "product": "ink-stitch",
+  "claim": "What it is",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://github.com/inkstitch/inkstitch"
+ },
+ "C2406": {
+  "product": "ink-stitch",
+  "claim": "Platforms",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://github.com/inkstitch/inkstitch"
+ },
+ "C2407": {
+  "product": "ink-stitch",
+  "claim": "Files it writes",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/file-formats"
+ },
+ "C2408": {
+  "product": "ink-stitch",
+  "claim": "Cost",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/"
+ },
+ "C2409": {
+  "product": "ink-stitch",
+  "claim": "Version",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/"
+ },
+ "C2410": {
+  "product": "ink-stitch",
+  "claim": "Learning Inkscape first",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://inkstitch.org/docs/inkscape-tips/"
+ },
+ "C2411": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Levels",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/Bernina/media/products/Software/Embroidery_Software/V9/Brochures/Embroidery-Software-9_Brochure_EN-US_v2_low-res.pdf"
+ },
+ "C2412": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Digitizing tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/Bernina/media/products/Software/Embroidery_Software/V9/Brochures/Embroidery-Software-9_Brochure_EN-US_v2_low-res.pdf"
+ },
+ "C2413": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "DesignerPlus extras",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/Bernina/media/products/Software/Embroidery_Software/V9/Brochures/Embroidery-Software-9_Brochure_EN-US_v2_low-res.pdf"
+ },
+ "C2414": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "WiFi device",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/Bernina/media/products/Software/Embroidery_Software/V9/Brochures/Embroidery-Software-9_Brochure_EN-US_v2_low-res.pdf"
+ },
+ "C2415": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Trial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.bernina.com/Bernina/media/products/Software/Embroidery_Software/V9/Brochures/Embroidery-Software-9_Brochure_EN-US_v2_low-res.pdf"
+ },
+ "C2416": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Computer requirements",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://bernina.com/BERNINA/media/Support/Software/Embroidery_Software/V9/Documents/DA/03_BERNINA-V9-System-Requirements.pdf"
+ },
+ "C2417": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Mac use",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://bernina.com/BERNINA/media/Support/Software/Embroidery_Software/V9/Documents/DA/03_BERNINA-V9-System-Requirements.pdf"
+ },
+ "C2418": {
+  "product": "bernina-embroidery-software-9",
+  "claim": "Sign-in",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://bernina.com/BERNINA/media/Support/Software/Embroidery_Software/V9/Documents/DA/03_BERNINA-V9-System-Requirements.pdf"
+ },
+ "C2419": {
+  "product": "embird-studio",
+  "claim": "What it is",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embird.net/embird-basic/"
+ },
+ "C2420": {
+  "product": "embird-studio",
+  "claim": "Price of the main program",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embird.net/embird-basic/"
+ },
+ "C2421": {
+  "product": "embird-studio",
+  "claim": "Studio NEXT",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embird.net/studio-next/"
+ },
+ "C2422": {
+  "product": "embird-studio",
+  "claim": "Compatibility",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embird.net/software-compatibility"
+ },
+ "C2423": {
+  "product": "embird-studio",
+  "claim": "Trial",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.embird.net/embird-basic/"
+ },
+ "C2424": {
+  "product": "melco-designshop-12",
+  "claim": "Levels",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://melco.com/?p=19048"
+ },
+ "C2425": {
+  "product": "melco-designshop-12",
+  "claim": "Vector-level tools",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://melco.com/ds-12-upgrade/"
+ },
+ "C2426": {
+  "product": "melco-designshop-12",
+  "claim": "Professional-level tool",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://melco.com/ds-12-upgrade/"
+ },
+ "C2427": {
+  "product": "melco-designshop-12",
+  "claim": "Licensing",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://melco.com/?p=19048"
+ },
+ "C2428": {
+  "product": "melco-designshop-12",
+  "claim": "Computer requirements",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://cdn.shopify.com/s/files/1/0364/3611/5594/files/DesignShop-v12-System-Requirements.pdf"
+ },
+ "C2429": {
+  "product": "wilcom-embroiderystudio-2027",
+  "claim": "Editions",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.wilcom.com/"
+ },
+ "C2430": {
+  "product": "wilcom-embroiderystudio-2027",
+  "claim": "Bundled graphics",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.wilcom.com/"
+ },
+ "C2431": {
+  "product": "wilcom-embroiderystudio-2027",
+  "claim": "Computer requirements",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://help.wilcom.com/portal/en/kb/articles/embroiderystudio-2027-system-requirements"
+ },
+ "C2432": {
+  "product": "wilcom-embroiderystudio-2027",
+  "claim": "Positioning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.wilcom.com/"
+ },
+ "C2433": {
+  "product": "wilcom-embroiderystudio-2027",
+  "claim": "Home sibling",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.wilcom.com/"
  }
 }

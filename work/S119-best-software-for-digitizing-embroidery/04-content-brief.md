@@ -1,0 +1,2 @@
+# 04 Content brief — S119
+Pack A (roundup). SEO title: Best Software for Digitizing Embroidery: 11 Compared. H1: Best Software for Digitizing Embroidery. Primary keyword in first sentence; secondary ("best digitizing software embroidery") covered by the title terms and H2s on price and trials. Outline as in the published article; every heading cites ledger claims C2380–C2433 or is editorial guidance with no specification content (situations, workflow, glossary). Pending links: /what-is-embroidery-digitizing/ (S197 not yet published).
