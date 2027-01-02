@@ -14596,5 +14596,53 @@
   "claim": "Home sibling",
   "status": "Verified -- primary source",
   "sourceUrl": "https://www.wilcom.com/"
+ },
+ "C2434": {
+  "product": "general",
+  "claim": "E1 meaning",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=us&lang=en&prod=hf_cp60xeus&faqid=faqh00000057_003&pfs=1"
+ },
+ "C2435": {
+  "product": "general",
+  "claim": "E1 remedy",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=us&lang=en&prod=hf_cp60xeus&faqid=faqh00000057_003&pfs=1"
+ },
+ "C2436": {
+  "product": "general",
+  "claim": "E1 start/stop button",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=us&lang=en&prod=hf_ex660eus&faqid=faqh00000057_000"
+ },
+ "C2437": {
+  "product": "general",
+  "claim": "E1 many models",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/122573/p/6392"
+ },
+ "C2438": {
+  "product": "general",
+  "claim": "E1 persistent contact",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.ca/app/answers/detail/a_id/122573/p/6392"
+ },
+ "C2439": {
+  "product": "general",
+  "claim": "E1 on a computerized machine",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://support.brother.com/g/b/faqend.aspx?c=us_ot&lang=en&prod=hf_inovns80eeus&faqid=faqh00101472_000"
+ },
+ "C2440": {
+  "product": "general",
+  "claim": "E1 dealer wording",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://sewingmachinesplus.com/pages/brother-sewing-machine-error-code-e1"
+ },
+ "C2441": {
+  "product": "general",
+  "claim": "E1 foot controller fault (third-party)",
+  "status": "Conflict -- do not publish",
+  "sourceUrl": "https://www.searspartsdirect.com/diy/error-codes/sewing-machine-repair/1234596/brother-electronic-sewing-machine/0150"
  }
 }
