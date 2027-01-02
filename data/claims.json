@@ -14644,5 +14644,137 @@
   "claim": "E1 foot controller fault (third-party)",
   "status": "Conflict -- do not publish",
   "sourceUrl": "https://www.searspartsdirect.com/diy/error-codes/sewing-machine-repair/1234596/brother-electronic-sewing-machine/0150"
+ },
+ "C2442": {
+  "product": "general",
+  "claim": "Coverstitch definition",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2443": {
+  "product": "general",
+  "claim": "Coverstitch look, top and underside",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2444": {
+  "product": "general",
+  "claim": "Two- and three-needle stitches",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2445": {
+  "product": "general",
+  "claim": "Narrow and wide needle spacing on home machines",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2446": {
+  "product": "general",
+  "claim": "Coverstitch versus overlock placement",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2447": {
+  "product": "general",
+  "claim": "Coverstitch uses",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2448": {
+  "product": "general",
+  "claim": "Coverstitch history",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2449": {
+  "product": "general",
+  "claim": "Twin needle imitation",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://en.wikipedia.org/wiki/Coverstitch"
+ },
+ "C2450": {
+  "product": "general",
+  "claim": "Coverstitch has no blade",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/coverstitch-machine-a-beginners-guide/"
+ },
+ "C2451": {
+  "product": "general",
+  "claim": "Coverstitch needle counts",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/coverstitch-machine-a-beginners-guide/"
+ },
+ "C2452": {
+  "product": "general",
+  "claim": "Narrow versus wide setting",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/coverstitch-machine-a-beginners-guide/"
+ },
+ "C2453": {
+  "product": "general",
+  "claim": "Coverstitch versus overlocker jobs",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/coverstitch-machine-a-beginners-guide/"
+ },
+ "C2454": {
+  "product": "general",
+  "claim": "Coverstitch avoids puckering on stretch fabric",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://janome.com.au/coverstitch-machine-a-beginners-guide/"
+ },
+ "C2455": {
+  "product": "general",
+  "claim": "Coverstitch primary use",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2456": {
+  "product": "general",
+  "claim": "Three-needle uses",
+  "status": "Verified -- two secondary sources",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2457": {
+  "product": "general",
+  "claim": "Needle type advice",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2458": {
+  "product": "general",
+  "claim": "Threading order advice",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2459": {
+  "product": "general",
+  "claim": "Tunneling and wavy hem fixes",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2460": {
+  "product": "general",
+  "claim": "Unraveling direction",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2461": {
+  "product": "general",
+  "claim": "Twin needle may be enough",
+  "status": "Inference -- label carefully",
+  "sourceUrl": "https://www.seamwork.com/articles/a-guide-to-coverstitch-machines"
+ },
+ "C2462": {
+  "product": "general",
+  "claim": "Brother 2340CV cover stitch range",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/sergers-coverstitch/2340CV"
+ },
+ "C2463": {
+  "product": "general",
+  "claim": "Brother 2340CV warranty",
+  "status": "Verified -- primary source",
+  "sourceUrl": "https://www.brother-usa.com/p/sergers-coverstitch/2340CV"
  }
 }
